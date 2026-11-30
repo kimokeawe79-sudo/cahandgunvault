@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>California Handgun Roster Explorer</title>
+<style>
+:root{--steel1:#2b2e33;--steel2:#1b1d21;--edge:#4a4f57;--hi:#8a919c;--text:#e9e4d8;--muted:#a8a294;--brass:#c9a24a;--brass2:#8a6a24;--felt:#3a1014;--felt2:#24080b;--led:#ff3b2f;--good:#4fb47a;--bad:#e06a5a;--link:#9cc3ff}
+*{box-sizing:border-box}
+body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);-webkit-font-smoothing:antialiased;
+ background:
+  repeating-linear-gradient(90deg,rgba(255,255,255,.018) 0 1px,transparent 1px 3px),
+  radial-gradient(ellipse at 30% 0%,#3a3e45 0%,#1e2024 55%,#121315 100%);
+ background-attachment:fixed;min-height:100vh}
+/* safe door */
+.door{max-width:1240px;margin:18px auto 40px;border-radius:22px;position:relative;padding:14px;
+ background:linear-gradient(145deg,#4b5059,#25282d 40%,#1a1c20 60%,#3a3e45);
+ box-shadow:0 30px 60px rgba(0,0,0,.6),inset 0 2px 0 rgba(255,255,255,.12),inset 0 -2px 0 rgba(0,0,0,.6)}
+.door:before,.door:after{content:"";position:absolute;width:14px;height:90px;left:-10px;border-radius:6px;
+ background:linear-gradient(90deg,#15171a,#5a606a 50%,#15171a);box-shadow:0 2px 6px rgba(0,0,0,.6)}
+.door:before{top:90px}.door:after{bottom:90px}
+.inner{border-radius:14px;padding:0 0 24px;position:relative;
+ background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 1px,transparent 1px 4px),linear-gradient(180deg,#2d3036,#1c1e22);
+ box-shadow:inset 0 0 0 2px #121316,inset 0 0 0 4px #3c414a,inset 0 8px 24px rgba(0,0,0,.55)}
+.bolt{position:absolute;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#d9dde3,#6b717b 45%,#2a2d32 80%);box-shadow:0 1px 2px rgba(0,0,0,.8)}
+.b1{top:10px;left:10px}.b2{top:10px;right:10px}.b3{bottom:10px;left:10px}.b4{bottom:10px;right:10px}
+header{display:flex;gap:22px;align-items:center;padding:28px 30px 18px}
+.dial{flex:0 0 118px;height:118px;border-radius:50%;position:relative;
+ background:radial-gradient(circle,#2a2d32 0 34%,transparent 35%),repeating-conic-gradient(from 0deg,#d8d2c0 0 1deg,transparent 1deg 7.2deg),radial-gradient(circle,#1d1f23 60%,#5a606a 61%,#1d1f23 70%,#3a3e45 100%);
+ box-shadow:0 8px 18px rgba(0,0,0,.6),inset 0 0 0 3px #111;animation:spin 14s ease-in-out infinite alternate}
+.dial:after{content:"";position:absolute;inset:34%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#7c838e,#2b2e33 70%);box-shadow:0 2px 4px rgba(0,0,0,.7)}
+.dial i{position:absolute;top:4px;left:50%;width:3px;height:14px;margin-left:-1.5px;background:var(--led);border-radius:2px;box-shadow:0 0 6px var(--led)}
+@keyframes spin{from{transform:rotate(-40deg)}to{transform:rotate(220deg)}}
+@media (prefers-reduced-motion:reduce){.dial{animation:none}}
+.plate{flex:1;min-width:0}
+.badgeplate{display:inline-block;padding:6px 14px;border-radius:6px;font-weight:800;letter-spacing:3px;font-size:11px;color:#2a1f08;
+ background:linear-gradient(180deg,#f0d78c,#c9a24a 45%,#8a6a24);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 2px 4px rgba(0,0,0,.5);margin-bottom:8px}
+h1{font-size:26px;margin:0 0 6px;letter-spacing:1px;text-transform:uppercase;font-weight:800;
+ background:linear-gradient(180deg,#f2f2f2,#9aa0a8 60%,#d6d9de);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+h1 span{background:linear-gradient(180deg,#f0d78c,#c9a24a);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);font-size:13px;line-height:1.45}
+.sub a{color:var(--brass)}
+.lcd{margin-top:10px;display:inline-flex;align-items:center;gap:10px;background:#0b0303;border:2px solid #2a2d32;border-radius:6px;padding:6px 12px;box-shadow:inset 0 2px 8px rgba(0,0,0,.9)}
+.lcd b{font-family:"Courier New",ui-monospace,monospace;font-size:20px;color:var(--led);letter-spacing:3px;text-shadow:0 0 8px rgba(255,59,47,.7)}
+.lcd small{font-size:10px;color:#7a2a24;letter-spacing:2px;text-transform:uppercase}
+/* control panel */
+.bar{position:sticky;top:0;z-index:5;margin:0 18px;border-radius:10px;
+ background:linear-gradient(180deg,#3b4048,#24272c);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 6px 14px rgba(0,0,0,.5);border:1px solid #121316}
+.bar-in{padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+input[type=search],select{background:#101114;color:var(--text);border:1px solid #000;border-radius:8px;padding:9px 10px;font-size:14px;min-height:38px;box-shadow:inset 0 2px 5px rgba(0,0,0,.8),0 1px 0 rgba(255,255,255,.08)}
+input[type=search]{flex:1 1 220px}
+input[type=search]::placeholder{color:#6f6a60}
+select{flex:0 1 auto;max-width:180px}
+.seg{display:inline-flex;border-radius:8px;overflow:hidden;border:1px solid #000;box-shadow:0 1px 0 rgba(255,255,255,.08)}
+.seg button{background:linear-gradient(180deg,#4a4f57,#2b2e33);color:#cfcabd;border:0;border-right:1px solid #111;padding:9px 12px;font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;cursor:pointer;min-height:38px}
+.seg button:last-child{border-right:0}
+.seg button.on{background:linear-gradient(180deg,#f0d78c,#c9a24a 55%,#a3802f);color:#2a1f08;box-shadow:inset 0 2px 4px rgba(0,0,0,.35)}
+.count{font-family:"Courier New",ui-monospace,monospace;font-size:13px;color:var(--led);margin-left:auto;white-space:nowrap;background:#0b0303;padding:6px 10px;border-radius:6px;border:1px solid #000;text-shadow:0 0 6px rgba(255,59,47,.6)}
+.chips{padding:12px 22px 0;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;background:linear-gradient(180deg,#3b4048,#24272c);border:1px solid #000;color:#cfcabd;border-radius:999px;padding:6px 12px;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap;box-shadow:inset 0 1px 0 rgba(255,255,255,.1)}
+.chip.on{background:linear-gradient(180deg,#f0d78c,#c9a24a);color:#2a1f08}
+/* felt-lined interior */
+main{margin:14px 18px 0;padding:16px;border-radius:10px;
+ background:radial-gradient(ellipse at 50% 0%,#4a141a,var(--felt) 45%,var(--felt2));
+ box-shadow:inset 0 0 0 2px #0e0304,inset 0 10px 30px rgba(0,0,0,.65)}
+main:before{content:"";display:block}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
+.card{border-radius:10px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;
+ background:linear-gradient(180deg,#2c2f35,#1b1d21);border:1px solid #0b0c0e;box-shadow:0 6px 14px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08);transition:transform .15s,box-shadow .15s}
+.card:hover,.card:focus{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.7),0 0 0 1px var(--brass2);outline:none}
+.thumb{height:124px;display:flex;align-items:center;justify-content:center;position:relative;margin:8px 8px 0;border-radius:6px;
+ background:repeating-linear-gradient(45deg,rgba(255,255,255,.02) 0 2px,transparent 2px 4px),radial-gradient(ellipse,#4a141a,#2a0a0d);box-shadow:inset 0 3px 10px rgba(0,0,0,.7)}
+.thumb.photo{background:#f4f2ee;box-shadow:inset 0 0 0 3px #1b1d21,inset 0 3px 10px rgba(0,0,0,.25)}
+.thumb.photo img{max-width:90%;max-height:88%;object-fit:contain;mix-blend-mode:multiply}
+.thumb svg{width:78%;height:auto;filter:drop-shadow(0 4px 4px rgba(0,0,0,.6))}
+.badge{position:absolute;top:6px;left:6px;font-size:9.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:3px 7px;border-radius:4px;color:#2a1f08;background:linear-gradient(180deg,#f0d78c,#c9a24a)}
+.cal{position:absolute;top:6px;right:6px;font-size:10.5px;font-weight:700;padding:3px 7px;border-radius:4px;background:rgba(10,10,12,.82);color:#f0e9d6}
+.meta{padding:10px 12px 12px}
+.mk{font-size:10.5px;color:var(--brass);text-transform:uppercase;letter-spacing:1.2px;font-weight:800}
+.md{font-size:14px;font-weight:600;margin-top:3px;line-height:1.3;word-break:break-word}
+.bl{font-size:12px;color:var(--muted);margin-top:4px}
+.list .grid{grid-template-columns:1fr;gap:8px}
+.list .card{flex-direction:row;align-items:center}
+.list .thumb{height:66px;width:116px;flex:0 0 116px;margin:6px}
+.list .thumb .badge,.list .thumb .cal{display:none}
+.empty{color:#d8b3b0;text-align:center;padding:60px 0}
+#sentinel{height:1px}
+/* vault drawer */
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:20;display:none}
+.sheet{position:fixed;left:50%;bottom:0;transform:translate(-50%,100%);width:min(720px,100%);max-height:92vh;overflow:auto;z-index:21;transition:transform .25s ease;border-radius:16px 16px 0 0;
+ background:repeating-linear-gradient(90deg,rgba(255,255,255,.02) 0 1px,transparent 1px 4px),linear-gradient(180deg,#34383f,#1d1f23);border:1px solid #0b0c0e;border-bottom:0;box-shadow:0 -10px 40px rgba(0,0,0,.7)}
+.sheet:before{content:"";display:block;width:90px;height:10px;margin:10px auto 0;border-radius:6px;background:linear-gradient(180deg,#8a919c,#3a3e45);box-shadow:0 2px 3px rgba(0,0,0,.6)}
+.open .scrim{display:block}.open .sheet{transform:translate(-50%,0)}
+.sh-top{display:flex;gap:14px;align-items:center;padding:12px 18px 14px;border-bottom:1px solid #0b0c0e}
+.sh-top .thumb{width:150px;height:96px;flex:0 0 150px;margin:0}
+.sh-top .thumb svg{width:88%}
+.sh-title{flex:1;min-width:0}
+.sh-title .md{font-size:18px}
+.x{background:linear-gradient(180deg,#4a4f57,#2b2e33);border:1px solid #000;color:#e9e4d8;font-size:20px;cursor:pointer;width:34px;height:34px;border-radius:50%;align-self:flex-start}
+.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:12px 18px}
+.spec{background:#0f1012;border:1px solid #000;border-radius:8px;padding:8px 10px;box-shadow:inset 0 2px 6px rgba(0,0,0,.8)}
+.spec b{display:block;font-size:9.5px;color:#7d786c;text-transform:uppercase;letter-spacing:1px;font-weight:700}
+.spec span{font-size:14px;font-weight:700;color:var(--led);font-family:"Courier New",ui-monospace,monospace;text-shadow:0 0 6px rgba(255,59,47,.5)}
+.sec{padding:6px 18px 12px}
+.sec h3{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:var(--brass);margin:10px 0 8px}
+.links{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.lk{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);border-radius:8px;padding:10px 12px;font-size:13.5px;line-height:1.25;
+ background:linear-gradient(180deg,#2c2f35,#1f2125);border:1px solid #0b0c0e;box-shadow:inset 0 1px 0 rgba(255,255,255,.07)}
+.lk:hover{border-color:var(--brass2)}
+.lk i{font-style:normal;width:26px;height:26px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex:0 0 26px}
+.lk small{display:block;color:var(--muted);font-size:11.5px;margin-top:2px}
+.yt i{background:#3a1414;color:#ff5a4f}.pos i{background:#13301f;color:var(--good)}.neg i{background:#3a1d18;color:var(--bad)}
+.shop i{background:#2c2410;color:var(--brass)}.mfg i{background:#14243d;color:var(--link)}
+.note{font-size:12px;color:var(--muted);padding:4px 18px 22px;line-height:1.5}
+footer{padding:16px 24px 0;color:#8f897c;font-size:12px;line-height:1.5}
+@media (max-width:560px){
+ .door{margin:8px 6px 24px;padding:8px;border-radius:16px}
+ .door:before,.door:after{display:none}
+ header{padding:22px 16px 12px;gap:14px}
+ .dial{flex-basis:72px;height:72px}
+ h1{font-size:19px}
+ .bar{position:relative;margin:0 10px}
+ main{margin:12px 10px 0;padding:10px}
+ .grid{grid-template-columns:repeat(2,1fr);gap:10px}
+ .thumb{height:94px}
+ .md{font-size:13px}
+ select{max-width:none;flex:1 1 45%}
+ .count{margin-left:0;width:100%;text-align:center}
+ .specs{grid-template-columns:repeat(2,1fr)}
+ .links{grid-template-columns:1fr}
+ .sh-top .thumb{width:104px;flex-basis:104px;height:68px}
+ .lcd{gap:6px;padding:5px 8px;max-width:100%}
+ .lcd b{font-size:15px;letter-spacing:1px}
+ .lcd small{font-size:9px;letter-spacing:1px}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="pistol" viewBox="0 0 200 110">
+   <path d="M18 22 h160 a6 6 0 0 1 6 6 v18 a4 4 0 0 1-4 4 H98 l-2 6 c-4 10-12 12-20 12 h-6 l-10 36 a5 5 0 0 1-5 4 H28 a5 5 0 0 1-5-6 l12-40 c1-4 0-8-4-10 l-12-6 a5 5 0 0 1-3-5 V28 a6 6 0 0 1 2-6z" fill="currentColor"/>
+   <path d="M70 56 c-2 8 4 14 12 12 c6-2 10-8 10-14" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="4"/>
+   <rect x="24" y="27" width="150" height="3" rx="1.5" fill="rgba(255,255,255,.18)"/>
+   <g fill="rgba(0,0,0,.25)"><rect x="30" y="32" width="3" height="12"/><rect x="36" y="32" width="3" height="12"/><rect x="42" y="32" width="3" height="12"/><rect x="48" y="32" width="3" height="12"/></g>
+  </symbol>
+  <symbol id="revolver" viewBox="0 0 200 110">
+   <rect x="92" y="24" width="96" height="12" rx="3" fill="currentColor"/>
+   <rect x="92" y="38" width="70" height="8" rx="3" fill="currentColor" opacity=".8"/>
+   <rect x="54" y="20" width="44" height="34" rx="9" fill="currentColor"/>
+   <g fill="rgba(0,0,0,.28)"><rect x="60" y="25" width="32" height="4" rx="2"/><rect x="60" y="34" width="32" height="4" rx="2"/><rect x="60" y="43" width="32" height="4" rx="2"/></g>
+   <path d="M30 16 h26 v40 H44 l-6 8 c-4 6-4 10-6 18 l-6 18 a5 5 0 0 1-5 4 H12 a4 4 0 0 1-4-5 l10-30 c2-6 6-10 10-14 l2-6 V16z" fill="currentColor"/>
+   <path d="M36 10 l10 8 h-12z" fill="currentColor"/>
+   <path d="M62 56 c-2 9 4 15 12 13 c6-2 9-7 9-13" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="4"/>
+  </symbol>
+ </defs>
+</svg>
+
+<div class="door"><span class="bolt b1"></span><span class="bolt b2"></span><span class="bolt b3"></span><span class="bolt b4"></span>
+<div class="inner">
+<header>
+ <div class="dial" aria-hidden="true"><i></i></div>
+ <div class="plate">
+  <div class="badgeplate">CA DOJ CERTIFIED</div>
+  <h1>Handgun <span>Roster</span> Vault</h1>
+  <div class="sub">Every handgun on the CA DOJ Roster of Certified Handguns, pulled from the <a href="https://oag.ca.gov/firearms/certified-handguns/search" target="_blank" rel="noopener">official DOJ roster</a> on Nov 22, 2026. Tap any gun for reviews, retailers and the maker's site.</div>
+  <div class="lcd"><b id="total"></b><small>listings</small><b id="mfrs"></b><small>makers</small></div>
+ </div>
+</header>
+
+<div class="bar"><div class="bar-in">
+ <input type="search" id="q" placeholder="Search model, maker, caliber…" autocomplete="off">
+ <div class="seg" id="typeSeg"><button data-v="" class="on">All</button><button data-v="P">Pistols</button><button data-v="R">Revolvers</button></div>
+ <select id="cal"><option value="">All calibers</option></select>
+ <select id="mfr"><option value="">All makers</option></select>
+ <select id="sort">
+  <option value="mfr">Sort: Maker A–Z</option>
+  <option value="model">Sort: Model A–Z</option>
+  <option value="cal">Sort: Caliber</option>
+  <option value="bl-asc">Sort: Barrel short→long</option>
+  <option value="bl-desc">Sort: Barrel long→short</option>
+ </select>
+ <div class="seg" id="viewSeg"><button data-v="grid" class="on">Grid</button><button data-v="list">List</button></div>
+ <span class="count" id="count"></span>
+</div></div>
+
+<div class="chips" id="chips"></div>
+<main id="main"><div class="grid" id="grid"></div><div id="sentinel"></div><div class="empty" id="empty" hidden>No handguns match those filters.</div></main>
+
+<footer>
+ Thumbnail photos are small preview images found through Google Image search, one per model (color and SKU variants share a photo), and may not show the exact variant — tap "Photos" in any listing for more. Models with no photo found show a black silhouette. Images belong to their respective owners. Review and retailer links open live searches for that exact model so they never go stale. All roster certifications shown expire 01/01/27 per DOJ. "*" and "+" markers are copied from the DOJ listing; see the DOJ page for their meaning. The roster governs dealer sales; private-party transfers, law-enforcement and other exemptions follow separate rules — confirm with a licensed California dealer before buying.
+</footer>
+</div></div>
+
+<div id="wrap">
+ <div class="scrim" id="scrim"></div>
+ <div class="sheet" id="sheet" role="dialog" aria-modal="true"></div>
+</div>
+
+<script>
+const RAW = "#Nighthawk Custom\nGRP|P|5|.45 ACP\nGRP RECON|P|5|.45 ACP\nMongoose|R|4|.357 Magnum\nNXS 8-shot 4\"|R|4|.357 Magnum\nNXS 8-shot 6\"|R|6|.357 Magnum\nT3|P|4.25|.45 ACP\nTalon (Black)|P|5|.45 ACP\nTalon (Chrome Plating)|P|5|.45 ACP\nTalon (Sniper Gray)|P|5|.45 ACP\nTalon II (Black/Sniper Gray)|P|4.25|.45 ACP\nTalon II (Blued)|P|4.25|.45 ACP\nTalon III (Black/Sniper Gray)|P|4.25|.45 ACP\nTalon III (Blued)|P|4.25|.45 ACP\n#Sig Sauer\n1911 (Blued)|P|5|.45 ACP\n1911 (Stainless)|P|5|.45 ACP\n1911 Railed (Blued)|P|5|.45 ACP\n1911 Railed (Stainless)|P|5|.45 ACP\n1911 Target (Blued)|P|5|.45 ACP\n1911 Target (Stainless)|P|5|.45 ACP\n1911 Target Railed (Blued)|P|5|.45 ACP\n1911 TTT (Two-tone/Wood Grip)|P|5|.45 ACP\n1911 XO (Blued)|P|5|.45 ACP\n1911 XO (Stainless)|P|5|.45 ACP\n211CA-9-GT4-CA*|P|4.2|9mm\n211F-9-GT5-CA*|P|5|9mm\n238-380-TSS1-CA|P|2.835|.380 ACP\n320CA-9-M18-MS-CA*|P|3.9|9mm\n320X5-9-LEGION-MS-CA*|P|5|9mm\n320XF-9-BXR3P-MS-CA*|P|4.7|9mm\n322C-BAS-CA*|P|4|.22 LR\n365-9-BXR3P-MS-CA*|P|3.1|9mm\n365-9-BXR3P-MS-SL-CA*|P|3.1|9mm\n365AXG-380-COMP-LUXE-MS-CA*|P|3.1|.380 ACP\n365AXGCA-9-LEGION-MS-CA*|P|3.1|9mm\n365XCA-9-COMP-MS-CA*|P|3.1|9mm\n365XCA-9-COMP-MS-SL-CA*|P|3.1|9mm\n365XL-9-ROSE-MS-CA*|P|3.1|9mm\nP220 (Stainless) 220-45-SSS-CA|P|4.4|.45 ACP\nP220R (Blued)|P|4.4|.45 ACP\nP220R (Equinox) 220R-45-EQ-CA|P|4.4|.45 ACP\nP220R Carry (Blued) 220R3-45-B|P|3.9|.45 ACP\nP220R Carry (Equinox)|P|3.9|.45 ACP\nP220R Combat (Dark Earth)|P|4.4|.45 ACP\nP226 Scorpion 226R-9-SCPN-CA|P|4.4|9mm\nP226 Extreme 226R-9-XTM-BLKGRY-CA|P|4.4|9mm\nP226 MK-25 Navy Version (Black) MK-25-CA|P|4.4|9mm\nP226R 226R-40-BSS-CA|P|4.41|.40 S&W\nP226R (Black) 226R-9-BSS-CA|P|4.4|9mm\nP226R Equinox 226R-40-EQ|P|4.4|.40 S&W\nP229 (Black) 229R-9-BSS-CA|P|3.9|9mm\nP229R Enhanced Elite (Black) 229R-40-ESE-CA|P|3.9|.40 S&W\nP229R Enhanced Elite (Black) 229R-9-ESE-CA|P|3.9|9mm\nP238 238-380-HD-CA|P|2.82|.380 ACP\nP238 238-380-HD2-CA|P|2.82|.380 ACP\nP238 238-380-TSS2-CA|P|2.835|.380 ACP\nP238 (Two-Tone) 238-380-TSS-CA|P|2.835|.380 ACP\nSP2022 (Blued)|P|3.8|.40 S&W\nSP2022 (Blued)|P|3.8|9mm\n#Glock\n17 (Black)+|P|4.49|9mm\n17 OD+|P|4.49|9mm\n19 OD+|P|4.02|9mm\n19+|P|4.02|9mm\n20SF (Black)+|P|4.6|10mm\n21SF-STD+|P|4.61|.45 ACP\n22+|P|4.49|.40 S&W\n23+|P|4.02|.40 S&W\n26 OD+|P|3.46|9mm\n26+|P|3.46|9mm\n27+|P|3.46|.40 S&W\n29SF (Black)+|P|3.78|10mm\n30SF+|P|3.78|.45 ACP\n34 OD+|P|5.32|9mm\n34+|P|5.32|9mm\n35+|P|5.32|.40 S&W\n43X CA*|P|3.41|9mm\n#Guncrafter Industries\nNo. 1|P|5|.50 GI\nNo. 2|P|5|.50 GI\n#Springfield Armory\n1911 EMP Compact PI9209L|P|3.1|9mm\nEC9409BCA-PAC Echelon 9mm 4.0C Comp CA PAC*|P|4|9mm\nEC9409BCA-PAC*|P|4|9mm\nEC9409BFCCA-PAC Echelon 9mm 4.0FC Blk CA PAC*|P|4|9mm\nEC9409BFCCA-U*|P|4|9mm\nEC9459BCA-COMP-PAC Echelon 9mm 4.5F Comp Blk CA PAC*|P|4.5|9mm\nEC9459BCA-PAC*|P|4.5|9mm\nECA9409BCA*|P|4|9mm\nECA9409BCA-PAC Echelon Alpha 9mm 4.0C BK CA PAC*|P|4|9mm\nEchelon 4.0C U-Notch Blk CA*|P|4|9mm\nEchelon 4.0C U-Notch Blk Comp CA*|P|4|9mm\nEchelon 4.5F U-Notch Blk Comp CA*|P|4.5|9mm\nEchelon*|P|4.5|9mm\nHC9319BOSPCA-PAC*|P|3|9mm\nHCP9379BOSPCA-COMP*|P|3.7|9mm\nHCP9379BOSPCA-PAC*|P|3.7|9mm\nHCP9379BOSPCACOMPPAC*|P|3.7|9mm\nHellcat 9mm 3\" UN-WD BLK CA OSP*|P|3|9mm\nHellcat Pro 3.7\" UN-WD BLK CA OSP*|P|3.7|9mm\nHellcat Pro* HCP9379BOSPCA|P|3.7|9mm\nHellcat Pro Stainless HCP9379SOSPCA*|P|3.7|9mm\nHellcat* HC9319BOSPCA|P|3|9mm\nHellcat Stainless HC9319SOSPCA*|P|3|9mm\nPB9108L|P|5|.45 ACP\nPB9108L (Integrated Locking System)|P|5|.45 ACP\nPB9113L (ambi safety)|P|5|.38 Super\nPB9151L|P|5|.45 ACP\nPC9102|P|5|.45 ACP\nPC9105LCA|P|5|.45 ACP\nPC9105LCA (ambi safety)|P|5|.45 ACP\nPC9107L (ambi safety)|P|5|.45 ACP\nPC9107LCA-G10|P|5|.45 ACP\nPC9108L (ambi safety)|P|5|.45 ACP\nPC9108L (wood grips)|P|5|.45 ACP\nPC9108LCA-G10|P|5|.45 ACP\nPC9108LFDECA|P|5|.45 ACP\nPC9108LYCA|P|5|.45 ACP\nPC9111|P|5|.45 ACP\nPC9111 (ambi safety)|P|5|.45 ACP\nPC9111FDECA|P|5|.45 ACP\nPC9111LR|P|5|.45 ACP\nPC9111YCA|P|5|.45 ACP\nPC9206|P|5|.45 ACP\nPI9132L (ambi safety)|P|5|.45 ACP\nPI9134L (ambi safety)|P|5|9mm\nPI9140L (ambi safety)|P|5|.45 ACP\nPX9105MFDEFOCA|P|5|.45 ACP\nPX9105ML|P|5|.45 ACP\nPX9109L (ambi safety)|P|5|.45 ACP\nPX9130L (ambi safety)|P|5|9mm\nPX9142L (ambi safety)|P|4|.45 ACP\nPX9149L|P|4|.45 ACP\nPX9151L (ambi safety)|P|5|.45 ACP\nPX9161L (ambi safety)|P|3.5|.45 ACP\nPX9301L (ambi safety)|P|3.5|.45 ACP\nPX9511L (ambi safety)|P|4|.45 ACP\nPX9608L (ambi safety)|P|5|.45 ACP\nPX9628L (ambi safety)|P|6|.45 ACP\nPX9801L (ambi safety)|P|3|.45 ACP\nXD-M Elite 3.8 OSP-CA*|P|3.8|9mm\nXD-M Elite 4.5 OSP-CA*|P|4.5|9mm\nXD-M Elite Compact 3.8 OSP-CA*|P|3.8|9mm\nXD9101|P|4.08|9mm\nXD9102|P|4.08|.40 S&W\nXD9161|P|4|.45 ACP\nXD9162|P|5|.45 ACP\nXD9201|P|4.08|9mm\nXD9301|P|4.08|9mm\nXD9302|P|4.08|.40 S&W\nXD9401|P|5.01|9mm\nXD9402 Tactical|P|5|.40 S&W\nXD9611|P|4|.45 ACP\nXD9621|P|5|.45 ACP\nXD9645|P|4|.45 ACP\nXD9801|P|3|9mm\nXD9802|P|3.01|.40 S&W\nXD9802FDEFOCA|P|3.01|.40 S&W\nXD9802YFOCA|P|3.01|.40 S&W\nXD9811|P|3|9mm\nXD9812|P|3.01|.40 S&W\nXD9821|P|3.1|9mm\nXD9822|P|3.1|.40 S&W\nXDM Elite* XDME9459BCA|P|4.5|9mm\n#Dan Wesson\nCommander Classic Bobtail 01912|P|4.3|.45 ACP\nPM7 (Stainless) 01900|P|5|.45 ACP\n#FMK Firearms\n9C1 G3 (Black)*|P|4|9mm\n9C1 G3 (Burnt Bronze Frame)*|P|4|9mm\n9C1 G3 (FDE Frame/Burnt Bronze Slide)*|P|4|9mm\n9C1 G3 (Titanium Frame)*|P|4|9mm\n9C1 Gen II (Black)|P|3.87|9mm\n9C1 Gen II (Blue Jay)|P|3.87|9mm\n9C1 Gen II (Burnt Bronze)|P|3.87|9mm\n9C1 Gen II (Dark Grey)|P|3.87|9mm\n9C1 Gen II (FDE)|P|3.87|9mm\n9C1 Gen II (OD Green)|P|3.87|9mm\n9C1 Gen II (Pink/Raspberry)|P|3.87|9mm\n9C1 Gen II (Titanium Grey)|P|3.87|9mm\n#German Sport Guns\nGSG-922CA|P|3.5|.22 LR\nGSG1911 CA (Black)|P|5|.22 LR\nMauser 1911|P|5|.22 LR\n#Franklin Armory\nPistol (CA7 SKU 00-30018-BLK)|P|7.5|5.56 NATO\nSalus (CA11 SKU 00-30021-BLK)|P|11.5|.300 Blackout\n#FN America\n502 CA MRD (FDE)|P|4|.22 LR\n502 MRD (Black)|P|4|.22 LR\nFN Five-seveN (Black) (FN Columbia, SC)|P|4.75|5.7x28mm\nFN Five-seveN (FDE) (FN Columbia, SC)|P|4.75|5.7x28mm\n#Browning\n1911-22 A1 Compact (Wood Grip) 051803490|P|3.625|.22 LR\n1911-22 A1 Full Size (Wood Grip) 051802490|P|4.25|.22 LR\n1911-22 A1 Full Size (Blk) Plastic Grips|P|4.25|.22 LR\n1911-22 A1 Gray Compact 051880490|P|3.625|.22 LR\n1911-22 A1 Gray Full Size 051879490|P|4.25|.22 LR\n1911-22 Compact Plastic Grips|P|3.625|.22 LR\nBuck Mark Contour Gray 5.5 URX 051564490|P|5.5|.22 LR\nBuck Mark Black Label Camper FO 051578490|P|5.5|.22 LR\nBuck Mark Camper SS URX F/O MS 051442490|P|5.5|.22 LR\nBuck Mark Camper Stnls UFX Adj. Sights 051483490|P|5.5|.22 LR\nBuck Mark Camper UFX Adj. Sights 051482490|P|5.5|.22 LR\nBuck Mark Contour 5.5 URX SE MS 051421490|P|5.5|.22 LR\nBuck Mark Lite Grey 5.5 FLT URX F/O 051461490|P|5.5|.22 LR\nBuck Mark Lite Grey 7.25 FLT URX F/O 051462490|P|7.25|.22 LR\nBuck Mark Lite Green 5.5 FLT URX F/O 051459490|P|5.5|.22 LR\nBuck Mark Medallion Rosewood*|P|5.5|.22 LR\nBuck Mark Micro Bull*|P|4|.22 LR\nBuck Mark Micro Standard URX SE MS 051408490|P|4|.22 LR\nBuck Mark MS NS Practical URX F/O 051448490|P|5.5|.22 LR\nBuck Mark Plus Brown LAM UDX 051428490|P|5.5|.22 LR\nBuck Mark Plus Rosewood UDX Adj. Sights 051429490|P|5.5|.22 LR\nBuck Mark Plus SS Black LAM UDX 051427490|P|5.5|.22 LR\nBuck Mark Standard SS URX 051409490|P|5.5|.22 LR\nBuck Mark Standard URX SE 051407490|P|5.5|.22 LR\n#Charter Arms\n13520 Mag Pug|R|2.2|.357 Magnum\n13820 Black (Undercover)|R|2|.38 Special\n14420 Bulldog (Blue)|R|2.5|.44 Special\n14423 Bulldog (Rosewood Grip)|R|2.5|.44 Special\n53711|R|2|.38 Special\n53811 Off Duty|R|2|.38 Special\n53820 Undercover Lite (Aluminum)|R|2|.38 Special\n53824 Undercover Lite (Red/Blk)|R|2|.38 Special\n53830 The Pink Lady|R|2|.38 Special\n53839 Chic Lady (Pink/Hi Polish SS)|R|2|.38 Special\n53840 Lavender Lady|R|2|.38 Special\n53844 Shamrock (Green/Blk)|R|2|.38 Special\n53849 Chic Lady (Lavender)|R|2|.38 Special\n53851 Pink Lady|R|2|.38 Special\n53852 Chic Lady|R|2|.38 Special\n53860 Santa Fe Sky (Turquoise/SS)|R|2|.38 Special\n53864 Santa Fe Sky (Turquoise/Blk)|R|2|.38 Special\n53879 Blue Diamond|R|2|.38 Special\n53911 Off Duty|R|2|.38 Special\n53921|R|2|.38 Special\n73220|R|2|.32 H&R Magnum\n73520 Mag Pug|R|2.2|.357 Magnum\n73820|R|2|.38 Special\n74420 Bulldog (Stainless)|R|2.5|.44 Special\n79920|R|2.2|9mm\nTarget Pathfinder 72242|R|4.17|.22 LR\n#Bersa\nFirestorm 380|P|3.5|.380 ACP\n#Taurus\n2-605P39|R|3|.357 Magnum\n2-856021CH|R|2|.38 Special\n2-856021ULCH|R|2|.38 Special\n2-856029CH|R|2|.38 Special\n2-856029ULCH|R|2|.38 Special\n2-85621|R|2|.38 Special\n2-85621UL|R|2|.38 Special\n2-85621ULC31NS|R|2|.38 Special\n2-85629|R|2|.38 Special\n2-85629UL|R|2|.38 Special\n2-85629UL (Cerakote)|R|2|.38 Special\n2-85635NSVZ|R|3|.38 Special\n2-8563CNS|R|3|.38 Special\n2-856EX39CH|R|3|.38 Special\n2-856P39|R|3|.38 Special\n2-942021|R|2|.22 LR\n2-942021UL|R|2|.22 LR\n2-942029|R|2|.22 LR\n2-942029UL|R|2|.22 LR\n65 (Black) 2-650041|R|4.07|.357 Magnum\n65 (Stainless) 2-650049|R|4.07|.357 Magnum\nGX2 CA*|P|3.38|9mm\nM605 Blk 2-605021|R|2|.357 Magnum\nM605 SS 2-605029|R|2|.357 Magnum\n#Les Baer\nConcept I|P|5|.45 ACP\nConcept I (1.5\" Group)|P|5|.45 ACP\nConcept II|P|5|.45 ACP\nConcept II (1.5\" Group)|P|5|.45 ACP\nCustom Carry (1.5\" Group)|P|5|.45 ACP\nCustom Carry (Blue)|P|5|.45 ACP\nDCM National Match Hardball 5\"|P|5|.45 ACP\nPPC Distinguished|P|5|.45 ACP\nPPC Distinguished (1.5\" Group)|P|5|.45 ACP\nPremier II|P|5|.45 ACP\nPremier II (1.5\" Group)|P|5|.45 ACP\nS.R.P.|P|5|.45 ACP\nS.R.P. (1.5\" Group)|P|5|.45 ACP\nSuper Tac|P|5|.45 ACP\nSuper Tac (1.5\" Group)|P|5|.45 ACP\nThunder Ranch|P|5|.45 ACP\nThunder Ranch (1.5\" Group)|P|5|.45 ACP\nUltimate Master Combat|P|5|.45 ACP\nUltimate Master Combat (1.5\" Group)|P|5|.45 ACP\n#Wilson Combat\n2EDCX-CPR-9-CA*|P|4|9mm\nClassic Ambi (Black/Silver) WC-A-TTSCA|P|5|.45 ACP\nCombat Protector (Silver) WPS-A-SS CA|P|5|.45 ACP\nCQB (Black/Green) WCQB-T-A-CA|P|5|.45 ACP\nCQB Compact (Black/Green) WCQBC-T-A-CA|P|4|.45 ACP\nCQB Ambi AT Tac Lt Rl (Blk) CQBLR-FSR-45|P|5|.45 ACP\nProfessional (Black) WPM-A-ASCA|P|4|.45 ACP\nProfessional Elite (Black) WPE-A-ASCA|P|4|.45 ACP\nSentinel Tactical (Black) WS-T-ACA|P|3.75|.45 ACP\nStealth (Black) WSDS-A-ACA|P|4.1|.45 ACP\nSuper Grade (Blue/Stainless) WSG-A-TT CA|P|5|.45 ACP\nTactical Elite Ambi (Black) WTE-A-A-CA|P|5|.45 ACP\nTactical Super Grade (Black/Gray) WTSG-A-ACA|P|5|.45 ACP\n#Kahr Arms\nCW9093 (SN tag under barrel)|P|3.5|9mm\nCW9093 (SN tag on grip)|P|3.5|9mm\nCW9093BB (SN tag under barrel)|P|3.5|9mm\nCW9093BB (SN tag on grip)|P|3.5|9mm\nCW9093N|P|3.5|9mm\nCW90G93/CW90G93N|P|3.5|9mm\nKP4543|P|3.5|.45 ACP\nKP4543N|P|3.5|.45 ACP\nKP4544|P|3.5|.45 ACP\nKP9093A|P|3.5|9mm\nKP9093NA|P|3.5|9mm\nKP9094A|P|3.5|9mm\nKP9094A (SN tag on grip)|P|3.5|9mm\nKP9094NA|P|3.5|9mm\nP380 (KP38233/KP38233N)|P|2.5|.380 ACP\nPM9093A|P|3|9mm\nPM9093A (SN tag on grip)|P|3|9mm\nPM9093NA|P|3|9mm\nPM9094A|P|3|9mm\nPM9094NA|P|3|9mm\nPM9094NA (SN tag on grip)|P|3|9mm\n#Colt\nAnaconda ANACONDA-SP4RTS|R|4.25|.44 Magnum\nAnaconda ANACONDA-SP6RTS|R|6|.44 Magnum\nAnaconda ANACONDA-SP8RTS|R|8|.44 Magnum\nCobra COBRA-MB2BB-HB|R|2|.38 Special\nCobra COBRA-MB2NS|R|2|.38 Special\nCobra SM2FO|R|2|.38 Special\nGrizzly GRIZZLY-SP4RTS|R|4.25|.357 Magnum\nKing Cobra KCOBRA-SB2BB|R|2|.357 Magnum\nKing Cobra KCOBRA-SB2BB-S|R|2|.357 Magnum\nKing Cobra KCOBRA-SB3BB|R|3|.357 Magnum\nKing Cobra KCOBRA-SB4TS|R|4|.357 Magnum\nKodiak KODIAK-SP4RTS|R|4.25|.44 Magnum\nPython PYTHON-BP4WTS|R|4.25|.357 Magnum\nPython PYTHON-BP6WTS|R|6|.357 Magnum\nPython PYTHON-SP2WCTS|R|2.5|.357 Magnum\nPython PYTHON-SP3WTS|R|3|.357 Magnum\nPython PYTHON-SP4WTS|R|4.25|.357 Magnum\nPython PYTHON-SP5WTS|R|5|.357 Magnum\nPython PYTHON-SP6WTS|R|6|.357 Magnum\n#Sturm, Ruger & Co.\nGP-141 (Blue)|R|4.19|.357 Magnum\nGP-161|R|6|.357 Magnum\nGP100 01757|R|5.5|.22 LR\nGP100 01761|R|3|.44 Special\nGP100 01775|R|4.2|10mm\nGP100 (NRA Wood Grip) 01758|R|4.2|.357 Magnum\nGP100 Match Champion 01755|R|4.2|.357 Magnum\nKGP-141|R|4.2|.357 Magnum\nKGP-141-MCF 01754|R|4.2|.357 Magnum\nKGP-161|R|6|.357 Magnum\nKGP-4327-7 (Satin Stainless) 01748|R|4.2|.327 Federal Magnum\nKGPF-331|R|3|.357 Magnum\nKLCR-357 (Black) 05450|R|1.88|.357 Magnum\nKLCR-357 (Black) Internal Lock 05450|R|1.88|.357 Magnum\nKRH-44 Redhawk|R|7.5|.44 Magnum\nKRH-444 Redhawk (Satin Stainless)|R|4.177|.44 Magnum\nKRH-445 Redhawk|R|5.5|.44 Magnum\nKRH-44R Redhawk|R|7.5|.44 Magnum\nKRH-45-4 Redhawk (Satin Stainless)|R|4.166|.45 Colt\nKRH-455 Redhawk|R|5.5|.45 Colt\nKSP-242-8 SP101 (Satin Grey) 05765|R|4.2|.22 LR\nKSP-321X SP101|R|2.25|.357 Magnum\nKSP-321XL SP101|R|2.25|.357 Magnum\nKSP-321XL-LG SP101|R|2.25|.357 Magnum\nKSP-32731X SP101|R|3.06|.327 Federal Magnum\nKSP-331X SP101|R|3.06|.357 Magnum\nKSP-341X SP101 05771|R|4.2|.357 Magnum\nKSP-821X SP101|R|2.25|.38 Special\nKSRH-2 Super Redhawk Alaskan 05303|R|2.5|.44 Magnum\nKSRH-2454 Super Redhawk Alaskan|R|2.5|.454 Casull\nKSRH-2480 Super Redhawk Alaskan|R|2.5|.480 Ruger\nKSRH-7 Super Redhawk|R|7.5|.44 Magnum\nKSRH-7454 Super Redhawk|R|7.5|.454 Casull\nKSRH-9 Super Redhawk|R|9.5|.44 Magnum\nLCP II 13747*|P|2.8|.22 LR\nLCP MAX 13748*|P|2.8|.380 ACP\nLCP MAX 13754*|P|2.8|.380 ACP\nLCP MAX 13763*|P|2.8|.380 ACP\nLCR 05456|R|1.87|9mm\nLCR 05452|R|1.875|.327 Federal Magnum\nLCR (Black)|R|1.87|.38 Special\nLCR (Matte Black) 05401 (no lock)|R|1.87|.38 Special\nLCR 05437A|R|3|.22 WMR\nLCR 05439A|R|1.875|.22 WMR\nLCR 5418|R|1.87|.38 Special\nLCR-22 (Black) 05410|R|1.87|.22 LR\nLCR-22 (Matte Black) 05410 (no lock)|R|1.87|.22 LR\nLCR-F|R|1.88|.38 Special\nLCR-FR|R|1.88|.38 Special\nLCRx 05430|R|1.875|.38 Special\nLCRx 05435|R|3|.22 LR\nLCRx 05460|R|1.87|.357 Magnum\nLCRx 05462|R|1.87|.327 Federal Magnum\nLCRx 05464|R|1.87|9mm\nLCRx 05444|R|3|.357 Magnum\nLCRx 05437B|R|3|.22 WMR\nLCRx 05439B|R|1.87|.22 WMR\nLCRx-3 (Black) 05431|R|3|.38 Special\nMark IV 40187*|P|5.5|.22 LR\nMark IV 40183*|P|5.5|.22 LR\nMax-9 03518*|P|3.2|9mm\nMax-9 03522*|P|3.2|9mm\nRedhawk 05032|R|4.2|.45 Colt\nRedhawk 05033|R|2.75|.357 Magnum\nRedhawk 05041|R|7.44|.44 Magnum\nRedhawk 05043|R|5.51|.44 Magnum\nRedhawk 05044|R|4.18|.44 Magnum\nRedhawk 05050|R|4.18|.45 Colt\nRedhawk 05051|R|2.72|.357 Magnum\nRedhawk 05059|R|4.2|.357 Magnum\nRedhawk 05060|R|5.5|.357 Magnum\nRedhawk 5028|R|2.75|.44 Magnum\nSP101 05773|R|4.2|.327 Federal Magnum\nSP101 05783|R|2.25|9mm\nSP101 Match Champion 05782|R|4.2|.357 Magnum\nSP101 05718A|R|2.25|.357 Magnum\nSP101 05719A|R|3.06|.357 Magnum\nSP101 05720A|R|2.25|.357 Magnum\nSP101 05737A|R|2.25|.38 Special\nSP101 05771A|R|4.2|.357 Magnum\nSP101 05782A|R|4.2|.357 Magnum\nSP101 05783A|R|2.25|9mm\nSP101 05784A|R|3|.327 Federal Magnum\nSP101 15702A|R|2.25|.357 Magnum\nSP101 05765A|R|4.2|.22 LR\nSP101 05773A|R|4.2|.327 Federal Magnum\nSuper GP100 05065|R|5.5|.357 Magnum\nSuper Redhawk 05507|R|7.5|.480 Ruger\nSuper Redhawk 05524|R|6.5|10mm\nSuper Redhawk 05526|R|9.5|.22 Hornet\n#Smith & Wesson\n442 UC Rubber Grip SKU 14286|R|1.875|.38 Special\n632 UC Rubber Grip SKU 14287|R|1.875|.32 H&R Magnum\n.500 Interchangeable Compensator SKU 163501A|R|8.375|.500 S&W Magnum\n10-14 (Wood Grip) SKU 150786|R|4|.38 Special\n17-9 Masterpiece SKU 150477A|R|6|.22 LR\n19-9 Classic SKU 12040|R|4.25|.357 Magnum\n19-9 PC K Comp SKU 12039|R|3|.357 Magnum\n19-9 SKU 13323|R|2.5|.357 Magnum\n22A-1 (Bull Barrel) SKU 107431|P|5.5|.22 LR\n22A-1 Gray Frame SKU 107412|P|5.5|.22 LR\n22A-1 SKU 107410|P|5.5|.22 LR\n25-15 (Blue) SKU 150256A|R|6.5|.45 Colt\n27-9 (Blue) SKU 150341A|R|6.5|.357 Magnum\n29-10 (Blue) SKU 150145A|R|6.5|.44 Magnum\n317 SKU 160221B|R|3|.22 LR\n317-3 (S&W Logo Grip) SKU 160221A|R|3|.22 LR\n325 Thunder Ranch (Matte Blk) SKU 170316A|R|4|.45 ACP\n327 SKU 170245A|R|2|.357 Magnum\n327 MPR8 SKU 170292A|R|5|.357 Magnum\n327-1 TRR8 SKU 170269A|R|5|.357 Magnum\n329PD SKU 163414A|R|4|.44 Magnum\n329PD (S&W Logo Grip) SKU 163414A|R|4|.44 Magnum\n340PD SKU 163062|R|2|.357 Magnum\n351 SKU 160228B|R|1.875|.22 WMR\n351 PD SKU 160228A|R|1.875|.22 WMR\n351C (Black) SKU 103351|R|1.875|.22 WMR\n36-10 Classic (Blue) SKU 150184|R|1.87|.38 Special\n360J SKU 11713|R|1.875|.357 Magnum\n360PD (S&W Logo Grip) SKU 163064|R|1.87|.357 Magnum\n432 UC Rubber Grip SKU 14288|R|1.875|.32 H&R Magnum\n432-UC SKU 14035|R|1.875|.32 H&R Magnum\n43C SKU 103043B|R|1.875|.22 LR\n43C (Matte Black) SKU 103043A|R|1.875|.22 LR\n442 CT Grip SKU 12643|R|1.875|.38 Special\n442-1 (Matte Black) SKU 178041|R|1.875|.38 Special\n442-2 SKU 162810B|R|1.875|.38 Special\n442-2 (Burnt Bronze Cerakote) SKU 13629|R|1.875|.38 Special\n442-2 (Internal Lock) SKU 162810A|R|1.875|.38 Special\n442-UC SKU 13996|R|1.875|.38 Special\n460 Hunter SKU 170262A|R|10.5|.460 S&W Magnum\n460 Hunter SKU 170280A|R|12|.460 S&W Magnum\n460 XVR SKU 163460A|R|8.375|.460 S&W Magnum\n460 XVR SKU 170350|R|3.5|.460 S&W Magnum\n460 XVR Hunter SKU 170339|R|14|.460 S&W Magnum\n460 XVR Hunter SKU 170339A|R|14|.460 S&W Magnum\n460V SKU 163465A|R|5|.460 S&W Magnum\n48-7 (Black) SKU 150717A|R|4|.22 WMR\n48-7 (Black) SKU 150718A|R|6|.22 WMR\n500 (Satin Stainless) SKU 163565|R|6.5|.500 S&W Magnum\n500 Hunter SKU 170231A|R|10.5|.500 S&W Magnum\n500 Hunter (Matte Silver) SKU 170299A|R|7.5|.500 S&W Magnum\n500 SKU 163500A|R|8.375|.500 S&W Magnum\n57-6 (Blue) SKU 150481A|R|6|.41 Magnum\n586-7 L-Comp SKU 170170|R|3|.357 Magnum\n586-8 (Blue) SKU 150908|R|6|.357 Magnum\n586-8 (Blue) SKU 150909|R|4|.357 Magnum\n60-14 SKU 162430|R|3|.357 Magnum\n60-14 (S&W Logo Grip) SKU 162420|R|2.12|.357 Magnum\n60-14 Lady Smith SKU 162414A|R|2.125|.357 Magnum\n60-15 (S&W Logo Grip) SKU 162430|R|3|.357 Magnum\n60-15 (NRA Engraved) SKU 12489|R|3|.357 Magnum\n60-15 Pro Series SKU 178013A|R|3|.357 Magnum\n610 Mountain Gun NIL 14042|R|4|10mm\n617 Mountain Gun NIL 14107|R|4.125|.22 LR\n617-6 (S&W Logo Grip) SKU 160578|R|6|.22 LR\n617-6 (S&W Logo Grip) SKU 160578A|R|6|.22 LR\n617-6 SKU 160584A|R|4|.22 LR\n625-8 (Satin Stnls) SKU 170161A|R|4|.45 ACP\n625-8 JM SKU 160936A|R|4|.45 ACP\n627-5 SKU 170210A|R|5|.357 Magnum\n627-5 SKU 170296B|R|5|.357 Magnum\n627-5 (Matte Silver) Performance Center SKU 170133A|R|2.625|.357 Magnum\n627-5 Pro Series SKU 178014A|R|4|.357 Magnum\n627-5 V Comp Two-Tone SKU 170296A|R|5|.357 Magnum\n629-6 SKU 170137B|R|4|.44 Magnum\n629-6 (Matte) SKU 170135A|R|2.625|.44 Magnum\n629-6 (Matte) SKU 170135B|R|2.625|.44 Magnum\n629-6 Classic SKU 163638A|R|6.5|.44 Magnum\n629-6 Classic SKU 163636A|R|5|.44 Magnum\n629-6 Compensated Hunter SKU 170181A|R|7.5|.44 Magnum\n629-6 Deluxe SKU 150714|R|6.5|.44 Magnum\n629-6 Deluxe 3\" SKU 150715|R|3|.44 Magnum\n629-6 Deluxe 3\" SKU 150715A|R|3|.44 Magnum\n629-6 Deluxe SKU 150714A|R|6.5|.44 Magnum\n629-6 SKU 163603A|R|4|.44 Magnum\n629-6 SKU 163606A|R|6|.44 Magnum\n629-6 Stealth Hunter (Matte Blk) SKU 170323A|R|7.5|.44 Magnum\n629-6 V Comp SKU 170137A|R|4|.44 Magnum\n629-7 (Black) SKU 170318|R|7.5|.44 Magnum\n629-8 Hunter SKU 170334|R|8.375|.44 Magnum\n63-5 Hi-Viz (Satin Stnls) SKU 162634|R|3|.22 LR\n632 UC TI 14350|R|1.875|.32 H&R Magnum\n632-UC SKU 14034|R|1.875|.32 H&R Magnum\n637-2 SKU 150467|R|1.875|.38 Special\n637-2 (S&W Logo Grip) SKU 163050|R|1.87|.38 Special\n637-2 (S&W Logo Grip) SKU 163050A|R|1.87|.38 Special\n637-2 Laser Grip SKU 163052A|R|1.875|.38 Special\n638-3 SKU 150468|R|1.875|.38 Special\n638-3 (Matte Silver) SKU 163070A|R|1.875|.38 Special\n638-3 (S&W Logo Grip) SKU 163070|R|1.87|.38 Special\n638-3 Laser Grip (Matte Silver) SKU 163071|R|1.87|.38 Special\n64-8 SKU 162506A|R|4|.38 Special\n640 Pro Series SKU 178044|R|2.125|.357 Magnum\n640-1 SKU 103690A|R|2.125|.357 Magnum\n640-1 SKU 150784|R|2.125|.357 Magnum\n640-3 SKU 163690|R|2.12|.357 Magnum\n642 SKU 10186|R|1.875|.38 Special\n642 SKU 10186A|R|1.875|.38 Special\n642 UC Rubber Grip SKU 14285|R|1.875|.38 Special\n642-1 (Matte Silver) SKU 178042|R|1.87|.38 Special\n642-1 (Matte Silver) SKU 178042A|R|1.87|.38 Special\n642-1 SKU 103810A|R|1.875|.38 Special\n642-2 (Rose Gold Cerakote) SKU 13632|R|1.87|.38 Special\n642-2 (S&W Logo Grip) SKU 163810|R|1.87|.38 Special\n642-2 Robins Egg Blue SKU 13631U|R|1.87|.38 Special\n642-2 (S&W Logo Grip) SKU 163810A|R|1.87|.38 Special\n642-2 IL REB CT Laser Grip SKU 12555|R|1.87|.38 Special\n642-2 Laser Grips SKU 163811A|R|1.875|.38 Special\n642-2 Range Kit Bundle SKU 13307|R|1.87|.38 Special\n642-2LS SKU 163808A|R|1.875|.38 Special\n642-UC SKU 13995|R|1.875|.38 Special\n647-1 SKU 170229A|R|12|.17 HMR\n648-2 SKU 12460|R|6|.22 WMR\n649-5 (S&W Logo Grip) SKU 163210|R|2.12|.357 Magnum\n66-8 Combat Magnum SKU 10061|R|2.75|.357 Magnum\n66-8 SKU 162662|R|4.25|.357 Magnum\n66-8 Combat Magnum SKU 10061A|R|2.75|.357 Magnum\n66-8 SKU 162662A|R|4.25|.357 Magnum\n67-5 SKU 162802A|R|4|.38 Special\n686 Mountain Gun NIL 14040|R|4|.357 Magnum\n686 Performance Center SKU 170346|R|2.5|.357 Magnum\n686-6 Competitor SKU 170319|R|6|.357 Magnum\n686-6 SKU 150713|R|3|.357 Magnum\n686-6 SKU 150853|R|3|.357 Magnum\n686-6 SKU 150855|R|7|.357 Magnum\n686-6 7 Shot SKU 164194A|R|4|.357 Magnum\n686-6 SKU 150712|R|6|.357 Magnum\n686-6 SKU 150712A|R|6|.357 Magnum\n686-6 SKU 150713A|R|3|.357 Magnum\n686-6 SKU 150853A|R|3|.357 Magnum\n686-6 SKU 150855A|R|7|.357 Magnum\n686-6 Plus SKU 150854|R|5|.357 Magnum\n686-6 Plus 7 Shot SKU 164198A|R|6|.357 Magnum\n686-6 Plus Pro Series SKU 178038|R|5|.357 Magnum\n686-6 Plus Pro Series SKU 178038A|R|5|.357 Magnum\n686-6 Plus SKU 150854A|R|5|.357 Magnum\n686-6 Plus 7 Shot SKU 164192A|R|2.5|.357 Magnum\n686-6 SKU 164222A|R|4|.357 Magnum\n686-6 SKU 164224A|R|6|.357 Magnum\n686-6 SSR SKU 178012A|R|4|.357 Magnum\n69 SKU 162069|R|4|.44 Magnum\n69 Combat Magnum SKU 10064|R|2.75|.44 Magnum\n69 Combat Magnum SKU 10064A|R|2.75|.44 Magnum\n940 Carry 9mm 14295|R|2.125|9mm\n940 Davidson's Exclusive 14328|R|2.125|9mm\n986 SKU 178055|R|5|9mm\nBodyguard 2.0 TS CA 14420*|P|2.75|.380 ACP\nBodyguard 2.0 TS CA BBF 14866*|P|2.75|.380 ACP\nBodyguard 2.0 TS CA BPF SAS 14863*|P|2.75|.380 ACP\nBodyguard 2.0 TS CA BTF 14884*|P|2.75|.380 ACP\nBodyguard 2.0 TS CA MBF 14888*|P|2.75|.380 ACP\nBodyguard 2.0 TS CA REBF SAS 14864*|P|2.75|.380 ACP\nBodyguard 2.0 TS CA SAS PPF 14862*|P|2.75|.380 ACP\nBodyguard 38 (Crimson Trace) SKU 10062|R|2|.38 Special\nBodyguard 38 (Matte Black) SKU 103038A|R|1.875|.38 Special\nBodyguard 38-1 SKU 103039|R|1.875|.38 Special\nBodyguard 38-1 Crimson Trace Laser SKU 12056|R|1.875|.38 Special\nBodyguard 38-1 Crimson Trace Laser SKU 12933|R|1.875|.38 Special\nM&P 10mm M2.0 5.6\" OR 10RD 14504*|P|5.625|10mm\nM&P 10mm M2.0 4.6\" OR 10RD 14505*|P|4.6|10mm\nM&P 10mm M2.0 4.6\" OR 10RD BBF 14867*|P|4.6|10mm\nM&P 10mm M2.0 5.6\" OR 10RD BBF 14869*|P|5.625|10mm\nM&P 340 (Crimson Trace Grips) SKU 163073|R|1.87|.357 Magnum\nM&P 340 (Matte Black) SKU 103072|R|1.87|.357 Magnum\nM&P 340 (S&W Logo Grip) SKU 163072|R|1.87|.357 Magnum\nM&P 40 Shield (FDE) SKU 13005|P|3.12|.40 S&W\nM&P 9 Shield (Blk) (Carry Kit) SKU 12550|P|3|9mm\nM&P 9 Shield (FDE) SKU 13004|P|3|9mm\nM&P 9 Shield (FDE) SKU 13286|P|3|9mm\nM&P 9 Shield (Gray) SKU 13285|P|3|9mm\nM&P 9 Shield (OD Green) SKU 13287|P|3|9mm\nM&P 9 Shield (OD Green) SKU 13691|P|3|9mm\nM&P Bodyguard 38 SKU 103039A|R|1.875|.38 Special\nM&P Bodyguard 38 w/CT Laser SKU 12056A|R|1.875|.38 Special\nM&P Bodyguard 38 w/Laser SKU 12933A|R|1.875|.38 Special\nM&P40 Shield SKU 187020|P|3.12|.40 S&W\nM&P40 Shield Hi Viz SKU 11906|P|3.12|.40 S&W\nM&P9 2.0 OR 14276*|P|4.25|9mm\nM&P9 2.0 OR 14277*|P|4|9mm\nM&P9 M2.0 14033*|P|4.25|9mm\nM&P9 M2.0 Compact 14032*|P|4|9mm\nM&P9 Metal OR 14278*|P|4.25|9mm\nM&P9 Metal OR 14279*|P|4|9mm\nM&P9 Shield (Blk) Hi Viz SKU 11905|P|3|9mm\nM&P9 Shield (Blk) SKU 187021|P|3|9mm\nM&P9 Shield (Blue Frame) SKU 13676|P|3|9mm\nM&P9 Shield (Burnt Bronze) SKU 13694|P|3|9mm\nM&P9 Shield (Dark Earth Frame) SKU 13689|P|3|9mm\nM&P9 Shield (Dark Earth Frame/Slide) SKU 13690|P|3|9mm\nM&P9 Shield (FDE Frame) SKU 13688|P|3|9mm\nM&P9 Shield (Northern Lights) SKU 13582|P|3.125|9mm\nM&P9 Shield (OD) SKU 14015|P|3|9mm\nM&P9 Shield (OD) SKU 14016|P|3|9mm\nM&P9 Shield (Pink Slide) SKU 13674|P|3|9mm\nM&P9 Shield (Purple Frame) SKU 13675|P|3|9mm\nM&P9 Shield (Robin's Egg Blue) SKU 13394|P|3|9mm\nM&P9 Shield (Robin's Egg Blue/Satin Aluminum) SKU 13583|P|3.125|9mm\nM&P9 Shield (Shark Grey Frame) SKU 13692|P|3|9mm\nM&P9 Shield (Teal Frame) SKU 13677|P|3|9mm\nM&P9 Shield (White Slide) SKU 13673|P|3|9mm\nM&P9 Shield Plus (Pink Slide) 14298*|P|3.1|9mm\nM&P9 Shield Plus (Purple Frame) 14299*|P|3.1|9mm\nM&P9 Shield Plus (SLV/REB) 14297*|P|3.1|9mm\nM&P9 Shield Plus 14031*|P|3.1|9mm\nM&P9 Shield Plus OR 10RD BBF 14868*|P|3.125|9mm\nM&P9 Shield Plus OR CA 10RD 14280*|P|3.125|9mm\nM27-9 SKU 150339A|R|4|.357 Magnum\nM29-10 SKU 150783|R|4|.44 Magnum\nM360 SKU 11749|R|1.875|.357 Magnum\nM360 SKU 12601 Survival Kit|R|1.875|.357 Magnum\nM422-2 SKU 150469|R|1.875|.38 Special\nM437 FDE Grip SKU 11926|R|1.875|.38 Special\nM442 SKU 150544|R|1.875|.38 Special\nM442-1 SKU 150785|R|1.875|.38 Special\nM460 SKU 11626|R|7.5|.460 S&W Magnum\nM500 SKU 163504A|R|4|.500 S&W Magnum\nM610-3 SKU 12462|R|6.5|10mm\nM610-3 SKU 12463|R|3.875|10mm\nM629-6 SKU 170320|R|6|.44 Magnum\nM629-6 SKU 170320B|R|6|.44 Magnum\nM637-2 SKU 170347|R|1.875|.38 Special\nM642-1 SKU 150972|R|1.875|.38 Special\nM642-1 SKU 150972A|R|1.875|.38 Special\nM642-2 SKU 150466|R|1.875|.38 Special\nM642-2 SKU 150466A|R|1.875|.38 Special\nM69 SKU 162069A|R|4.25|.44 Magnum\nM929 170341|R|6.5|9mm\nM929 SKU 170341A|R|6.5|9mm\nM929 SKU 170341B|R|6.5|9mm\nModel 10 Classic 4\" 14074|R|4|.38 Special\nModel 19-10 No Lock 14046|R|4.25|.357 Magnum\nModel 36 Classic 14076|R|1.88|.38 Special\nPC 637-2 SKU 170349|R|1.875|.38 Special\nPC 637-2 SKU 170349A|R|1.875|.38 Special\nPC 686-6 Plus SKU 11760|R|5|.357 Magnum\nPC 686-6 Vented SKU 11759|R|4|.357 Magnum\nPC Bodyguard 2.0 CC TS CA 14419*|P|2.875|.380 ACP\nPC Bodyguard 2.0 CC TS CA BTF 14883*|P|2.875|.380 ACP\nPC Bodyguard 2.0 CC TS CA MBF 14887*|P|2.875|.380 ACP\nPC Bodyguard 2.0 CC TS MS BBF 14870*|P|2.875|.380 ACP\nPC M&P9 M2.0 AF Carry Comp 10RD 14773*|P|4.25|9mm\nPC M&P9 M2.0 Compact Carry Comp 10RD 14774*|P|4.25|9mm\nPC M19-10 K-Comp 2.5\" 14451|R|2.5|.357 Magnum\nPC M500 Hi Viz Fiber Optic SKU 11623|R|3.5|.500 S&W Magnum\nPC M642-2 SKU 170348|R|1.875|.38 Special\nPC M642-2 SKU 170348A|R|1.875|.38 Special\nPC M986 SKU 10227|R|2.5|9mm\nPC Shield X CC TLC1 TS 10RD 14775*|P|3.625|9mm\nPC Shield X CC TLCI TS 10RD BTF 14886*|P|3.625|9mm\nBodyguard 2.0 TLCI MS TS RFX1 14788*|P|2.75|.380 ACP\nSD40 VE Hi Viz SKU 11908|P|4|.40 S&W\nSD40 VE SKU 123403|P|4|.40 S&W\nSD40 VE SKU 13049|P|4|.40 S&W\nSD9 VE 11907*|P|4|9mm\nSD9VE 4\" CA Comp SKU 123903*|P|4|9mm\nSD9VE CA Comp SKU 13577 (Magpul FDE)*|P|4|9mm\nSD9VE CA Comp SKU 13578 (OD Green)*|P|4|9mm\nSD9VE CA Comp SKU 13579 (Bull Shark Grey)*|P|4|9mm\nSD9VE CA Comp SKU 13580 (REB)*|P|4|9mm\nSD9VE CA Comp Slide SKU 13576 (Armor Black)*|P|4|9mm\nShield X 9mm TS MS TLC1 10RD 14459*|P|3.5|9mm\nShield X 9mm TS MS TLCI 10RD CA BTF 14885*|P|3.5|9mm\nShield X 9mm TS MS TLCI 10RD MBF 14890*|P|3.5|9mm\nShield X 9mm TS MS TLCI BBF 14871*|P|3.5|9mm\nSKU 13331 (350 Legend revolver)|R|7.5|.350 Legend\nSW22 Victory SKU 108490*|P|5.5|.22 LR\n#Walther\nP22 CA (Black Slide) Crushed Orchid Grip|P|3.42|.22 LR\nP22 CA (Black Slide) Pink Champagne Grip|P|3.42|.22 LR\nP22 CA (Black Slide) Tungsten Grey Grip|P|3.42|.22 LR\nP22 CA (Black)|P|3.42|.22 LR\nP22 CA (FDE)|P|3.42|.22 LR\nP22 CA (Full FDE)|P|3.42|.22 LR\nP22 CA (Grey Slide) Grey Grip|P|3.42|.22 LR\nP22 CA (Military)|P|3.42|.22 LR\nP22 CA (Nickel Slide) Angel Blue Grip|P|3.42|.22 LR\nP22 CA Target (Black)|P|5.04|.22 LR\nP22 CA Target (Nickel)|P|5.04|.22 LR\nP22CA (Nickel)|P|3.42|.22 LR\nPDP 4.0\" Compact*|P|4|9mm\nPDP 4.0\" Compact* Alloy Gray|P|4|9mm\nPDP 4.5\" Full Size*|P|4.5|9mm\nPDP 4.5\" Full Size* Alloy FDE|P|4.5|9mm\nPDP 4.5\" Full Size* Alloy Gray|P|4.5|9mm\nPDP 4.5\" Full Size* Alloy OD Green|P|4.5|9mm\n#Beretta\n3032 Alleycat|P|2.4|.32 ACP\n3032 Tomcat|P|2.4|.32 ACP\n3032 Tomcat Inox|P|2.4|.32 ACP\n92FS|P|4.9|9mm\n92FS Black Inox|P|4.92|9mm\n92FS Brigadier|P|4.92|9mm\n92FS Brigadier Inox|P|4.92|9mm\n92FS Compact Type M|P|4.3|9mm\n92FS Inox|P|4.92|9mm\n92FS Inox Lasergrips|P|4.92|9mm\n92FS OD Green|P|4.9|9mm\n92FS Type M9A1|P|5|9mm\n92FS Vertec Inox|P|4.7|9mm\n92FS Vertec Inox Lasergrips|P|4.52|9mm\n92G Elite A1|P|4.5|9mm\n92G Elite II J92GE20|P|4.7|9mm\n92G-SD (Matte Black) J92GSD1|P|5|9mm\n96|P|4.9|.40 S&W\n96 Black Inox|P|4.92|.40 S&W\n96 Brigadier|P|4.92|.40 S&W\n96 Brigadier Inox|P|4.92|.40 S&W\n96 Inox|P|4.92|.40 S&W\n96 Vertec Inox|P|4.7|.40 S&W\n96G Elite A1|P|4.5|.40 S&W\n96G Elite II|P|4.7|.40 S&W\n96G-SD|P|5|.40 S&W\nJ92F300CA 92FS (Cerakote)|P|4.9|9mm\nJ92F700CA 92FS Brigadier (Cerakote)|P|4.92|9mm\nJ92M9A0CA M9 Commercial (Cerakote)|P|4.9|9mm\nJS92M9A1CA 92FS Type M9A1 (Cerakote)|P|5|9mm\nM9 Commercial|P|4.9|9mm\nPX4 Storm Type F|P|4|.40 S&W\nPX4 Storm Type F JXF9F20|P|4|9mm\nPX4 Storm Type G|P|4|9mm\nPX4 Storm Type G|P|4|.40 S&W\n#Valtro\n1998 A-1|P|5|.45 ACP\n#Kimber\n2K11 Pro Black (Comp)(OR Adj)*|P|4.25|9mm\n2K11 Pro Royal (OR Fixed)*|P|4.25|9mm\n2K11 Stainless (Comp)(OR Adj)*|P|5|9mm\n2K11 Target*|P|5|9mm\nCompact CDP II|P|4|.45 ACP\nCustom CDP II|P|5|.45 ACP\nCustom II|P|5|.45 ACP\nCustom LW (Shadow Ghost) 45ACP*|P|5|.45 ACP\nCustom LW (Shadow Ghost) 9mm*|P|5|9mm\nCustom Target II|P|5|.45 ACP\nCustom TLE II|P|5|.45 ACP\nCustom TLE/RL II|P|5|.45 ACP\nEclipse Custom II|P|5|10mm\nEclipse Custom II|P|5|.45 ACP\nEclipse Pro II|P|4|.45 ACP\nEclipse Target II|P|5|.45 ACP\nEclipse Ultra II|P|3|.45 ACP\nGold Match II|P|5|.45 ACP\nK6s (Brushed Steel)|R|2|.357 Magnum\nK6s (Deluxe Carry)|R|2|.357 Magnum\nK6s (Laser Grip) (Brushed Steel)|R|2|.357 Magnum\nK6s (Satin)|R|2|.357 Magnum\nK6s DASA 2|R|2|.357 Magnum\nK6s DASA 3|R|3|.357 Magnum\nK6s DASA 4 Target|R|4|.357 Magnum\nK6s DASA 4\" Combat|R|4|.357 Magnum\nK6s DASA 4\" Target GFO|R|4|.357 Magnum\nK6s DC (NS)|R|2|.357 Magnum\nK6s Stainless|R|3|.357 Magnum\nK6s Stainless 2|R|2|.357 Magnum\nK6s Stainless 3|R|3|.357 Magnum\nK6xs Carry|R|2|.38 Special\nPro Carry HD II|P|4|.45 ACP\nPro Carry HD II Super|P|4|.38 Super\nPro Carry II|P|4|.45 ACP\nPro CDP II|P|4|.45 ACP\nRapide (Dawn) 45ACP*|P|5|.45 ACP\nRapide (Dawn) 9mm*|P|5|9mm\nRaptor II|P|5|.45 ACP\nStainless Gold Match II|P|5|.45 ACP\nStainless II|P|5|.45 ACP\nStainless Raptor II|P|5|.45 ACP\nStainless Target 10mm II|P|5|10mm\nStainless Target 9mm II|P|5|9mm\nStainless TLE II|P|5|.45 ACP\nStainless TLE/RL II|P|5|.45 ACP\nStainless Pro Carry II|P|4|.45 ACP\nStainless Target II|P|5|.45 ACP\nStainless Ultra Carry II|P|3|.45 ACP\nSuper Match II|P|5|.45 ACP\nTactical Custom II|P|5|.45 ACP\nUltra Carry II|P|3|.45 ACP\nUltra CDP II|P|3|.45 ACP\nUltra Covert II|P|3|.45 ACP\nUltra Raptor II|P|3|.45 ACP\nWarrior II|P|5|.45 ACP\n#CZ (Ceska Zbrojovka)\n40 B (Black) 01700|P|4.37|.40 S&W\n75 Compact 01197|P|3.9|.40 S&W\n75 SA (Black) 01151|P|4.692|.40 S&W\n83 (Glossy Blue) 01301|P|3.81|.380 ACP\nCZ 2075 RAMI 01750|P|3|9mm\nCZ 2075 RAMI 01751|P|3|.40 S&W\nCZ 75 B (Black) 01120|P|4.58|.40 S&W\nCZ 75 B SA (Black) 01150|P|4.593|9mm\nCZ 75 Tactical 01100|P|4.72|9mm\nCZ 75 TS 01171|P|5.4|.40 S&W\nCZ 75 TS 01172|P|5.4|9mm\nCZ 97 B (Black) 01401|P|4.658|.45 ACP\nCZ P-10C OR CA 01584*|P|4|9mm\n#Magnum Research\nDesert Eagle DE44CA (Black)|P|6|.44 Magnum\nDesert Eagle DE44CABB (Burnt Bronze)|P|6|.44 Magnum\nDesert Eagle DE44CABC (Brushed Chrome)|P|6|.44 Magnum\nDesert Eagle DE44CAG (Gold)|P|6|.44 Magnum\nDesert Eagle DE44CAPC (Polished Chrome)|P|6|.44 Magnum\nDesert Eagle DE44CATU (Tungsten)|P|6|.44 Magnum\n#Heckler & Koch\nP2000 SK-V3|P|3.3|.40 S&W\nP2000 SK-V3|P|3.3|9mm\nP2000 SK-V3 .40 (Columbus GA import)|P|3.3|.40 S&W\nP2000 SK-V3 9mm (Columbus GA import)|P|3.3|9mm\nP2000 SK-V3 US|P|3.3|9mm\nP2000-V2|P|3.66|9mm\nP2000-V2|P|3.66|.40 S&W\nP2000-V2 .40 (Columbus GA import)|P|3.66|.40 S&W\nP2000-V2 9mm (Columbus GA import)|P|3.66|9mm\nP2000-V3|P|3.66|9mm\nP2000-V3|P|3.66|.40 S&W\nP2000-V3 (FDE Frame)|P|3.66|9mm\nP2000-V3 (OD Green)|P|3.66|9mm\nP2000-V3 .40 (Columbus GA import)|P|3.66|.40 S&W\nP2000-V3 9mm (Columbus GA import)|P|3.66|9mm\nP2000-V3 9mm Cobalt|P|3.3|9mm\nP2000-V3 9mm FDE/Tungsten|P|3.3|9mm\nP2000-V3 9mm GRN/Tungsten|P|3.3|9mm\nP2000-V3 9mm RAL8000|P|3.3|9mm\nP2000-V3 9mm Tungsten|P|3.3|9mm\nP2000-V3 Midnight Bronze Slide|P|3.66|9mm\nP2000-V3 US|P|3.66|9mm\nP2000SK-V2|P|3.27|9mm\nP2000SK-V2|P|3.27|.40 S&W\nP2000SK-V2 .40 (Columbus GA import)|P|3.27|.40 S&W\nP2000SK-V2 9mm (Columbus GA import)|P|3.27|9mm\nVP9 Match*|P|5.51|9mm\nVP9 OR*|P|4.09|9mm\nVP9*|P|4.09|9mm\nVP9F Bear*|P|4.5|9mm\nVP9F SCS*|P|4.5|9mm\nVP9F*|P|4.5|9mm\nVP9K SCS*|P|4.09|9mm\nVP9K*|P|4.09|9mm\nVP9L Bear*|P|5|9mm\nVP9L OR*|P|5|9mm\nVP9SK OR*|P|3.39|9mm\nVP9X Bear*|P|4.09|9mm\n#Rock Island Armory (Armscor)\nAP9 FS|P|4.5|9mm\nAP9 MS|P|3.8|9mm\nCitadel M1911-A1 FS|P|5|.45 ACP\nECS (Stainless 2)|P|3.5|.45 ACP\nECS (Stainless)|P|3.5|.45 ACP\nEFS (Blue)|P|5|.45 ACP\nEFS (Cerakote Gun Metal Gray)|P|5|.45 ACP\nEFS (Stainless)|P|5|.45 ACP\nEFS M1911 AL-FS|P|5|.45 ACP\nEFS Tact 11 (Cobalt Grey/FDE)|P|5|.45 ACP\nFSR 38|R|2|.38 Special\nHigh Standard 1911 A-1|P|5|.45 ACP\nM1911 A1 FS PSA Standard 57007|P|5|.45 ACP\nM1911 AL-FS High Standard Matte Nickel|P|5|.45 ACP\nM1911-A1 (Blue)|P|5|.45 ACP\nM206 (Blue)|R|2.125|.38 Special\nM206 Revolver|R|3|.38 Special\nMAPP1 MS|P|3.8|9mm\nRIA 1911 (Nickel)|P|5.16|.38 Super\nRIA 1911 (Parkerized)|P|5.16|.38 Super\nRIA M1911-A1 FS Match (Blue)|P|5|.45 ACP\nRIA M1911-A1 Target (Blue)|P|5|.45 ACP\nRock Island 1911 A-1 CS (Blue)|P|3.5|.45 ACP\nRock Island 1911 A-1 G.I. (Parkerized) 51421|P|5|.45 ACP\nRock Island 1911 A-1 GI MS (Blue)|P|4|.45 ACP\nRock Island 1911 A-2 GI FS (Blue)|P|5|.45 ACP\nTaylor Tactical M1911 A1-FS Arch Check Grip 51464|P|5|.45 ACP\nTaylor Tactical M1911 A1-FS Std. Grip 51461|P|5|.45 ACP\nTaylor's Tactical M1911-A1 FS Arch Check Grip|P|5|.45 ACP\nTaylor's Tactical M1911-A1 FS (Black) Std. Grip|P|5|.45 ACP\n#European American Armory\nWindicator EARB38|R|2|.38 Special\n#Seecamp\nLWS 32 CA Edition (Blk)|P|2.13|.32 ACP\nLWS 32 CA Edition (Milford, CT)|P|2.13|.32 ACP\nLWS 32 CA Edition (Southwick, MA) (Stnls)|P|2.13|.32 ACP\n#North American Arms\nNAA-22LR|R|1.125|.22 LR\nNAA-22LR-GOOD|R|1.125|.22 LR\nNAA-22LR-HG|R|1.125|.22 LR\nNAA-22LR-ORCHID|R|1.125|.22 LR\nNAA-22MS|R|1.125|.22 WMR\nNAA-22MS-HG|R|1.125|.22 WMR\nNAA-22MS-ROSE|R|1.125|.22 WMR\nNAA-PUG-D|R|1|.22 WMR\nNAA-PUG-D-HG|R|1|.22 WMR\n#Strayer Voigt (Infinity)\nInfinity Comp. Target|P|5.19|.45 ACP\nInfinity Trad. Target Pistol|P|5|.45 ACP\n#Fabrique Nationale\nFN Five-seveN (Black) (FNH USA Fredericksburg, VA)|P|4.75|5.7x28mm\nFN Five-seveN (FDE) (FNH USA Fredericksburg, VA)|P|4.75|5.7x28mm\n#Standard Manufacturing\nS333|R|1.25|.22 WMR\nS333 Thunderstruck Gen III|R|2.25|.22 WMR\n#Camdon Defense\nCD-15 (BLK)|P|9.85|5.56 NATO\n#Juggernaut Tactical\nJT-9 SSP|P|8.5|9mm\nJT-9 SSP-BB|P|8.5|9mm\nJT-9 SSP-DAF|P|8.5|9mm\nJT-9 SSP-DBB|P|8.5|9mm\nJT-9 SSP-DFDE|P|8.5|9mm\nJT-9 SSP-DRD|P|8.5|9mm\nJT-9 SSP-DTAF|P|8.5|9mm\nJT-9 SSP-FDE|P|8.5|9mm\nJT-9 SSP-FDEC|P|8.5|9mm\nJT-9 SSP-GRC|P|8.5|9mm\nJT-9 SSP-OD|P|8.5|9mm\nJT-9 SSP-SG|P|8.5|9mm\nJT15-SSP|P|8.5|5.56 NATO\nJT15-SSP-AB|P|8.5|5.56 NATO\nJT15-SSP-DAF|P|8.5|5.56 NATO\nJT15-SSP-DBB|P|8.5|5.56 NATO\nJT15-SSP-DFDE|P|8.5|5.56 NATO\nJT15-SSP-DRD|P|8.5|5.56 NATO\nJT15-SSP-DTAF|P|8.5|5.56 NATO\nJT15-SSP-FDE|P|8.5|5.56 NATO\nJT15-SSP-FDEC|P|8.5|5.56 NATO\nJT15-SSP-GRC|P|8.5|5.56 NATO\nJT15-SSP-OD|P|8.5|5.56 NATO\nJT15-SSP-SG|P|8.5|5.56 NATO\n#Second Amendment Zone\nP320|P|3.9|9mm\n#Henry Repeating Arms\nH016BDA|R|4|.22 LR\nH016GD|R|4|.22 LR\nH016GDA|R|4|.22 LR\nH017BDM|R|4|.357 Magnum\nH017BDMA|R|4|.357 Magnum\nH017GDM|R|4|.357 Magnum\nH017GDMA|R|4|.357 Magnum\n#CTF Manufacturing\nBEL|P|7.5|5.56 NATO\n#Girsan (EAA)\nMC P35 CAL (Blk Chrome/Rose Gold)*|P|4.87|9mm\nMC P35 CAL Liberador (Gold)*|P|4.87|9mm\nMC P35 CAL Liberador*|P|4.87|9mm\nMC P35*|P|4.87|9mm\nMC-14T*|P|4.25|.380 ACP\n#Rost Martin\nRM1C Black OSP*|P|4|9mm\nRM1C FDE OSP*|P|4|9mm\nRM1C Gray OSP*|P|4|9mm\nRM1C ODG*|P|4|9mm\nRM1CBLKOSP10CA (Comp)*|P|4|9mm\nRM1CXBLKOSP10CA (Comp)*|P|4|9mm\nRM1CXBLKOSP10CA*|P|4|9mm\nRM1FBLKOSP10CA*|P|4.5|9mm\nRM1SBLKOSP10CA (Comp)*|P|3.6|9mm\nRM1SBLKOSP10CA*|P|3.6|9mm\n#Century Arms\nMETE MC9 Black HG7651CA-N*|P|3.2|9mm\nMETE MC9 FDE HG7651CAD-N*|P|3.2|9mm\nMETE MC9 Black Slide/FDE Frame HG7651CABD-N*|P|3.2|9mm\nMETE MC9L Black HG7884CA-N*|P|3.2|9mm\nMETE MC9L Black Slide/FDE Frame HG7884CABD-N*|P|3.2|9mm\nMETE MC9L FDE HG7884CAD-N*|P|3.2|9mm\nMETE MC9LS Black HG7885CA-N*|P|3.6|9mm\nMETE MC9LS Black Slide/FDE Frame HG7885CABD-N*|P|3.6|9mm\nMETE MC9LS FDE HG7885CAD-N*|P|3.6|9mm\n#Shadow Systems\nDR920P SS-2239-CA*+|P|4.5|9mm\nDR920P SS-2240-CA*+|P|4.5|9mm\nMR920 SS-1039-CA*+|P|4|9mm\nMR920 SS-1040-CA*+|P|4|9mm\nMR920 SS-1052-CA*+|P|4|9mm\nXR920 SS-3039-CA*+|P|4|9mm\nXR920 SS-3040-CA*+|P|4|9mm\nXR920 SS-3052-CA*+|P|4|9mm\n#Biofire\nSmart Gun*|P|4.69|9mm\nSmart Gun* (Black)|P|4.69|9mm\nSmart Gun* (Dark Terra)|P|4.69|9mm\nSmart Gun* (Orbital White)|P|4.69|9mm\n#KelTec\nP15 Green (P15GRN)*|P|4|9mm\nP15 Tan (P15TAN)*|P|4|9mm\nP15*|P|4|9mm\n#Staccato\nHD C3.6*|P|3.6|9mm\nHD C4X*|P|4|9mm\nHD P4*|P|4|9mm\nP4*|P|4|9mm\n#Derya\nDY9*+|P|3.86|9mm\nDY9Z*+|P|3.54|9mm\n#Heritage Manufacturing\nRoscoe|R|3|.38 Special\n#Tisas\nPX-9 Duty CA*|P|4.1|9mm\n#Diamondback Firearms\nSDR DB0700S001 (Black)|R|2|.357 Magnum\nSDR DB0700S701 (Polished Stainless)|R|2|.357 Magnum\nSDR DB0700S711 (Glass Bead)|R|2|.357 Magnum\nSDR DB075AS701 (Polished Stainless)|R|2|.357 Magnum\n#Shark Coast Customs / SIG\nSCC Cali 1*|P|3.1|9mm\nSCC Cali 2*|P|3.1|9mm\nSCC Cali 3*|P|3.1|9mm\nSCC Cali 4*|P|3.1|9mm\nSCC Cali 5*|P|3.1|9mm\n#Manurhin\nMR73 Gendarmerie 4\"|R|4|.357 Magnum\n#Archon Firearms\nType B*|P|4.3|9mm\n";
+const SITES = {"Nighthawk Custom": "https://www.nighthawkcustom.com", "Sig Sauer": "https://www.sigsauer.com", "Glock": "https://us.glock.com", "Guncrafter Industries": "https://www.guncrafterindustries.com", "Springfield Armory": "https://www.springfield-armory.com", "Dan Wesson": "https://www.dan-wesson.com", "FMK Firearms": "https://www.fmkfirearms.com", "German Sport Guns": "https://www.americantactical.us", "Franklin Armory": "https://www.franklinarmory.com", "FN America": "https://fnamerica.com", "Fabrique Nationale": "https://fnamerica.com", "Browning": "https://www.browning.com", "Charter Arms": "https://www.charterfirearms.com", "Taurus": "https://www.taurususa.com", "Les Baer": "https://www.lesbaer.com", "Wilson Combat": "https://www.wilsoncombat.com", "Kahr Arms": "https://www.kahr.com", "Colt": "https://www.colt.com", "Sturm, Ruger & Co.": "https://www.ruger.com", "Smith & Wesson": "https://www.smith-wesson.com", "Walther": "https://waltherarms.com", "Beretta": "https://www.beretta.com/en-us", "Kimber": "https://www.kimberamerica.com", "CZ (Ceska Zbrojovka)": "https://cz-usa.com", "Magnum Research": "https://www.magnumresearch.com", "Heckler & Koch": "https://hk-usa.com", "Rock Island Armory (Armscor)": "https://www.armscor.com", "European American Armory": "https://www.eaacorp.com", "Girsan (EAA)": "https://www.eaacorp.com", "Seecamp": "https://www.seecamp.com", "North American Arms": "https://northamericanarms.com", "Strayer Voigt (Infinity)": "https://www.infinitfirearms.com", "Henry Repeating Arms": "https://www.henryusa.com", "Rost Martin": "https://rostmartin.com", "Century Arms": "https://www.centuryarms.com", "Shadow Systems": "https://shadowsystemscorp.com", "Biofire": "https://www.biofire.io", "KelTec": "https://www.keltecweapons.com", "Staccato": "https://staccato2011.com", "Heritage Manufacturing": "https://www.heritagemfg.com", "Diamondback Firearms": "https://www.diamondbackfirearms.com", "Archon Firearms": "https://archonfirearms.com"};
+let PHOTOS = {}; // baseName -> data URI, loaded from photos.json
+
+// ---------- data prep ----------
+const GUNS = [];
+let mfr = null;
+RAW.split("\n").forEach(line => {
+  if (!line.trim()) return;
+  if (line[0] === "#") { mfr = line.slice(1); return; }
+  const [model, t, bl, cal] = line.split("|");
+  GUNS.push({ id: GUNS.length, mfr, model, t, bl: parseFloat(bl), cal });
+});
+const MFRS = [...new Set(GUNS.map(g => g.mfr))].sort((a,b)=>a.localeCompare(b));
+const calCount = {}; GUNS.forEach(g => calCount[g.cal] = (calCount[g.cal]||0)+1);
+const CALS = Object.keys(calCount).sort((a,b)=>calCount[b]-calCount[a]);
+
+// maker colour (stable hue per maker)
+function hue(s){let h=0;for(const c of s)h=(h*31+c.charCodeAt(0))%360;return h}
+const MCOL = {}; MFRS.forEach(m => { const h = hue(m); MCOL[m] = {fg:`hsl(${h} 18% 72%)`, bg:`linear-gradient(135deg,hsl(${h} 30% 20%),hsl(${(h+40)%360} 25% 12%))`}; });
+
+// clean model name for search queries: drop SKUs, codes in parens, CA markers
+const SHORT_MFR = {"Sturm, Ruger & Co.":"Ruger","CZ (Ceska Zbrojovka)":"CZ","Rock Island Armory (Armscor)":"Rock Island Armory","Strayer Voigt (Infinity)":"Infinity","Girsan (EAA)":"Girsan","Shark Coast Customs / SIG":"Shark Coast Customs","Heckler & Koch":"HK","Fabrique Nationale":"FN","Staccato":"Staccato"};
+function baseName(g){
+  let m = g.model
+    .replace(/\(.*?\)/g," ")
+    .replace(/\bSKU\s*\w+/gi," ")
+    .replace(/[*+]/g," ")
+    .replace(/\b\d{5,}\w*\b/g," ")
+    .replace(/\b(CA|COMP|PAC|OSP|BBF|BTF|MBF|REBF|SAS|PPF|MS|TS|NIL|UN-WD|BLK|ORCHID|GOOD|HG|ROSE)\b/gi," ")
+    .replace(/-?\s*\d{5}\b/g," ")
+    .replace(/\s+/g," ").trim();
+  if (!m) m = g.model.replace(/[*+]/g,"");
+  return `${SHORT_MFR[g.mfr]||g.mfr} ${m}`.trim();
+}
+GUNS.forEach(g => { g.base = baseName(g); g.hay = (g.mfr+" "+g.model+" "+g.cal+" "+g.base+" "+(g.t==="P"?"pistol":"revolver")).toLowerCase(); });
+
+// ---------- UI state ----------
+const S = { q:"", t:"", cal:"", mfr:"", sort:"mfr", view:"grid" };
+const $ = id => document.getElementById(id);
+$("total").textContent = GUNS.length.toLocaleString();
+$("mfrs").textContent = MFRS.length;
+CALS.forEach(c => $("cal").insertAdjacentHTML("beforeend", `<option value="${esc(c)}">${esc(c)} (${calCount[c]})</option>`));
+MFRS.forEach(m => $("mfr").insertAdjacentHTML("beforeend", `<option value="${esc(m)}">${esc(m)}</option>`));
+// quick caliber chips
+["9mm",".38 Special",".357 Magnum",".45 ACP",".22 LR",".40 S&W",".380 ACP",".44 Magnum","10mm"].forEach(c=>{
+  $("chips").insertAdjacentHTML("beforeend", `<button class="chip" data-cal="${esc(c)}">${esc(c)}</button>`);
+});
+
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+
+function filtered(){
+  const words = S.q.toLowerCase().split(/\s+/).filter(Boolean);
+  let r = GUNS.filter(g => (!S.t||g.t===S.t) && (!S.cal||g.cal===S.cal) && (!S.mfr||g.mfr===S.mfr) && words.every(w=>g.hay.includes(w)));
+  const by = {
+    "mfr": (a,b)=>a.mfr.localeCompare(b.mfr)||a.model.localeCompare(b.model,undefined,{numeric:true}),
+    "model": (a,b)=>a.model.localeCompare(b.model,undefined,{numeric:true}),
+    "cal": (a,b)=>a.cal.localeCompare(b.cal)||a.mfr.localeCompare(b.mfr),
+    "bl-asc": (a,b)=>a.bl-b.bl||a.mfr.localeCompare(b.mfr),
+    "bl-desc": (a,b)=>b.bl-a.bl||a.mfr.localeCompare(b.mfr)
+  }[S.sort];
+  return r.sort(by);
+}
+
+function thumb(g, big){
+  const c = MCOL[g.mfr];
+  // scale by barrel: longer barrel = wider drawing
+  const w = Math.max(55, Math.min(96, 52 + g.bl*6.5));
+  const ph = PHOTOS[g.base];
+  const badges = big?"":`<span class="badge">${g.t==="P"?"Pistol":"Revolver"}</span><span class="cal">${esc(g.cal)}</span>`;
+  if (ph) return `<div class="thumb photo">${badges}<img loading="lazy" alt="${esc(g.base)}" src="${ph}"></div>`;
+  return `<div class="thumb photo">${badges}
+    <svg viewBox="0 0 200 110" style="width:${w}%;color:#111316;filter:none"><use href="#${g.t==="P"?"pistol":"revolver"}"/></svg></div>`;
+}
+function card(g){
+  return `<div class="card" data-id="${g.id}" tabindex="0">${thumb(g)}
+   <div class="meta"><div class="mk">${esc(g.mfr)}</div><div class="md">${esc(g.model)}</div>
+   <div class="bl">${g.t==="P"?"Pistol":"Revolver"} · ${g.bl}" barrel · ${esc(g.cal)}</div></div></div>`;
+}
+
+let LIST=[], shown=0; const PAGE=60;
+function render(){
+  LIST = filtered(); shown = 0;
+  $("grid").innerHTML = "";
+  $("count").textContent = `${LIST.length.toLocaleString()} of ${GUNS.length.toLocaleString()} handguns`;
+  $("empty").hidden = LIST.length>0;
+  more();
+}
+function more(){
+  if (shown>=LIST.length) return;
+  $("grid").insertAdjacentHTML("beforeend", LIST.slice(shown, shown+PAGE).map(card).join(""));
+  shown += PAGE;
+}
+new IntersectionObserver(e=>{ if(e[0].isIntersecting) more(); },{rootMargin:"600px"}).observe($("sentinel"));
+
+// ---------- links ----------
+const enc = encodeURIComponent;
+function links(g){
+  const b = g.base, full = `${g.mfr} ${g.model.replace(/[*+]/g,"")}`;
+  const site = SITES[g.mfr];
+  return {
+    pos: [
+      ["yt","▶","YouTube reviews",`Video reviews of the ${b}`,`https://www.youtube.com/results?search_query=${enc(b+" review")}`],
+      ["yt","▶","YouTube range tests","Shooting / torture tests",`https://www.youtube.com/results?search_query=${enc(b+" range test")}`],
+      ["pos","★","Written reviews","Gun press & blog reviews",`https://www.google.com/search?q=${enc(b+" review")}`],
+      ["pos","✓","Owner praise","\"best\" / long-term owner reports",`https://www.google.com/search?q=${enc(b+" long term review owner")}`]
+    ],
+    neg: [
+      ["yt","▶","YouTube: problems","Malfunctions, flaws, complaints",`https://www.youtube.com/results?search_query=${enc(b+" problems")}`],
+      ["neg","!","Known issues","Recalls, failures, common complaints",`https://www.google.com/search?q=${enc(b+" problems issues recall")}`],
+      ["neg","✕","Negative owner reviews","\"don't buy\" / regret threads",`https://www.google.com/search?q=${enc(b+" negative review don't buy")}`],
+      ["yt","▶","YouTube: honest / cons","Pros & cons breakdowns",`https://www.youtube.com/results?search_query=${enc(b+" honest review cons")}`]
+    ],
+    shop: [
+      ["shop","$","Guns.com","Listings for this model",`https://www.google.com/search?q=${enc("site:guns.com "+b)}`],
+      ["shop","$","GunBroker","New & used auctions",`https://www.gunbroker.com/All/search?Keywords=${enc(b)}`],
+      ["shop","$","California dealers","\"California compliant\" in stock",`https://www.google.com/search?q=${enc(b+" California compliant for sale")}`],
+      ["shop","$","Price comparison","Compare retailer prices",`https://www.google.com/search?tbm=shop&q=${enc(b)}`]
+    ],
+    info: [
+      ["mfg","⌂",`${g.mfr} website`, site?site.replace(/^https?:\/\/(www\.)?/,"").replace(/\/$/,""):"Official site search", site || `https://www.google.com/search?q=${enc(g.mfr+" firearms official site")}`],
+      ["mfg","◎","Model page / specs","Manufacturer's product page",`https://www.google.com/search?q=${enc((site?"site:"+site.replace(/^https?:\/\//,"").replace(/\/.*$/,"")+" ":"")+b)}`],
+      ["mfg","▣","Photos","See the real gun",`https://www.google.com/search?tbm=isch&q=${enc(full)}`],
+      ["mfg","§","CA DOJ roster","Official certification listing","https://oag.ca.gov/firearms/certified-handguns/search"]
+    ]
+  };
+}
+function lk([cls,ic,title,sub,url]){return `<a class="lk ${cls}" href="${url}" target="_blank" rel="noopener"><i>${ic}</i><div>${esc(title)}<small>${esc(sub)}</small></div></a>`}
+
+function openSheet(g){
+  const L = links(g);
+  $("sheet").innerHTML = `
+   <div class="sh-top">${thumb(g,true)}
+    <div class="sh-title"><div class="mk">${esc(g.mfr)}</div><div class="md">${esc(g.model)}</div><div class="bl">Searches use: “${esc(g.base)}”</div></div>
+    <button class="x" aria-label="Close" id="close">×</button></div>
+   <div class="specs">
+    <div class="spec"><b>Type</b><span>${g.t==="P"?"Pistol":"Revolver"}</span></div>
+    <div class="spec"><b>Caliber</b><span>${esc(g.cal)}</span></div>
+    <div class="spec"><b>Barrel</b><span>${g.bl}"</span></div>
+    <div class="spec"><b>Roster thru</b><span>01/01/27</span></div>
+   </div>
+   <div class="sec"><h3>Positive reviews</h3><div class="links">${L.pos.map(lk).join("")}</div></div>
+   <div class="sec"><h3>Negative reviews &amp; known issues</h3><div class="links">${L.neg.map(lk).join("")}</div></div>
+   <div class="sec"><h3>Where to buy</h3><div class="links">${L.shop.map(lk).join("")}</div></div>
+   <div class="sec"><h3>Manufacturer &amp; official</h3><div class="links">${L.info.map(lk).join("")}</div></div>
+   <div class="note">Buying in California requires a licensed CA dealer (FFL), a Firearm Safety Certificate and the 10-day wait. Online sellers ship to your dealer, not to you.</div>`;
+  $("wrap").className = "open";
+  $("close").onclick = closeSheet;
+  $("sheet").scrollTop = 0;
+}
+function closeSheet(){ $("wrap").className = ""; }
+$("scrim").onclick = closeSheet;
+document.addEventListener("keydown", e => { if (e.key==="Escape") closeSheet(); });
+$("grid").addEventListener("click", e => { const c = e.target.closest(".card"); if (c) openSheet(GUNS[+c.dataset.id]); });
+$("grid").addEventListener("keydown", e => { if (e.key==="Enter"){ const c = e.target.closest(".card"); if (c) openSheet(GUNS[+c.dataset.id]); }});
+
+// ---------- controls ----------
+let tmr; $("q").addEventListener("input", e => { clearTimeout(tmr); tmr = setTimeout(()=>{ S.q = e.target.value; render(); }, 120); });
+function seg(id, key, after){ $(id).addEventListener("click", e => { const b = e.target.closest("button"); if(!b) return;
+  [...$(id).children].forEach(x=>x.classList.toggle("on", x===b)); S[key] = b.dataset.v; after ? after() : render(); }); }
+seg("typeSeg","t");
+seg("viewSeg","view",()=>{ $("main").className = S.view==="list"?"list":""; });
+function syncChips(){ document.querySelectorAll(".chip").forEach(c=>c.classList.toggle("on", c.dataset.cal===S.cal)); }
+$("cal").onchange = e => { S.cal = e.target.value; syncChips(); render(); };
+$("mfr").onchange = e => { S.mfr = e.target.value; render(); };
+$("sort").onchange = e => { S.sort = e.target.value; render(); };
+$("chips").addEventListener("click", e => { const c = e.target.closest(".chip"); if(!c) return;
+  S.cal = S.cal===c.dataset.cal ? "" : c.dataset.cal; $("cal").value = S.cal; syncChips(); render(); });
+
+render();
+fetch('photos.json').then(r=>r.ok?r.json():{}).then(p=>{PHOTOS=p||{};const keep=shown;render();while(shown<keep)more();}).catch(()=>{});
+</script>
+</body>
+</html>
