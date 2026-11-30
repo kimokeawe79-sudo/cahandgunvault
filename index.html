@@ -3,138 +3,24 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>California Handgun Roster Explorer</title>
-<style>
-:root{--steel1:#2b2e33;--steel2:#1b1d21;--edge:#4a4f57;--hi:#8a919c;--text:#e9e4d8;--muted:#a8a294;--brass:#c9a24a;--brass2:#8a6a24;--felt:#3a1014;--felt2:#24080b;--led:#ff3b2f;--good:#4fb47a;--bad:#e06a5a;--link:#9cc3ff}
-*{box-sizing:border-box}
-body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--text);-webkit-font-smoothing:antialiased;
- background:
-  repeating-linear-gradient(90deg,rgba(255,255,255,.018) 0 1px,transparent 1px 3px),
-  radial-gradient(ellipse at 30% 0%,#3a3e45 0%,#1e2024 55%,#121315 100%);
- background-attachment:fixed;min-height:100vh}
-/* safe door */
-.door{max-width:1240px;margin:18px auto 40px;border-radius:22px;position:relative;padding:14px;
- background:linear-gradient(145deg,#4b5059,#25282d 40%,#1a1c20 60%,#3a3e45);
- box-shadow:0 30px 60px rgba(0,0,0,.6),inset 0 2px 0 rgba(255,255,255,.12),inset 0 -2px 0 rgba(0,0,0,.6)}
-.door:before,.door:after{content:"";position:absolute;width:14px;height:90px;left:-10px;border-radius:6px;
- background:linear-gradient(90deg,#15171a,#5a606a 50%,#15171a);box-shadow:0 2px 6px rgba(0,0,0,.6)}
-.door:before{top:90px}.door:after{bottom:90px}
-.inner{border-radius:14px;padding:0 0 24px;position:relative;
- background:repeating-linear-gradient(90deg,rgba(255,255,255,.025) 0 1px,transparent 1px 4px),linear-gradient(180deg,#2d3036,#1c1e22);
- box-shadow:inset 0 0 0 2px #121316,inset 0 0 0 4px #3c414a,inset 0 8px 24px rgba(0,0,0,.55)}
-.bolt{position:absolute;width:12px;height:12px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#d9dde3,#6b717b 45%,#2a2d32 80%);box-shadow:0 1px 2px rgba(0,0,0,.8)}
-.b1{top:10px;left:10px}.b2{top:10px;right:10px}.b3{bottom:10px;left:10px}.b4{bottom:10px;right:10px}
-header{display:flex;gap:22px;align-items:center;padding:28px 30px 18px}
-.dial{flex:0 0 118px;height:118px;border-radius:50%;position:relative;
- background:radial-gradient(circle,#2a2d32 0 34%,transparent 35%),repeating-conic-gradient(from 0deg,#d8d2c0 0 1deg,transparent 1deg 7.2deg),radial-gradient(circle,#1d1f23 60%,#5a606a 61%,#1d1f23 70%,#3a3e45 100%);
- box-shadow:0 8px 18px rgba(0,0,0,.6),inset 0 0 0 3px #111;animation:spin 14s ease-in-out infinite alternate}
-.dial:after{content:"";position:absolute;inset:34%;border-radius:50%;background:radial-gradient(circle at 35% 30%,#7c838e,#2b2e33 70%);box-shadow:0 2px 4px rgba(0,0,0,.7)}
-.dial i{position:absolute;top:4px;left:50%;width:3px;height:14px;margin-left:-1.5px;background:var(--led);border-radius:2px;box-shadow:0 0 6px var(--led)}
-@keyframes spin{from{transform:rotate(-40deg)}to{transform:rotate(220deg)}}
-@media (prefers-reduced-motion:reduce){.dial{animation:none}}
-.plate{flex:1;min-width:0}
-.badgeplate{display:inline-block;padding:6px 14px;border-radius:6px;font-weight:800;letter-spacing:3px;font-size:11px;color:#2a1f08;
- background:linear-gradient(180deg,#f0d78c,#c9a24a 45%,#8a6a24);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 2px 4px rgba(0,0,0,.5);margin-bottom:8px}
-h1{font-size:26px;margin:0 0 6px;letter-spacing:1px;text-transform:uppercase;font-weight:800;
- background:linear-gradient(180deg,#f2f2f2,#9aa0a8 60%,#d6d9de);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
-h1 span{background:linear-gradient(180deg,#f0d78c,#c9a24a);-webkit-background-clip:text;background-clip:text;color:transparent}
-.sub{color:var(--muted);font-size:13px;line-height:1.45}
-.sub a{color:var(--brass)}
-.lcd{margin-top:10px;display:inline-flex;align-items:center;gap:10px;background:#0b0303;border:2px solid #2a2d32;border-radius:6px;padding:6px 12px;box-shadow:inset 0 2px 8px rgba(0,0,0,.9)}
-.lcd b{font-family:"Courier New",ui-monospace,monospace;font-size:20px;color:var(--led);letter-spacing:3px;text-shadow:0 0 8px rgba(255,59,47,.7)}
-.lcd small{font-size:10px;color:#7a2a24;letter-spacing:2px;text-transform:uppercase}
-/* control panel */
-.bar{position:sticky;top:0;z-index:5;margin:0 18px;border-radius:10px;
- background:linear-gradient(180deg,#3b4048,#24272c);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 6px 14px rgba(0,0,0,.5);border:1px solid #121316}
-.bar-in{padding:10px 12px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
-input[type=search],select{background:#101114;color:var(--text);border:1px solid #000;border-radius:8px;padding:9px 10px;font-size:14px;min-height:38px;box-shadow:inset 0 2px 5px rgba(0,0,0,.8),0 1px 0 rgba(255,255,255,.08)}
-input[type=search]{flex:1 1 220px}
-input[type=search]::placeholder{color:#6f6a60}
-select{flex:0 1 auto;max-width:180px}
-.seg{display:inline-flex;border-radius:8px;overflow:hidden;border:1px solid #000;box-shadow:0 1px 0 rgba(255,255,255,.08)}
-.seg button{background:linear-gradient(180deg,#4a4f57,#2b2e33);color:#cfcabd;border:0;border-right:1px solid #111;padding:9px 12px;font-size:12px;font-weight:700;letter-spacing:.6px;text-transform:uppercase;cursor:pointer;min-height:38px}
-.seg button:last-child{border-right:0}
-.seg button.on{background:linear-gradient(180deg,#f0d78c,#c9a24a 55%,#a3802f);color:#2a1f08;box-shadow:inset 0 2px 4px rgba(0,0,0,.35)}
-.count{font-family:"Courier New",ui-monospace,monospace;font-size:13px;color:var(--led);margin-left:auto;white-space:nowrap;background:#0b0303;padding:6px 10px;border-radius:6px;border:1px solid #000;text-shadow:0 0 6px rgba(255,59,47,.6)}
-.chips{padding:12px 22px 0;display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
-.chips::-webkit-scrollbar{display:none}
-.chip{flex:0 0 auto;background:linear-gradient(180deg,#3b4048,#24272c);border:1px solid #000;color:#cfcabd;border-radius:999px;padding:6px 12px;font-size:12px;font-weight:600;cursor:pointer;white-space:nowrap;box-shadow:inset 0 1px 0 rgba(255,255,255,.1)}
-.chip.on{background:linear-gradient(180deg,#f0d78c,#c9a24a);color:#2a1f08}
-/* felt-lined interior */
-main{margin:14px 18px 0;padding:16px;border-radius:10px;
- background:radial-gradient(ellipse at 50% 0%,#4a141a,var(--felt) 45%,var(--felt2));
- box-shadow:inset 0 0 0 2px #0e0304,inset 0 10px 30px rgba(0,0,0,.65)}
-main:before{content:"";display:block}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:14px}
-.card{border-radius:10px;overflow:hidden;cursor:pointer;display:flex;flex-direction:column;
- background:linear-gradient(180deg,#2c2f35,#1b1d21);border:1px solid #0b0c0e;box-shadow:0 6px 14px rgba(0,0,0,.55),inset 0 1px 0 rgba(255,255,255,.08);transition:transform .15s,box-shadow .15s}
-.card:hover,.card:focus{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.7),0 0 0 1px var(--brass2);outline:none}
-.thumb{height:124px;display:flex;align-items:center;justify-content:center;position:relative;margin:8px 8px 0;border-radius:6px;
- background:repeating-linear-gradient(45deg,rgba(255,255,255,.02) 0 2px,transparent 2px 4px),radial-gradient(ellipse,#4a141a,#2a0a0d);box-shadow:inset 0 3px 10px rgba(0,0,0,.7)}
-.thumb.photo{background:#f4f2ee;box-shadow:inset 0 0 0 3px #1b1d21,inset 0 3px 10px rgba(0,0,0,.25)}
-.thumb.photo img{max-width:90%;max-height:88%;object-fit:contain;mix-blend-mode:multiply}
-.thumb svg{width:78%;height:auto;filter:drop-shadow(0 4px 4px rgba(0,0,0,.6))}
-.badge{position:absolute;top:6px;left:6px;font-size:9.5px;font-weight:800;letter-spacing:1px;text-transform:uppercase;padding:3px 7px;border-radius:4px;color:#2a1f08;background:linear-gradient(180deg,#f0d78c,#c9a24a)}
-.cal{position:absolute;top:6px;right:6px;font-size:10.5px;font-weight:700;padding:3px 7px;border-radius:4px;background:rgba(10,10,12,.82);color:#f0e9d6}
-.meta{padding:10px 12px 12px}
-.mk{font-size:10.5px;color:var(--brass);text-transform:uppercase;letter-spacing:1.2px;font-weight:800}
-.md{font-size:14px;font-weight:600;margin-top:3px;line-height:1.3;word-break:break-word}
-.bl{font-size:12px;color:var(--muted);margin-top:4px}
-.list .grid{grid-template-columns:1fr;gap:8px}
-.list .card{flex-direction:row;align-items:center}
-.list .thumb{height:66px;width:116px;flex:0 0 116px;margin:6px}
-.list .thumb .badge,.list .thumb .cal{display:none}
-.empty{color:#d8b3b0;text-align:center;padding:60px 0}
-#sentinel{height:1px}
-/* vault drawer */
-.scrim{position:fixed;inset:0;background:rgba(0,0,0,.7);z-index:20;display:none}
-.sheet{position:fixed;left:50%;bottom:0;transform:translate(-50%,100%);width:min(720px,100%);max-height:92vh;overflow:auto;z-index:21;transition:transform .25s ease;border-radius:16px 16px 0 0;
- background:repeating-linear-gradient(90deg,rgba(255,255,255,.02) 0 1px,transparent 1px 4px),linear-gradient(180deg,#34383f,#1d1f23);border:1px solid #0b0c0e;border-bottom:0;box-shadow:0 -10px 40px rgba(0,0,0,.7)}
-.sheet:before{content:"";display:block;width:90px;height:10px;margin:10px auto 0;border-radius:6px;background:linear-gradient(180deg,#8a919c,#3a3e45);box-shadow:0 2px 3px rgba(0,0,0,.6)}
-.open .scrim{display:block}.open .sheet{transform:translate(-50%,0)}
-.sh-top{display:flex;gap:14px;align-items:center;padding:12px 18px 14px;border-bottom:1px solid #0b0c0e}
-.sh-top .thumb{width:150px;height:96px;flex:0 0 150px;margin:0}
-.sh-top .thumb svg{width:88%}
-.sh-title{flex:1;min-width:0}
-.sh-title .md{font-size:18px}
-.x{background:linear-gradient(180deg,#4a4f57,#2b2e33);border:1px solid #000;color:#e9e4d8;font-size:20px;cursor:pointer;width:34px;height:34px;border-radius:50%;align-self:flex-start}
-.specs{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;padding:12px 18px}
-.spec{background:#0f1012;border:1px solid #000;border-radius:8px;padding:8px 10px;box-shadow:inset 0 2px 6px rgba(0,0,0,.8)}
-.spec b{display:block;font-size:9.5px;color:#7d786c;text-transform:uppercase;letter-spacing:1px;font-weight:700}
-.spec span{font-size:14px;font-weight:700;color:var(--led);font-family:"Courier New",ui-monospace,monospace;text-shadow:0 0 6px rgba(255,59,47,.5)}
-.sec{padding:6px 18px 12px}
-.sec h3{font-size:11px;text-transform:uppercase;letter-spacing:1.5px;color:var(--brass);margin:10px 0 8px}
-.links{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.lk{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--text);border-radius:8px;padding:10px 12px;font-size:13.5px;line-height:1.25;
- background:linear-gradient(180deg,#2c2f35,#1f2125);border:1px solid #0b0c0e;box-shadow:inset 0 1px 0 rgba(255,255,255,.07)}
-.lk:hover{border-color:var(--brass2)}
-.lk i{font-style:normal;width:26px;height:26px;border-radius:6px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700;flex:0 0 26px}
-.lk small{display:block;color:var(--muted);font-size:11.5px;margin-top:2px}
-.yt i{background:#3a1414;color:#ff5a4f}.pos i{background:#13301f;color:var(--good)}.neg i{background:#3a1d18;color:var(--bad)}
-.shop i{background:#2c2410;color:var(--brass)}.mfg i{background:#14243d;color:var(--link)}
-.note{font-size:12px;color:var(--muted);padding:4px 18px 22px;line-height:1.5}
-footer{padding:16px 24px 0;color:#8f897c;font-size:12px;line-height:1.5}
-@media (max-width:560px){
- .door{margin:8px 6px 24px;padding:8px;border-radius:16px}
- .door:before,.door:after{display:none}
- header{padding:22px 16px 12px;gap:14px}
- .dial{flex-basis:72px;height:72px}
- h1{font-size:19px}
- .bar{position:relative;margin:0 10px}
- main{margin:12px 10px 0;padding:10px}
- .grid{grid-template-columns:repeat(2,1fr);gap:10px}
- .thumb{height:94px}
- .md{font-size:13px}
- select{max-width:none;flex:1 1 45%}
- .count{margin-left:0;width:100%;text-align:center}
- .specs{grid-template-columns:repeat(2,1fr)}
- .links{grid-template-columns:1fr}
- .sh-top .thumb{width:104px;flex-basis:104px;height:68px}
- .lcd{gap:6px;padding:5px 8px;max-width:100%}
- .lcd b{font-size:15px;letter-spacing:1px}
- .lcd small{font-size:9px;letter-spacing:1px}
-}
-</style>
+<!--HEAD-->
+<title>California Handgun Roster: search all 1,004 certified handguns | CA Handgun Vault</title>
+<meta name="description" content="Search all 1,004 handguns on the California DOJ Roster of Certified Handguns by maker, caliber and barrel length, with reviews, known problems and where to buy. Updated Nov 22, 2026.">
+<link rel="canonical" href="https://cahandgunvault.com/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="CA Handgun Vault">
+<meta property="og:title" content="California Handgun Roster: search all 1,004 certified handguns | CA Handgun Vault"><meta property="og:description" content="Search all 1,004 handguns on the California DOJ Roster of Certified Handguns by maker, caliber and barrel length, with reviews, known problems and where to buy. Updated Nov 22, 2026."><meta property="og:url" content="https://cahandgunvault.com/">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#16171a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="alternate" type="text/csv" href="/roster.csv" title="Full roster (CSV)">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"CA Handgun Vault","url":"https://cahandgunvault.com/","description":"Searchable copy of the California DOJ Roster of Certified Handguns.","potentialAction":{"@type":"SearchAction","target":"https://cahandgunvault.com/?q={search_term_string}","query-input":"required name=search_term_string"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Dataset","name":"California Roster of Certified Handguns (searchable copy)","description":"All 1,004 handgun models on the California DOJ Roster of Certified Handguns, with maker, model, caliber, barrel length and type. Pulled Nov 22, 2026.","url":"https://cahandgunvault.com/","isBasedOn":"https://oag.ca.gov/firearms/certified-handguns/search","dateModified":"2026-11-22","temporalCoverage":"2026-11-22/2027-01-01","spatialCoverage":{"@type":"Place","name":"California, United States"},"creator":{"@type":"Organization","name":"CA Handgun Vault","url":"https://cahandgunvault.com/"},"distribution":[{"@type":"DataDownload","encodingFormat":"text/csv","contentUrl":"https://cahandgunvault.com/roster.csv"}],"variableMeasured":["Maker","Model","Caliber","Barrel length (inches)","Type"]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the California Handgun Roster?","acceptedAnswer":{"@type":"Answer","text":"The Roster of Certified Handguns is the California Department of Justice list of handgun models that licensed dealers may sell in California. A model has to pass state testing and stay certified to remain on it. This site is a searchable copy of that list, pulled from the official DOJ roster on Nov 22, 2026."}},{"@type":"Question","name":"How many handguns are on the California roster?","acceptedAnswer":{"@type":"Answer","text":"As of Nov 22, 2026, the roster lists 1,004 handgun models from 53 makers: 609 pistols and 395 revolvers. The most common caliber is 9mm, with 294 models."}},{"@type":"Question","name":"Can a California dealer sell me a handgun that is not on the roster?","acceptedAnswer":{"@type":"Answer","text":"Generally no. The roster controls which new handguns dealers can sell. Private-party transfers, law-enforcement sales and some other cases follow separate rules, so check with a licensed California dealer or the DOJ for your situation."}},{"@type":"Question","name":"What do I need to buy a handgun in California?","acceptedAnswer":{"@type":"Answer","text":"You buy through a licensed California dealer (FFL), hold a Firearm Safety Certificate and wait 10 days before you can pick the gun up. Online sellers ship the gun to your dealer, not to your home."}},{"@type":"Question","name":"When do these roster listings expire?","acceptedAnswer":{"@type":"Answer","text":"Every certification in this copy of the roster shows an expiration date of 01/01/27. Makers renew their models, so check the DOJ roster for the current status of a specific gun."}},{"@type":"Question","name":"Is this the official roster?","acceptedAnswer":{"@type":"Answer","text":"No. CA Handgun Vault is an independent, easier-to-search copy. The official list is on the California DOJ website: https://oag.ca.gov/firearms/certified-handguns/search"}}]}</script>
+<!--/HEAD-->
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/site.css">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -157,41 +43,51 @@ footer{padding:16px 24px 0;color:#8f897c;font-size:12px;line-height:1.5}
  </defs>
 </svg>
 
-<div class="door"><span class="bolt b1"></span><span class="bolt b2"></span><span class="bolt b3"></span><span class="bolt b4"></span>
-<div class="inner">
-<header>
- <div class="dial" aria-hidden="true"><i></i></div>
- <div class="plate">
-  <div class="badgeplate">CA DOJ CERTIFIED</div>
-  <h1>Handgun <span>Roster</span> Vault</h1>
-  <div class="sub">Every handgun on the CA DOJ Roster of Certified Handguns, pulled from the <a href="https://oag.ca.gov/firearms/certified-handguns/search" target="_blank" rel="noopener">official DOJ roster</a> on Nov 22, 2026. Tap any gun for reviews, retailers and the maker's site.</div>
-  <div class="lcd"><b id="total"></b><small>listings</small><b id="mfrs"></b><small>makers</small></div>
+<div class="strip"><div class="wrap"><span>California DOJ Roster of Certified Handguns</span><span>Data pulled Nov 22, 2026 &middot; <a href="https://oag.ca.gov/firearms/certified-handguns/search" target="_blank" rel="noopener">Official roster</a></span></div></div>
+<header><div class="wrap">
+ <div>
+  <h1>CA Handgun <span>Vault</span></h1>
+  <p class="sub">Every handgun a California dealer can sell, in one catalog. Tap a gun for reviews, known problems, where to buy and the maker's page.</p>
  </div>
-</header>
-
-<div class="bar"><div class="bar-in">
- <input type="search" id="q" placeholder="Search model, maker, caliber…" autocomplete="off">
+ <div class="stats"><div><b id="total"></b>handguns</div><div><b id="mfrs"></b>makers</div></div>
+</div></header>
+<div class="bar"><div class="wrap bar-in">
+ <input type="search" id="q" placeholder="Search model, maker or caliber" autocomplete="off" aria-label="Search">
  <div class="seg" id="typeSeg"><button data-v="" class="on">All</button><button data-v="P">Pistols</button><button data-v="R">Revolvers</button></div>
- <select id="cal"><option value="">All calibers</option></select>
- <select id="mfr"><option value="">All makers</option></select>
- <select id="sort">
+ <select id="cal" aria-label="Caliber"><option value="">All calibers</option></select>
+ <select id="mfr" aria-label="Maker"><option value="">All makers</option></select>
+ <select id="sort" aria-label="Sort">
   <option value="mfr">Sort: Maker A–Z</option>
   <option value="model">Sort: Model A–Z</option>
   <option value="cal">Sort: Caliber</option>
-  <option value="bl-asc">Sort: Barrel short→long</option>
-  <option value="bl-desc">Sort: Barrel long→short</option>
+  <option value="bl-asc">Sort: Barrel, shortest first</option>
+  <option value="bl-desc">Sort: Barrel, longest first</option>
  </select>
  <div class="seg" id="viewSeg"><button data-v="grid" class="on">Grid</button><button data-v="list">List</button></div>
  <span class="count" id="count"></span>
 </div></div>
-
+<div class="wrap">
 <div class="chips" id="chips"></div>
 <main id="main"><div class="grid" id="grid"></div><div id="sentinel"></div><div class="empty" id="empty" hidden>No handguns match those filters.</div></main>
 
-<footer>
- Thumbnail photos are small preview images found through Google Image search, one per model (color and SKU variants share a photo), and may not show the exact variant — tap "Photos" in any listing for more. Models with no photo found show a black silhouette. Images belong to their respective owners. Review and retailer links open live searches for that exact model so they never go stale. All roster certifications shown expire 01/01/27 per DOJ. "*" and "+" markers are copied from the DOJ listing; see the DOJ page for their meaning. The roster governs dealer sales; private-party transfers, law-enforcement and other exemptions follow separate rules — confirm with a licensed California dealer before buying.
-</footer>
-</div></div>
+</div>
+<!--SEO-->
+<section class="wrap seo" aria-label="Browse and FAQ">
+<h2>About this roster</h2>
+<p class="lede">CA Handgun Vault lists all 1,004 handguns on the California DOJ Roster of Certified Handguns (609 pistols and 395 revolvers from 53 makers), pulled from the <a href="https://oag.ca.gov/firearms/certified-handguns/search" target="_blank" rel="noopener">official roster</a> on Nov 22, 2026. Search it above, or browse by maker or caliber below. You can also <a href="/roster.csv">download the full roster as a CSV</a>.</p>
+<h2>Browse by maker</h2>
+<ul class="idx"><li><a href="/makers/archon-firearms/">Archon Firearms</a><span>1</span></li><li><a href="/makers/beretta/">Beretta</a><span>35</span></li><li><a href="/makers/bersa/">Bersa</a><span>1</span></li><li><a href="/makers/biofire/">Biofire</a><span>4</span></li><li><a href="/makers/browning/">Browning</a><span>24</span></li><li><a href="/makers/camdon-defense/">Camdon Defense</a><span>1</span></li><li><a href="/makers/century-arms/">Century Arms</a><span>9</span></li><li><a href="/makers/charter-arms/">Charter Arms</a><span>26</span></li><li><a href="/makers/colt/">Colt</a><span>19</span></li><li><a href="/makers/ctf-manufacturing/">CTF Manufacturing</a><span>1</span></li><li><a href="/makers/cz-ceska-zbrojovka/">CZ (Ceska Zbrojovka)</a><span>13</span></li><li><a href="/makers/dan-wesson/">Dan Wesson</a><span>2</span></li><li><a href="/makers/derya/">Derya</a><span>2</span></li><li><a href="/makers/diamondback-firearms/">Diamondback Firearms</a><span>4</span></li><li><a href="/makers/european-american-armory/">European American Armory</a><span>1</span></li><li><a href="/makers/fabrique-nationale/">Fabrique Nationale</a><span>2</span></li><li><a href="/makers/fmk-firearms/">FMK Firearms</a><span>12</span></li><li><a href="/makers/fn-america/">FN America</a><span>4</span></li><li><a href="/makers/franklin-armory/">Franklin Armory</a><span>2</span></li><li><a href="/makers/german-sport-guns/">German Sport Guns</a><span>3</span></li><li><a href="/makers/girsan-eaa/">Girsan (EAA)</a><span>5</span></li><li><a href="/makers/glock/">Glock</a><span>17</span></li><li><a href="/makers/guncrafter-industries/">Guncrafter Industries</a><span>2</span></li><li><a href="/makers/heckler-and-koch/">Heckler &amp; Koch</a><span>38</span></li><li><a href="/makers/henry-repeating-arms/">Henry Repeating Arms</a><span>7</span></li><li><a href="/makers/heritage-manufacturing/">Heritage Manufacturing</a><span>1</span></li><li><a href="/makers/juggernaut-tactical/">Juggernaut Tactical</a><span>24</span></li><li><a href="/makers/kahr-arms/">Kahr Arms</a><span>21</span></li><li><a href="/makers/keltec/">KelTec</a><span>3</span></li><li><a href="/makers/kimber/">Kimber</a><span>56</span></li><li><a href="/makers/les-baer/">Les Baer</a><span>19</span></li><li><a href="/makers/magnum-research/">Magnum Research</a><span>6</span></li><li><a href="/makers/manurhin/">Manurhin</a><span>1</span></li><li><a href="/makers/nighthawk-custom/">Nighthawk Custom</a><span>13</span></li><li><a href="/makers/north-american-arms/">North American Arms</a><span>9</span></li><li><a href="/makers/rock-island-armory-armscor/">Rock Island Armory (Armscor)</a><span>30</span></li><li><a href="/makers/rost-martin/">Rost Martin</a><span>10</span></li><li><a href="/makers/second-amendment-zone/">Second Amendment Zone</a><span>1</span></li><li><a href="/makers/seecamp/">Seecamp</a><span>3</span></li><li><a href="/makers/shadow-systems/">Shadow Systems</a><span>8</span></li><li><a href="/makers/shark-coast-customs-sig/">Shark Coast Customs / SIG</a><span>5</span></li><li><a href="/makers/sig-sauer/">Sig Sauer</a><span>45</span></li><li><a href="/makers/smith-and-wesson/">Smith &amp; Wesson</a><span>276</span></li><li><a href="/makers/springfield-armory/">Springfield Armory</a><span>83</span></li><li><a href="/makers/staccato/">Staccato</a><span>4</span></li><li><a href="/makers/standard-manufacturing/">Standard Manufacturing</a><span>2</span></li><li><a href="/makers/strayer-voigt-infinity/">Strayer Voigt (Infinity)</a><span>2</span></li><li><a href="/makers/sturm-ruger-and-co/">Sturm, Ruger &amp; Co.</a><span>90</span></li><li><a href="/makers/taurus/">Taurus</a><span>24</span></li><li><a href="/makers/tisas/">Tisas</a><span>1</span></li><li><a href="/makers/valtro/">Valtro</a><span>1</span></li><li><a href="/makers/walther/">Walther</a><span>18</span></li><li><a href="/makers/wilson-combat/">Wilson Combat</a><span>13</span></li></ul>
+<h2>Browse by caliber</h2>
+<ul class="idx"><li><a href="/calibers/9mm/">9mm</a><span>294</span></li><li><a href="/calibers/45-acp/">.45 ACP</a><span>163</span></li><li><a href="/calibers/357-magnum/">.357 Magnum</a><span>137</span></li><li><a href="/calibers/38-special/">.38 Special</a><span>107</span></li><li><a href="/calibers/22-lr/">.22 LR</a><span>77</span></li><li><a href="/calibers/40-s-and-w/">.40 S&amp;W</a><span>47</span></li><li><a href="/calibers/44-magnum/">.44 Magnum</a><span>47</span></li><li><a href="/calibers/380-acp/">.380 ACP</a><span>25</span></li><li><a href="/calibers/22-wmr/">.22 WMR</a><span>17</span></li><li><a href="/calibers/5-56-nato/">5.56 NATO</a><span>15</span></li><li><a href="/calibers/10mm/">10mm</a><span>13</span></li><li><a href="/calibers/460-s-and-w-magnum/">.460 S&amp;W Magnum</a><span>8</span></li><li><a href="/calibers/327-federal-magnum/">.327 Federal Magnum</a><span>7</span></li><li><a href="/calibers/500-s-and-w-magnum/">.500 S&amp;W Magnum</a><span>7</span></li><li><a href="/calibers/32-h-and-r-magnum/">.32 H&amp;R Magnum</a><span>6</span></li><li><a href="/calibers/32-acp/">.32 ACP</a><span>6</span></li><li><a href="/calibers/45-colt/">.45 Colt</a><span>5</span></li><li><a href="/calibers/38-super/">.38 Super</a><span>4</span></li><li><a href="/calibers/5-7x28mm/">5.7x28mm</a><span>4</span></li><li><a href="/calibers/44-special/">.44 Special</a><span>4</span></li><li><a href="/calibers/50-gi/">.50 GI</a><span>2</span></li><li><a href="/calibers/454-casull/">.454 Casull</a><span>2</span></li><li><a href="/calibers/480-ruger/">.480 Ruger</a><span>2</span></li><li><a href="/calibers/300-blackout/">.300 Blackout</a><span>1</span></li><li><a href="/calibers/22-hornet/">.22 Hornet</a><span>1</span></li><li><a href="/calibers/41-magnum/">.41 Magnum</a><span>1</span></li><li><a href="/calibers/17-hmr/">.17 HMR</a><span>1</span></li><li><a href="/calibers/350-legend/">.350 Legend</a><span>1</span></li></ul>
+<h2>Questions</h2>
+<div class="faq"><h3>What is the California Handgun Roster?</h3><p>The Roster of Certified Handguns is the California Department of Justice list of handgun models that licensed dealers may sell in California. A model has to pass state testing and stay certified to remain on it. This site is a searchable copy of that list, pulled from the official DOJ roster on Nov 22, 2026.</p><h3>How many handguns are on the California roster?</h3><p>As of Nov 22, 2026, the roster lists 1,004 handgun models from 53 makers: 609 pistols and 395 revolvers. The most common caliber is 9mm, with 294 models.</p><h3>Can a California dealer sell me a handgun that is not on the roster?</h3><p>Generally no. The roster controls which new handguns dealers can sell. Private-party transfers, law-enforcement sales and some other cases follow separate rules, so check with a licensed California dealer or the DOJ for your situation.</p><h3>What do I need to buy a handgun in California?</h3><p>You buy through a licensed California dealer (FFL), hold a Firearm Safety Certificate and wait 10 days before you can pick the gun up. Online sellers ship the gun to your dealer, not to your home.</p><h3>When do these roster listings expire?</h3><p>Every certification in this copy of the roster shows an expiration date of 01/01/27. Makers renew their models, so check the DOJ roster for the current status of a specific gun.</p><h3>Is this the official roster?</h3><p>No. CA Handgun Vault is an independent, easier-to-search copy. The official list is on the California DOJ website: https://oag.ca.gov/firearms/certified-handguns/search</p></div>
+</section>
+<!--/SEO-->
+<footer><div class="wrap">
+ <p>Photos are small preview images, one per model, so color and SKU variants share a photo and may not show the exact version. Tap "Photos" in a listing to see more. Models without a photo show a silhouette. Images belong to their owners.</p>
+ <p>Review and shopping links open live searches for that model, so they stay current. Every certification listed expires 01/01/27 per the DOJ. The "*" and "+" markers are copied from the DOJ listing; see the DOJ page for what they mean.</p>
+ <p>The roster governs dealer sales. Private-party transfers, law-enforcement sales and other exemptions follow separate rules, so confirm with a licensed California dealer before you buy.</p>
+</div></footer>
 
 <div id="wrap">
  <div class="scrim" id="scrim"></div>
@@ -264,32 +160,36 @@ function filtered(){
 }
 
 function thumb(g, big){
-  const c = MCOL[g.mfr];
-  // scale by barrel: longer barrel = wider drawing
   const w = Math.max(55, Math.min(96, 52 + g.bl*6.5));
   const ph = PHOTOS[g.base];
-  const badges = big?"":`<span class="badge">${g.t==="P"?"Pistol":"Revolver"}</span><span class="cal">${esc(g.cal)}</span>`;
-  if (ph) return `<div class="thumb photo">${badges}<img loading="lazy" alt="${esc(g.base)}" src="${ph}"></div>`;
-  return `<div class="thumb photo">${badges}
-    <svg viewBox="0 0 200 110" style="width:${w}%;color:#111316;filter:none"><use href="#${g.t==="P"?"pistol":"revolver"}"/></svg></div>`;
+  if (ph) return `<div class="thumb"><img loading="lazy" alt="${esc(g.base)}" src="${ph}"></div>`;
+  return `<div class="thumb"><svg viewBox="0 0 200 110" style="width:${w}%;color:#2a2b2f" role="img" aria-label="${g.t==="P"?"Pistol":"Revolver"} silhouette"><use href="#${g.t==="P"?"pistol":"revolver"}"/></svg></div>`;
 }
+const typ = g => g.t==="P"?"Pistol":"Revolver";
+const no = g => "No. "+String(g.id+1).padStart(4,"0");
 function card(g){
-  return `<div class="card" data-id="${g.id}" tabindex="0">${thumb(g)}
-   <div class="meta"><div class="mk">${esc(g.mfr)}</div><div class="md">${esc(g.model)}</div>
-   <div class="bl">${g.t==="P"?"Pistol":"Revolver"} · ${g.bl}" barrel · ${esc(g.cal)}</div></div></div>`;
+  return `<article class="card" data-id="${g.id}" tabindex="0" aria-label="${esc(g.mfr+" "+g.model)}">${thumb(g)}
+   <div class="meta"><div class="no">${no(g)}</div><div class="mk">${esc(g.mfr)}</div><h3 class="md">${esc(g.model)}</h3>
+   <div class="bl"><b>${esc(g.cal)}</b> &middot; ${g.bl}" barrel &middot; ${typ(g)}</div></div></article>`;
 }
-
 let LIST=[], shown=0; const PAGE=60;
 function render(){
-  LIST = filtered(); shown = 0;
+  LIST = filtered(); shown = 0; lastGrp=null; grpN={}; LIST.forEach(g=>grpN[g.mfr]=(grpN[g.mfr]||0)+1);
   $("grid").innerHTML = "";
   $("count").textContent = `${LIST.length.toLocaleString()} of ${GUNS.length.toLocaleString()} handguns`;
   $("empty").hidden = LIST.length>0;
   more();
 }
+let lastGrp=null, grpN={};
 function more(){
   if (shown>=LIST.length) return;
-  $("grid").insertAdjacentHTML("beforeend", LIST.slice(shown, shown+PAGE).map(card).join(""));
+  const grouped = S.sort==="mfr" && !S.mfr;
+  let h="";
+  LIST.slice(shown, shown+PAGE).forEach(g=>{
+    if (grouped && g.mfr!==lastGrp){ lastGrp=g.mfr; h+=`<div class="grp"><h2>${esc(g.mfr)}</h2><span>${grpN[g.mfr]} model${grpN[g.mfr]===1?"":"s"}</span></div>`; }
+    h+=card(g);
+  });
+  $("grid").insertAdjacentHTML("beforeend", h);
   shown += PAGE;
 }
 new IntersectionObserver(e=>{ if(e[0].isIntersecting) more(); },{rootMargin:"600px"}).observe($("sentinel"));
@@ -326,25 +226,25 @@ function links(g){
     ]
   };
 }
-function lk([cls,ic,title,sub,url]){return `<a class="lk ${cls}" href="${url}" target="_blank" rel="noopener"><i>${ic}</i><div>${esc(title)}<small>${esc(sub)}</small></div></a>`}
+function lk([cls,ic,title,sub,url]){return `<a class="lk" href="${url}" target="_blank" rel="noopener nofollow"><div>${esc(title)}<small>${esc(sub)}</small></div></a>`}
 
 function openSheet(g){
   const L = links(g);
   $("sheet").innerHTML = `
    <div class="sh-top">${thumb(g,true)}
-    <div class="sh-title"><div class="mk">${esc(g.mfr)}</div><div class="md">${esc(g.model)}</div><div class="bl">Searches use: “${esc(g.base)}”</div></div>
+    <div class="sh-title"><div class="no">${no(g)}</div><div class="mk">${esc(g.mfr)}</div><h2 class="md">${esc(g.model)}</h2><div class="bl">Links below search for “${esc(g.base)}”</div></div>
     <button class="x" aria-label="Close" id="close">×</button></div>
    <div class="specs">
-    <div class="spec"><b>Type</b><span>${g.t==="P"?"Pistol":"Revolver"}</span></div>
+    <div class="spec"><b>Type</b><span>${typ(g)}</span></div>
     <div class="spec"><b>Caliber</b><span>${esc(g.cal)}</span></div>
     <div class="spec"><b>Barrel</b><span>${g.bl}"</span></div>
-    <div class="spec"><b>Roster thru</b><span>01/01/27</span></div>
+    <div class="spec"><b>Listed until</b><span>01/01/27</span></div>
    </div>
    <div class="sec"><h3>Positive reviews</h3><div class="links">${L.pos.map(lk).join("")}</div></div>
-   <div class="sec"><h3>Negative reviews &amp; known issues</h3><div class="links">${L.neg.map(lk).join("")}</div></div>
+   <div class="sec"><h3>Problems &amp; complaints</h3><div class="links">${L.neg.map(lk).join("")}</div></div>
    <div class="sec"><h3>Where to buy</h3><div class="links">${L.shop.map(lk).join("")}</div></div>
-   <div class="sec"><h3>Manufacturer &amp; official</h3><div class="links">${L.info.map(lk).join("")}</div></div>
-   <div class="note">Buying in California requires a licensed CA dealer (FFL), a Firearm Safety Certificate and the 10-day wait. Online sellers ship to your dealer, not to you.</div>`;
+   <div class="sec"><h3>Maker &amp; official info</h3><div class="links">${L.info.map(lk).join("")}</div></div>
+   <div class="note"><b>Buying in California:</b> you buy through a licensed CA dealer (FFL), need a Firearm Safety Certificate and wait 10 days before pickup. Online sellers ship to your dealer, not to you.</div>`;
   $("wrap").className = "open";
   $("close").onclick = closeSheet;
   $("sheet").scrollTop = 0;
@@ -368,8 +268,15 @@ $("sort").onchange = e => { S.sort = e.target.value; render(); };
 $("chips").addEventListener("click", e => { const c = e.target.closest(".chip"); if(!c) return;
   S.cal = S.cal===c.dataset.cal ? "" : c.dataset.cal; $("cal").value = S.cal; syncChips(); render(); });
 
+// deep links: /?q=…&mfr=…&cal=…&type=P|R
+(()=>{ const u=new URLSearchParams(location.search);
+  if(u.get("q")){ S.q=u.get("q"); $("q").value=S.q; }
+  if(u.get("mfr")&&MFRS.includes(u.get("mfr"))){ S.mfr=u.get("mfr"); $("mfr").value=S.mfr; }
+  if(u.get("cal")&&CALS.includes(u.get("cal"))){ S.cal=u.get("cal"); $("cal").value=S.cal; syncChips(); }
+  const t=u.get("type"); if(t==="P"||t==="R"){ S.t=t; [...$("typeSeg").children].forEach(b=>b.classList.toggle("on",b.dataset.v===t)); }
+})();
 render();
-fetch('photos.json').then(r=>r.ok?r.json():{}).then(p=>{PHOTOS=p||{};const keep=shown;render();while(shown<keep)more();}).catch(()=>{});
+fetch('/photos.json').then(r=>r.ok?r.json():{}).then(p=>{PHOTOS=p||{};const keep=shown;render();while(shown<keep)more();}).catch(()=>{});
 </script>
 </body>
 </html>

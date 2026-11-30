@@ -1,0 +1,109 @@
+# CA Handgun Vault
+
+> Searchable copy of the California DOJ Roster of Certified Handguns: 1,004 handgun models (609 pistols, 395 revolvers) from 53 makers, pulled from the official roster on Nov 22, 2026. All listed certifications expire 01/01/27. Not affiliated with the California DOJ.
+
+Source of truth: https://oag.ca.gov/firearms/certified-handguns/search
+
+## Key pages
+
+- [Catalog](https://cahandgunvault.com/): search and filter every handgun
+- [All makers](https://cahandgunvault.com/makers/)
+- [All calibers](https://cahandgunvault.com/calibers/)
+- [Full roster as CSV](https://cahandgunvault.com/roster.csv)
+- [Full roster as text](https://cahandgunvault.com/llms-full.txt)
+
+## Facts
+
+- **What is the California Handgun Roster?** The Roster of Certified Handguns is the California Department of Justice list of handgun models that licensed dealers may sell in California. A model has to pass state testing and stay certified to remain on it. This site is a searchable copy of that list, pulled from the official DOJ roster on Nov 22, 2026.
+- **How many handguns are on the California roster?** As of Nov 22, 2026, the roster lists 1,004 handgun models from 53 makers: 609 pistols and 395 revolvers. The most common caliber is 9mm, with 294 models.
+- **Can a California dealer sell me a handgun that is not on the roster?** Generally no. The roster controls which new handguns dealers can sell. Private-party transfers, law-enforcement sales and some other cases follow separate rules, so check with a licensed California dealer or the DOJ for your situation.
+- **What do I need to buy a handgun in California?** You buy through a licensed California dealer (FFL), hold a Firearm Safety Certificate and wait 10 days before you can pick the gun up. Online sellers ship the gun to your dealer, not to your home.
+- **When do these roster listings expire?** Every certification in this copy of the roster shows an expiration date of 01/01/27. Makers renew their models, so check the DOJ roster for the current status of a specific gun.
+- **Is this the official roster?** No. CA Handgun Vault is an independent, easier-to-search copy. The official list is on the California DOJ website: https://oag.ca.gov/firearms/certified-handguns/search
+
+## Makers
+
+- [Archon Firearms](https://cahandgunvault.com/makers/archon-firearms/): 1 model
+- [Beretta](https://cahandgunvault.com/makers/beretta/): 35 models
+- [Bersa](https://cahandgunvault.com/makers/bersa/): 1 model
+- [Biofire](https://cahandgunvault.com/makers/biofire/): 4 models
+- [Browning](https://cahandgunvault.com/makers/browning/): 24 models
+- [Camdon Defense](https://cahandgunvault.com/makers/camdon-defense/): 1 model
+- [Century Arms](https://cahandgunvault.com/makers/century-arms/): 9 models
+- [Charter Arms](https://cahandgunvault.com/makers/charter-arms/): 26 models
+- [Colt](https://cahandgunvault.com/makers/colt/): 19 models
+- [CTF Manufacturing](https://cahandgunvault.com/makers/ctf-manufacturing/): 1 model
+- [CZ (Ceska Zbrojovka)](https://cahandgunvault.com/makers/cz-ceska-zbrojovka/): 13 models
+- [Dan Wesson](https://cahandgunvault.com/makers/dan-wesson/): 2 models
+- [Derya](https://cahandgunvault.com/makers/derya/): 2 models
+- [Diamondback Firearms](https://cahandgunvault.com/makers/diamondback-firearms/): 4 models
+- [European American Armory](https://cahandgunvault.com/makers/european-american-armory/): 1 model
+- [Fabrique Nationale](https://cahandgunvault.com/makers/fabrique-nationale/): 2 models
+- [FMK Firearms](https://cahandgunvault.com/makers/fmk-firearms/): 12 models
+- [FN America](https://cahandgunvault.com/makers/fn-america/): 4 models
+- [Franklin Armory](https://cahandgunvault.com/makers/franklin-armory/): 2 models
+- [German Sport Guns](https://cahandgunvault.com/makers/german-sport-guns/): 3 models
+- [Girsan (EAA)](https://cahandgunvault.com/makers/girsan-eaa/): 5 models
+- [Glock](https://cahandgunvault.com/makers/glock/): 17 models
+- [Guncrafter Industries](https://cahandgunvault.com/makers/guncrafter-industries/): 2 models
+- [Heckler & Koch](https://cahandgunvault.com/makers/heckler-and-koch/): 38 models
+- [Henry Repeating Arms](https://cahandgunvault.com/makers/henry-repeating-arms/): 7 models
+- [Heritage Manufacturing](https://cahandgunvault.com/makers/heritage-manufacturing/): 1 model
+- [Juggernaut Tactical](https://cahandgunvault.com/makers/juggernaut-tactical/): 24 models
+- [Kahr Arms](https://cahandgunvault.com/makers/kahr-arms/): 21 models
+- [KelTec](https://cahandgunvault.com/makers/keltec/): 3 models
+- [Kimber](https://cahandgunvault.com/makers/kimber/): 56 models
+- [Les Baer](https://cahandgunvault.com/makers/les-baer/): 19 models
+- [Magnum Research](https://cahandgunvault.com/makers/magnum-research/): 6 models
+- [Manurhin](https://cahandgunvault.com/makers/manurhin/): 1 model
+- [Nighthawk Custom](https://cahandgunvault.com/makers/nighthawk-custom/): 13 models
+- [North American Arms](https://cahandgunvault.com/makers/north-american-arms/): 9 models
+- [Rock Island Armory (Armscor)](https://cahandgunvault.com/makers/rock-island-armory-armscor/): 30 models
+- [Rost Martin](https://cahandgunvault.com/makers/rost-martin/): 10 models
+- [Second Amendment Zone](https://cahandgunvault.com/makers/second-amendment-zone/): 1 model
+- [Seecamp](https://cahandgunvault.com/makers/seecamp/): 3 models
+- [Shadow Systems](https://cahandgunvault.com/makers/shadow-systems/): 8 models
+- [Shark Coast Customs / SIG](https://cahandgunvault.com/makers/shark-coast-customs-sig/): 5 models
+- [Sig Sauer](https://cahandgunvault.com/makers/sig-sauer/): 45 models
+- [Smith & Wesson](https://cahandgunvault.com/makers/smith-and-wesson/): 276 models
+- [Springfield Armory](https://cahandgunvault.com/makers/springfield-armory/): 83 models
+- [Staccato](https://cahandgunvault.com/makers/staccato/): 4 models
+- [Standard Manufacturing](https://cahandgunvault.com/makers/standard-manufacturing/): 2 models
+- [Strayer Voigt (Infinity)](https://cahandgunvault.com/makers/strayer-voigt-infinity/): 2 models
+- [Sturm, Ruger & Co.](https://cahandgunvault.com/makers/sturm-ruger-and-co/): 90 models
+- [Taurus](https://cahandgunvault.com/makers/taurus/): 24 models
+- [Tisas](https://cahandgunvault.com/makers/tisas/): 1 model
+- [Valtro](https://cahandgunvault.com/makers/valtro/): 1 model
+- [Walther](https://cahandgunvault.com/makers/walther/): 18 models
+- [Wilson Combat](https://cahandgunvault.com/makers/wilson-combat/): 13 models
+
+## Calibers
+
+- [9mm](https://cahandgunvault.com/calibers/9mm/): 294 models
+- [.45 ACP](https://cahandgunvault.com/calibers/45-acp/): 163 models
+- [.357 Magnum](https://cahandgunvault.com/calibers/357-magnum/): 137 models
+- [.38 Special](https://cahandgunvault.com/calibers/38-special/): 107 models
+- [.22 LR](https://cahandgunvault.com/calibers/22-lr/): 77 models
+- [.40 S&W](https://cahandgunvault.com/calibers/40-s-and-w/): 47 models
+- [.44 Magnum](https://cahandgunvault.com/calibers/44-magnum/): 47 models
+- [.380 ACP](https://cahandgunvault.com/calibers/380-acp/): 25 models
+- [.22 WMR](https://cahandgunvault.com/calibers/22-wmr/): 17 models
+- [5.56 NATO](https://cahandgunvault.com/calibers/5-56-nato/): 15 models
+- [10mm](https://cahandgunvault.com/calibers/10mm/): 13 models
+- [.460 S&W Magnum](https://cahandgunvault.com/calibers/460-s-and-w-magnum/): 8 models
+- [.327 Federal Magnum](https://cahandgunvault.com/calibers/327-federal-magnum/): 7 models
+- [.500 S&W Magnum](https://cahandgunvault.com/calibers/500-s-and-w-magnum/): 7 models
+- [.32 H&R Magnum](https://cahandgunvault.com/calibers/32-h-and-r-magnum/): 6 models
+- [.32 ACP](https://cahandgunvault.com/calibers/32-acp/): 6 models
+- [.45 Colt](https://cahandgunvault.com/calibers/45-colt/): 5 models
+- [.38 Super](https://cahandgunvault.com/calibers/38-super/): 4 models
+- [5.7x28mm](https://cahandgunvault.com/calibers/5-7x28mm/): 4 models
+- [.44 Special](https://cahandgunvault.com/calibers/44-special/): 4 models
+- [.50 GI](https://cahandgunvault.com/calibers/50-gi/): 2 models
+- [.454 Casull](https://cahandgunvault.com/calibers/454-casull/): 2 models
+- [.480 Ruger](https://cahandgunvault.com/calibers/480-ruger/): 2 models
+- [.300 Blackout](https://cahandgunvault.com/calibers/300-blackout/): 1 model
+- [.22 Hornet](https://cahandgunvault.com/calibers/22-hornet/): 1 model
+- [.41 Magnum](https://cahandgunvault.com/calibers/41-magnum/): 1 model
+- [.17 HMR](https://cahandgunvault.com/calibers/17-hmr/): 1 model
+- [.350 Legend](https://cahandgunvault.com/calibers/350-legend/): 1 model

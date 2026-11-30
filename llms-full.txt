@@ -1,0 +1,1277 @@
+# CA Handgun Vault
+
+> Searchable copy of the California DOJ Roster of Certified Handguns: 1,004 handgun models (609 pistols, 395 revolvers) from 53 makers, pulled from the official roster on Nov 22, 2026. All listed certifications expire 01/01/27. Not affiliated with the California DOJ.
+
+Source of truth: https://oag.ca.gov/firearms/certified-handguns/search
+
+## Key pages
+
+- [Catalog](https://cahandgunvault.com/): search and filter every handgun
+- [All makers](https://cahandgunvault.com/makers/)
+- [All calibers](https://cahandgunvault.com/calibers/)
+- [Full roster as CSV](https://cahandgunvault.com/roster.csv)
+- [Full roster as text](https://cahandgunvault.com/llms-full.txt)
+
+## Facts
+
+- **What is the California Handgun Roster?** The Roster of Certified Handguns is the California Department of Justice list of handgun models that licensed dealers may sell in California. A model has to pass state testing and stay certified to remain on it. This site is a searchable copy of that list, pulled from the official DOJ roster on Nov 22, 2026.
+- **How many handguns are on the California roster?** As of Nov 22, 2026, the roster lists 1,004 handgun models from 53 makers: 609 pistols and 395 revolvers. The most common caliber is 9mm, with 294 models.
+- **Can a California dealer sell me a handgun that is not on the roster?** Generally no. The roster controls which new handguns dealers can sell. Private-party transfers, law-enforcement sales and some other cases follow separate rules, so check with a licensed California dealer or the DOJ for your situation.
+- **What do I need to buy a handgun in California?** You buy through a licensed California dealer (FFL), hold a Firearm Safety Certificate and wait 10 days before you can pick the gun up. Online sellers ship the gun to your dealer, not to your home.
+- **When do these roster listings expire?** Every certification in this copy of the roster shows an expiration date of 01/01/27. Makers renew their models, so check the DOJ roster for the current status of a specific gun.
+- **Is this the official roster?** No. CA Handgun Vault is an independent, easier-to-search copy. The official list is on the California DOJ website: https://oag.ca.gov/firearms/certified-handguns/search
+
+## Makers
+
+- [Archon Firearms](https://cahandgunvault.com/makers/archon-firearms/): 1 model
+- [Beretta](https://cahandgunvault.com/makers/beretta/): 35 models
+- [Bersa](https://cahandgunvault.com/makers/bersa/): 1 model
+- [Biofire](https://cahandgunvault.com/makers/biofire/): 4 models
+- [Browning](https://cahandgunvault.com/makers/browning/): 24 models
+- [Camdon Defense](https://cahandgunvault.com/makers/camdon-defense/): 1 model
+- [Century Arms](https://cahandgunvault.com/makers/century-arms/): 9 models
+- [Charter Arms](https://cahandgunvault.com/makers/charter-arms/): 26 models
+- [Colt](https://cahandgunvault.com/makers/colt/): 19 models
+- [CTF Manufacturing](https://cahandgunvault.com/makers/ctf-manufacturing/): 1 model
+- [CZ (Ceska Zbrojovka)](https://cahandgunvault.com/makers/cz-ceska-zbrojovka/): 13 models
+- [Dan Wesson](https://cahandgunvault.com/makers/dan-wesson/): 2 models
+- [Derya](https://cahandgunvault.com/makers/derya/): 2 models
+- [Diamondback Firearms](https://cahandgunvault.com/makers/diamondback-firearms/): 4 models
+- [European American Armory](https://cahandgunvault.com/makers/european-american-armory/): 1 model
+- [Fabrique Nationale](https://cahandgunvault.com/makers/fabrique-nationale/): 2 models
+- [FMK Firearms](https://cahandgunvault.com/makers/fmk-firearms/): 12 models
+- [FN America](https://cahandgunvault.com/makers/fn-america/): 4 models
+- [Franklin Armory](https://cahandgunvault.com/makers/franklin-armory/): 2 models
+- [German Sport Guns](https://cahandgunvault.com/makers/german-sport-guns/): 3 models
+- [Girsan (EAA)](https://cahandgunvault.com/makers/girsan-eaa/): 5 models
+- [Glock](https://cahandgunvault.com/makers/glock/): 17 models
+- [Guncrafter Industries](https://cahandgunvault.com/makers/guncrafter-industries/): 2 models
+- [Heckler & Koch](https://cahandgunvault.com/makers/heckler-and-koch/): 38 models
+- [Henry Repeating Arms](https://cahandgunvault.com/makers/henry-repeating-arms/): 7 models
+- [Heritage Manufacturing](https://cahandgunvault.com/makers/heritage-manufacturing/): 1 model
+- [Juggernaut Tactical](https://cahandgunvault.com/makers/juggernaut-tactical/): 24 models
+- [Kahr Arms](https://cahandgunvault.com/makers/kahr-arms/): 21 models
+- [KelTec](https://cahandgunvault.com/makers/keltec/): 3 models
+- [Kimber](https://cahandgunvault.com/makers/kimber/): 56 models
+- [Les Baer](https://cahandgunvault.com/makers/les-baer/): 19 models
+- [Magnum Research](https://cahandgunvault.com/makers/magnum-research/): 6 models
+- [Manurhin](https://cahandgunvault.com/makers/manurhin/): 1 model
+- [Nighthawk Custom](https://cahandgunvault.com/makers/nighthawk-custom/): 13 models
+- [North American Arms](https://cahandgunvault.com/makers/north-american-arms/): 9 models
+- [Rock Island Armory (Armscor)](https://cahandgunvault.com/makers/rock-island-armory-armscor/): 30 models
+- [Rost Martin](https://cahandgunvault.com/makers/rost-martin/): 10 models
+- [Second Amendment Zone](https://cahandgunvault.com/makers/second-amendment-zone/): 1 model
+- [Seecamp](https://cahandgunvault.com/makers/seecamp/): 3 models
+- [Shadow Systems](https://cahandgunvault.com/makers/shadow-systems/): 8 models
+- [Shark Coast Customs / SIG](https://cahandgunvault.com/makers/shark-coast-customs-sig/): 5 models
+- [Sig Sauer](https://cahandgunvault.com/makers/sig-sauer/): 45 models
+- [Smith & Wesson](https://cahandgunvault.com/makers/smith-and-wesson/): 276 models
+- [Springfield Armory](https://cahandgunvault.com/makers/springfield-armory/): 83 models
+- [Staccato](https://cahandgunvault.com/makers/staccato/): 4 models
+- [Standard Manufacturing](https://cahandgunvault.com/makers/standard-manufacturing/): 2 models
+- [Strayer Voigt (Infinity)](https://cahandgunvault.com/makers/strayer-voigt-infinity/): 2 models
+- [Sturm, Ruger & Co.](https://cahandgunvault.com/makers/sturm-ruger-and-co/): 90 models
+- [Taurus](https://cahandgunvault.com/makers/taurus/): 24 models
+- [Tisas](https://cahandgunvault.com/makers/tisas/): 1 model
+- [Valtro](https://cahandgunvault.com/makers/valtro/): 1 model
+- [Walther](https://cahandgunvault.com/makers/walther/): 18 models
+- [Wilson Combat](https://cahandgunvault.com/makers/wilson-combat/): 13 models
+
+## Calibers
+
+- [9mm](https://cahandgunvault.com/calibers/9mm/): 294 models
+- [.45 ACP](https://cahandgunvault.com/calibers/45-acp/): 163 models
+- [.357 Magnum](https://cahandgunvault.com/calibers/357-magnum/): 137 models
+- [.38 Special](https://cahandgunvault.com/calibers/38-special/): 107 models
+- [.22 LR](https://cahandgunvault.com/calibers/22-lr/): 77 models
+- [.40 S&W](https://cahandgunvault.com/calibers/40-s-and-w/): 47 models
+- [.44 Magnum](https://cahandgunvault.com/calibers/44-magnum/): 47 models
+- [.380 ACP](https://cahandgunvault.com/calibers/380-acp/): 25 models
+- [.22 WMR](https://cahandgunvault.com/calibers/22-wmr/): 17 models
+- [5.56 NATO](https://cahandgunvault.com/calibers/5-56-nato/): 15 models
+- [10mm](https://cahandgunvault.com/calibers/10mm/): 13 models
+- [.460 S&W Magnum](https://cahandgunvault.com/calibers/460-s-and-w-magnum/): 8 models
+- [.327 Federal Magnum](https://cahandgunvault.com/calibers/327-federal-magnum/): 7 models
+- [.500 S&W Magnum](https://cahandgunvault.com/calibers/500-s-and-w-magnum/): 7 models
+- [.32 H&R Magnum](https://cahandgunvault.com/calibers/32-h-and-r-magnum/): 6 models
+- [.32 ACP](https://cahandgunvault.com/calibers/32-acp/): 6 models
+- [.45 Colt](https://cahandgunvault.com/calibers/45-colt/): 5 models
+- [.38 Super](https://cahandgunvault.com/calibers/38-super/): 4 models
+- [5.7x28mm](https://cahandgunvault.com/calibers/5-7x28mm/): 4 models
+- [.44 Special](https://cahandgunvault.com/calibers/44-special/): 4 models
+- [.50 GI](https://cahandgunvault.com/calibers/50-gi/): 2 models
+- [.454 Casull](https://cahandgunvault.com/calibers/454-casull/): 2 models
+- [.480 Ruger](https://cahandgunvault.com/calibers/480-ruger/): 2 models
+- [.300 Blackout](https://cahandgunvault.com/calibers/300-blackout/): 1 model
+- [.22 Hornet](https://cahandgunvault.com/calibers/22-hornet/): 1 model
+- [.41 Magnum](https://cahandgunvault.com/calibers/41-magnum/): 1 model
+- [.17 HMR](https://cahandgunvault.com/calibers/17-hmr/): 1 model
+- [.350 Legend](https://cahandgunvault.com/calibers/350-legend/): 1 model
+
+## Full roster
+
+Format: maker | model | type | caliber | barrel
+
+
+### Archon Firearms
+
+- Type B* | Pistol | 9mm | 4.3"
+
+### Beretta
+
+- 3032 Alleycat | Pistol | .32 ACP | 2.4"
+- 3032 Tomcat | Pistol | .32 ACP | 2.4"
+- 3032 Tomcat Inox | Pistol | .32 ACP | 2.4"
+- 92FS | Pistol | 9mm | 4.9"
+- 92FS Black Inox | Pistol | 9mm | 4.92"
+- 92FS Brigadier | Pistol | 9mm | 4.92"
+- 92FS Brigadier Inox | Pistol | 9mm | 4.92"
+- 92FS Compact Type M | Pistol | 9mm | 4.3"
+- 92FS Inox | Pistol | 9mm | 4.92"
+- 92FS Inox Lasergrips | Pistol | 9mm | 4.92"
+- 92FS OD Green | Pistol | 9mm | 4.9"
+- 92FS Type M9A1 | Pistol | 9mm | 5"
+- 92FS Vertec Inox | Pistol | 9mm | 4.7"
+- 92FS Vertec Inox Lasergrips | Pistol | 9mm | 4.52"
+- 92G Elite A1 | Pistol | 9mm | 4.5"
+- 92G Elite II J92GE20 | Pistol | 9mm | 4.7"
+- 92G-SD (Matte Black) J92GSD1 | Pistol | 9mm | 5"
+- 96 | Pistol | .40 S&W | 4.9"
+- 96 Black Inox | Pistol | .40 S&W | 4.92"
+- 96 Brigadier | Pistol | .40 S&W | 4.92"
+- 96 Brigadier Inox | Pistol | .40 S&W | 4.92"
+- 96 Inox | Pistol | .40 S&W | 4.92"
+- 96 Vertec Inox | Pistol | .40 S&W | 4.7"
+- 96G Elite A1 | Pistol | .40 S&W | 4.5"
+- 96G Elite II | Pistol | .40 S&W | 4.7"
+- 96G-SD | Pistol | .40 S&W | 5"
+- J92F300CA 92FS (Cerakote) | Pistol | 9mm | 4.9"
+- J92F700CA 92FS Brigadier (Cerakote) | Pistol | 9mm | 4.92"
+- J92M9A0CA M9 Commercial (Cerakote) | Pistol | 9mm | 4.9"
+- JS92M9A1CA 92FS Type M9A1 (Cerakote) | Pistol | 9mm | 5"
+- M9 Commercial | Pistol | 9mm | 4.9"
+- PX4 Storm Type F | Pistol | .40 S&W | 4"
+- PX4 Storm Type F JXF9F20 | Pistol | 9mm | 4"
+- PX4 Storm Type G | Pistol | 9mm | 4"
+- PX4 Storm Type G | Pistol | .40 S&W | 4"
+
+### Bersa
+
+- Firestorm 380 | Pistol | .380 ACP | 3.5"
+
+### Biofire
+
+- Smart Gun* | Pistol | 9mm | 4.69"
+- Smart Gun* (Black) | Pistol | 9mm | 4.69"
+- Smart Gun* (Dark Terra) | Pistol | 9mm | 4.69"
+- Smart Gun* (Orbital White) | Pistol | 9mm | 4.69"
+
+### Browning
+
+- 1911-22 A1 Compact (Wood Grip) 051803490 | Pistol | .22 LR | 3.625"
+- 1911-22 A1 Full Size (Blk) Plastic Grips | Pistol | .22 LR | 4.25"
+- 1911-22 A1 Full Size (Wood Grip) 051802490 | Pistol | .22 LR | 4.25"
+- 1911-22 A1 Gray Compact 051880490 | Pistol | .22 LR | 3.625"
+- 1911-22 A1 Gray Full Size 051879490 | Pistol | .22 LR | 4.25"
+- 1911-22 Compact Plastic Grips | Pistol | .22 LR | 3.625"
+- Buck Mark Black Label Camper FO 051578490 | Pistol | .22 LR | 5.5"
+- Buck Mark Camper SS URX F/O MS 051442490 | Pistol | .22 LR | 5.5"
+- Buck Mark Camper Stnls UFX Adj. Sights 051483490 | Pistol | .22 LR | 5.5"
+- Buck Mark Camper UFX Adj. Sights 051482490 | Pistol | .22 LR | 5.5"
+- Buck Mark Contour 5.5 URX SE MS 051421490 | Pistol | .22 LR | 5.5"
+- Buck Mark Contour Gray 5.5 URX 051564490 | Pistol | .22 LR | 5.5"
+- Buck Mark Lite Green 5.5 FLT URX F/O 051459490 | Pistol | .22 LR | 5.5"
+- Buck Mark Lite Grey 5.5 FLT URX F/O 051461490 | Pistol | .22 LR | 5.5"
+- Buck Mark Lite Grey 7.25 FLT URX F/O 051462490 | Pistol | .22 LR | 7.25"
+- Buck Mark Medallion Rosewood* | Pistol | .22 LR | 5.5"
+- Buck Mark Micro Bull* | Pistol | .22 LR | 4"
+- Buck Mark Micro Standard URX SE MS 051408490 | Pistol | .22 LR | 4"
+- Buck Mark MS NS Practical URX F/O 051448490 | Pistol | .22 LR | 5.5"
+- Buck Mark Plus Brown LAM UDX 051428490 | Pistol | .22 LR | 5.5"
+- Buck Mark Plus Rosewood UDX Adj. Sights 051429490 | Pistol | .22 LR | 5.5"
+- Buck Mark Plus SS Black LAM UDX 051427490 | Pistol | .22 LR | 5.5"
+- Buck Mark Standard SS URX 051409490 | Pistol | .22 LR | 5.5"
+- Buck Mark Standard URX SE 051407490 | Pistol | .22 LR | 5.5"
+
+### Camdon Defense
+
+- CD-15 (BLK) | Pistol | 5.56 NATO | 9.85"
+
+### Century Arms
+
+- METE MC9 Black HG7651CA-N* | Pistol | 9mm | 3.2"
+- METE MC9 Black Slide/FDE Frame HG7651CABD-N* | Pistol | 9mm | 3.2"
+- METE MC9 FDE HG7651CAD-N* | Pistol | 9mm | 3.2"
+- METE MC9L Black HG7884CA-N* | Pistol | 9mm | 3.2"
+- METE MC9L Black Slide/FDE Frame HG7884CABD-N* | Pistol | 9mm | 3.2"
+- METE MC9L FDE HG7884CAD-N* | Pistol | 9mm | 3.2"
+- METE MC9LS Black HG7885CA-N* | Pistol | 9mm | 3.6"
+- METE MC9LS Black Slide/FDE Frame HG7885CABD-N* | Pistol | 9mm | 3.6"
+- METE MC9LS FDE HG7885CAD-N* | Pistol | 9mm | 3.6"
+
+### Charter Arms
+
+- 13520 Mag Pug | Revolver | .357 Magnum | 2.2"
+- 13820 Black (Undercover) | Revolver | .38 Special | 2"
+- 14420 Bulldog (Blue) | Revolver | .44 Special | 2.5"
+- 14423 Bulldog (Rosewood Grip) | Revolver | .44 Special | 2.5"
+- 53711 | Revolver | .38 Special | 2"
+- 53811 Off Duty | Revolver | .38 Special | 2"
+- 53820 Undercover Lite (Aluminum) | Revolver | .38 Special | 2"
+- 53824 Undercover Lite (Red/Blk) | Revolver | .38 Special | 2"
+- 53830 The Pink Lady | Revolver | .38 Special | 2"
+- 53839 Chic Lady (Pink/Hi Polish SS) | Revolver | .38 Special | 2"
+- 53840 Lavender Lady | Revolver | .38 Special | 2"
+- 53844 Shamrock (Green/Blk) | Revolver | .38 Special | 2"
+- 53849 Chic Lady (Lavender) | Revolver | .38 Special | 2"
+- 53851 Pink Lady | Revolver | .38 Special | 2"
+- 53852 Chic Lady | Revolver | .38 Special | 2"
+- 53860 Santa Fe Sky (Turquoise/SS) | Revolver | .38 Special | 2"
+- 53864 Santa Fe Sky (Turquoise/Blk) | Revolver | .38 Special | 2"
+- 53879 Blue Diamond | Revolver | .38 Special | 2"
+- 53911 Off Duty | Revolver | .38 Special | 2"
+- 53921 | Revolver | .38 Special | 2"
+- 73220 | Revolver | .32 H&R Magnum | 2"
+- 73520 Mag Pug | Revolver | .357 Magnum | 2.2"
+- 73820 | Revolver | .38 Special | 2"
+- 74420 Bulldog (Stainless) | Revolver | .44 Special | 2.5"
+- 79920 | Revolver | 9mm | 2.2"
+- Target Pathfinder 72242 | Revolver | .22 LR | 4.17"
+
+### Colt
+
+- Anaconda ANACONDA-SP4RTS | Revolver | .44 Magnum | 4.25"
+- Anaconda ANACONDA-SP6RTS | Revolver | .44 Magnum | 6"
+- Anaconda ANACONDA-SP8RTS | Revolver | .44 Magnum | 8"
+- Cobra COBRA-MB2BB-HB | Revolver | .38 Special | 2"
+- Cobra COBRA-MB2NS | Revolver | .38 Special | 2"
+- Cobra SM2FO | Revolver | .38 Special | 2"
+- Grizzly GRIZZLY-SP4RTS | Revolver | .357 Magnum | 4.25"
+- King Cobra KCOBRA-SB2BB | Revolver | .357 Magnum | 2"
+- King Cobra KCOBRA-SB2BB-S | Revolver | .357 Magnum | 2"
+- King Cobra KCOBRA-SB3BB | Revolver | .357 Magnum | 3"
+- King Cobra KCOBRA-SB4TS | Revolver | .357 Magnum | 4"
+- Kodiak KODIAK-SP4RTS | Revolver | .44 Magnum | 4.25"
+- Python PYTHON-BP4WTS | Revolver | .357 Magnum | 4.25"
+- Python PYTHON-BP6WTS | Revolver | .357 Magnum | 6"
+- Python PYTHON-SP2WCTS | Revolver | .357 Magnum | 2.5"
+- Python PYTHON-SP3WTS | Revolver | .357 Magnum | 3"
+- Python PYTHON-SP4WTS | Revolver | .357 Magnum | 4.25"
+- Python PYTHON-SP5WTS | Revolver | .357 Magnum | 5"
+- Python PYTHON-SP6WTS | Revolver | .357 Magnum | 6"
+
+### CTF Manufacturing
+
+- BEL | Pistol | 5.56 NATO | 7.5"
+
+### CZ (Ceska Zbrojovka)
+
+- 40 B (Black) 01700 | Pistol | .40 S&W | 4.37"
+- 75 Compact 01197 | Pistol | .40 S&W | 3.9"
+- 75 SA (Black) 01151 | Pistol | .40 S&W | 4.692"
+- 83 (Glossy Blue) 01301 | Pistol | .380 ACP | 3.81"
+- CZ 2075 RAMI 01750 | Pistol | 9mm | 3"
+- CZ 2075 RAMI 01751 | Pistol | .40 S&W | 3"
+- CZ 75 B (Black) 01120 | Pistol | .40 S&W | 4.58"
+- CZ 75 B SA (Black) 01150 | Pistol | 9mm | 4.593"
+- CZ 75 Tactical 01100 | Pistol | 9mm | 4.72"
+- CZ 75 TS 01171 | Pistol | .40 S&W | 5.4"
+- CZ 75 TS 01172 | Pistol | 9mm | 5.4"
+- CZ 97 B (Black) 01401 | Pistol | .45 ACP | 4.658"
+- CZ P-10C OR CA 01584* | Pistol | 9mm | 4"
+
+### Dan Wesson
+
+- Commander Classic Bobtail 01912 | Pistol | .45 ACP | 4.3"
+- PM7 (Stainless) 01900 | Pistol | .45 ACP | 5"
+
+### Derya
+
+- DY9*+ | Pistol | 9mm | 3.86"
+- DY9Z*+ | Pistol | 9mm | 3.54"
+
+### Diamondback Firearms
+
+- SDR DB0700S001 (Black) | Revolver | .357 Magnum | 2"
+- SDR DB0700S701 (Polished Stainless) | Revolver | .357 Magnum | 2"
+- SDR DB0700S711 (Glass Bead) | Revolver | .357 Magnum | 2"
+- SDR DB075AS701 (Polished Stainless) | Revolver | .357 Magnum | 2"
+
+### European American Armory
+
+- Windicator EARB38 | Revolver | .38 Special | 2"
+
+### Fabrique Nationale
+
+- FN Five-seveN (Black) (FNH USA Fredericksburg, VA) | Pistol | 5.7x28mm | 4.75"
+- FN Five-seveN (FDE) (FNH USA Fredericksburg, VA) | Pistol | 5.7x28mm | 4.75"
+
+### FMK Firearms
+
+- 9C1 G3 (Black)* | Pistol | 9mm | 4"
+- 9C1 G3 (Burnt Bronze Frame)* | Pistol | 9mm | 4"
+- 9C1 G3 (FDE Frame/Burnt Bronze Slide)* | Pistol | 9mm | 4"
+- 9C1 G3 (Titanium Frame)* | Pistol | 9mm | 4"
+- 9C1 Gen II (Black) | Pistol | 9mm | 3.87"
+- 9C1 Gen II (Blue Jay) | Pistol | 9mm | 3.87"
+- 9C1 Gen II (Burnt Bronze) | Pistol | 9mm | 3.87"
+- 9C1 Gen II (Dark Grey) | Pistol | 9mm | 3.87"
+- 9C1 Gen II (FDE) | Pistol | 9mm | 3.87"
+- 9C1 Gen II (OD Green) | Pistol | 9mm | 3.87"
+- 9C1 Gen II (Pink/Raspberry) | Pistol | 9mm | 3.87"
+- 9C1 Gen II (Titanium Grey) | Pistol | 9mm | 3.87"
+
+### FN America
+
+- 502 CA MRD (FDE) | Pistol | .22 LR | 4"
+- 502 MRD (Black) | Pistol | .22 LR | 4"
+- FN Five-seveN (Black) (FN Columbia, SC) | Pistol | 5.7x28mm | 4.75"
+- FN Five-seveN (FDE) (FN Columbia, SC) | Pistol | 5.7x28mm | 4.75"
+
+### Franklin Armory
+
+- Pistol (CA7 SKU 00-30018-BLK) | Pistol | 5.56 NATO | 7.5"
+- Salus (CA11 SKU 00-30021-BLK) | Pistol | .300 Blackout | 11.5"
+
+### German Sport Guns
+
+- GSG-922CA | Pistol | .22 LR | 3.5"
+- GSG1911 CA (Black) | Pistol | .22 LR | 5"
+- Mauser 1911 | Pistol | .22 LR | 5"
+
+### Girsan (EAA)
+
+- MC P35 CAL (Blk Chrome/Rose Gold)* | Pistol | 9mm | 4.87"
+- MC P35 CAL Liberador (Gold)* | Pistol | 9mm | 4.87"
+- MC P35 CAL Liberador* | Pistol | 9mm | 4.87"
+- MC P35* | Pistol | 9mm | 4.87"
+- MC-14T* | Pistol | .380 ACP | 4.25"
+
+### Glock
+
+- 17 (Black)+ | Pistol | 9mm | 4.49"
+- 17 OD+ | Pistol | 9mm | 4.49"
+- 19 OD+ | Pistol | 9mm | 4.02"
+- 19+ | Pistol | 9mm | 4.02"
+- 20SF (Black)+ | Pistol | 10mm | 4.6"
+- 21SF-STD+ | Pistol | .45 ACP | 4.61"
+- 22+ | Pistol | .40 S&W | 4.49"
+- 23+ | Pistol | .40 S&W | 4.02"
+- 26 OD+ | Pistol | 9mm | 3.46"
+- 26+ | Pistol | 9mm | 3.46"
+- 27+ | Pistol | .40 S&W | 3.46"
+- 29SF (Black)+ | Pistol | 10mm | 3.78"
+- 30SF+ | Pistol | .45 ACP | 3.78"
+- 34 OD+ | Pistol | 9mm | 5.32"
+- 34+ | Pistol | 9mm | 5.32"
+- 35+ | Pistol | .40 S&W | 5.32"
+- 43X CA* | Pistol | 9mm | 3.41"
+
+### Guncrafter Industries
+
+- No. 1 | Pistol | .50 GI | 5"
+- No. 2 | Pistol | .50 GI | 5"
+
+### Heckler & Koch
+
+- P2000 SK-V3 | Pistol | .40 S&W | 3.3"
+- P2000 SK-V3 | Pistol | 9mm | 3.3"
+- P2000 SK-V3 .40 (Columbus GA import) | Pistol | .40 S&W | 3.3"
+- P2000 SK-V3 9mm (Columbus GA import) | Pistol | 9mm | 3.3"
+- P2000 SK-V3 US | Pistol | 9mm | 3.3"
+- P2000-V2 | Pistol | 9mm | 3.66"
+- P2000-V2 | Pistol | .40 S&W | 3.66"
+- P2000-V2 .40 (Columbus GA import) | Pistol | .40 S&W | 3.66"
+- P2000-V2 9mm (Columbus GA import) | Pistol | 9mm | 3.66"
+- P2000-V3 | Pistol | 9mm | 3.66"
+- P2000-V3 | Pistol | .40 S&W | 3.66"
+- P2000-V3 (FDE Frame) | Pistol | 9mm | 3.66"
+- P2000-V3 (OD Green) | Pistol | 9mm | 3.66"
+- P2000-V3 .40 (Columbus GA import) | Pistol | .40 S&W | 3.66"
+- P2000-V3 9mm (Columbus GA import) | Pistol | 9mm | 3.66"
+- P2000-V3 9mm Cobalt | Pistol | 9mm | 3.3"
+- P2000-V3 9mm FDE/Tungsten | Pistol | 9mm | 3.3"
+- P2000-V3 9mm GRN/Tungsten | Pistol | 9mm | 3.3"
+- P2000-V3 9mm RAL8000 | Pistol | 9mm | 3.3"
+- P2000-V3 9mm Tungsten | Pistol | 9mm | 3.3"
+- P2000-V3 Midnight Bronze Slide | Pistol | 9mm | 3.66"
+- P2000-V3 US | Pistol | 9mm | 3.66"
+- P2000SK-V2 | Pistol | 9mm | 3.27"
+- P2000SK-V2 | Pistol | .40 S&W | 3.27"
+- P2000SK-V2 .40 (Columbus GA import) | Pistol | .40 S&W | 3.27"
+- P2000SK-V2 9mm (Columbus GA import) | Pistol | 9mm | 3.27"
+- VP9 Match* | Pistol | 9mm | 5.51"
+- VP9 OR* | Pistol | 9mm | 4.09"
+- VP9* | Pistol | 9mm | 4.09"
+- VP9F Bear* | Pistol | 9mm | 4.5"
+- VP9F SCS* | Pistol | 9mm | 4.5"
+- VP9F* | Pistol | 9mm | 4.5"
+- VP9K SCS* | Pistol | 9mm | 4.09"
+- VP9K* | Pistol | 9mm | 4.09"
+- VP9L Bear* | Pistol | 9mm | 5"
+- VP9L OR* | Pistol | 9mm | 5"
+- VP9SK OR* | Pistol | 9mm | 3.39"
+- VP9X Bear* | Pistol | 9mm | 4.09"
+
+### Henry Repeating Arms
+
+- H016BDA | Revolver | .22 LR | 4"
+- H016GD | Revolver | .22 LR | 4"
+- H016GDA | Revolver | .22 LR | 4"
+- H017BDM | Revolver | .357 Magnum | 4"
+- H017BDMA | Revolver | .357 Magnum | 4"
+- H017GDM | Revolver | .357 Magnum | 4"
+- H017GDMA | Revolver | .357 Magnum | 4"
+
+### Heritage Manufacturing
+
+- Roscoe | Revolver | .38 Special | 3"
+
+### Juggernaut Tactical
+
+- JT-9 SSP | Pistol | 9mm | 8.5"
+- JT-9 SSP-BB | Pistol | 9mm | 8.5"
+- JT-9 SSP-DAF | Pistol | 9mm | 8.5"
+- JT-9 SSP-DBB | Pistol | 9mm | 8.5"
+- JT-9 SSP-DFDE | Pistol | 9mm | 8.5"
+- JT-9 SSP-DRD | Pistol | 9mm | 8.5"
+- JT-9 SSP-DTAF | Pistol | 9mm | 8.5"
+- JT-9 SSP-FDE | Pistol | 9mm | 8.5"
+- JT-9 SSP-FDEC | Pistol | 9mm | 8.5"
+- JT-9 SSP-GRC | Pistol | 9mm | 8.5"
+- JT-9 SSP-OD | Pistol | 9mm | 8.5"
+- JT-9 SSP-SG | Pistol | 9mm | 8.5"
+- JT15-SSP | Pistol | 5.56 NATO | 8.5"
+- JT15-SSP-AB | Pistol | 5.56 NATO | 8.5"
+- JT15-SSP-DAF | Pistol | 5.56 NATO | 8.5"
+- JT15-SSP-DBB | Pistol | 5.56 NATO | 8.5"
+- JT15-SSP-DFDE | Pistol | 5.56 NATO | 8.5"
+- JT15-SSP-DRD | Pistol | 5.56 NATO | 8.5"
+- JT15-SSP-DTAF | Pistol | 5.56 NATO | 8.5"
+- JT15-SSP-FDE | Pistol | 5.56 NATO | 8.5"
+- JT15-SSP-FDEC | Pistol | 5.56 NATO | 8.5"
+- JT15-SSP-GRC | Pistol | 5.56 NATO | 8.5"
+- JT15-SSP-OD | Pistol | 5.56 NATO | 8.5"
+- JT15-SSP-SG | Pistol | 5.56 NATO | 8.5"
+
+### Kahr Arms
+
+- CW9093 (SN tag on grip) | Pistol | 9mm | 3.5"
+- CW9093 (SN tag under barrel) | Pistol | 9mm | 3.5"
+- CW9093BB (SN tag on grip) | Pistol | 9mm | 3.5"
+- CW9093BB (SN tag under barrel) | Pistol | 9mm | 3.5"
+- CW9093N | Pistol | 9mm | 3.5"
+- CW90G93/CW90G93N | Pistol | 9mm | 3.5"
+- KP4543 | Pistol | .45 ACP | 3.5"
+- KP4543N | Pistol | .45 ACP | 3.5"
+- KP4544 | Pistol | .45 ACP | 3.5"
+- KP9093A | Pistol | 9mm | 3.5"
+- KP9093NA | Pistol | 9mm | 3.5"
+- KP9094A | Pistol | 9mm | 3.5"
+- KP9094A (SN tag on grip) | Pistol | 9mm | 3.5"
+- KP9094NA | Pistol | 9mm | 3.5"
+- P380 (KP38233/KP38233N) | Pistol | .380 ACP | 2.5"
+- PM9093A | Pistol | 9mm | 3"
+- PM9093A (SN tag on grip) | Pistol | 9mm | 3"
+- PM9093NA | Pistol | 9mm | 3"
+- PM9094A | Pistol | 9mm | 3"
+- PM9094NA | Pistol | 9mm | 3"
+- PM9094NA (SN tag on grip) | Pistol | 9mm | 3"
+
+### KelTec
+
+- P15 Green (P15GRN)* | Pistol | 9mm | 4"
+- P15 Tan (P15TAN)* | Pistol | 9mm | 4"
+- P15* | Pistol | 9mm | 4"
+
+### Kimber
+
+- 2K11 Pro Black (Comp)(OR Adj)* | Pistol | 9mm | 4.25"
+- 2K11 Pro Royal (OR Fixed)* | Pistol | 9mm | 4.25"
+- 2K11 Stainless (Comp)(OR Adj)* | Pistol | 9mm | 5"
+- 2K11 Target* | Pistol | 9mm | 5"
+- Compact CDP II | Pistol | .45 ACP | 4"
+- Custom CDP II | Pistol | .45 ACP | 5"
+- Custom II | Pistol | .45 ACP | 5"
+- Custom LW (Shadow Ghost) 45ACP* | Pistol | .45 ACP | 5"
+- Custom LW (Shadow Ghost) 9mm* | Pistol | 9mm | 5"
+- Custom Target II | Pistol | .45 ACP | 5"
+- Custom TLE II | Pistol | .45 ACP | 5"
+- Custom TLE/RL II | Pistol | .45 ACP | 5"
+- Eclipse Custom II | Pistol | 10mm | 5"
+- Eclipse Custom II | Pistol | .45 ACP | 5"
+- Eclipse Pro II | Pistol | .45 ACP | 4"
+- Eclipse Target II | Pistol | .45 ACP | 5"
+- Eclipse Ultra II | Pistol | .45 ACP | 3"
+- Gold Match II | Pistol | .45 ACP | 5"
+- K6s (Brushed Steel) | Revolver | .357 Magnum | 2"
+- K6s (Deluxe Carry) | Revolver | .357 Magnum | 2"
+- K6s (Laser Grip) (Brushed Steel) | Revolver | .357 Magnum | 2"
+- K6s (Satin) | Revolver | .357 Magnum | 2"
+- K6s DASA 2 | Revolver | .357 Magnum | 2"
+- K6s DASA 3 | Revolver | .357 Magnum | 3"
+- K6s DASA 4 Target | Revolver | .357 Magnum | 4"
+- K6s DASA 4" Combat | Revolver | .357 Magnum | 4"
+- K6s DASA 4" Target GFO | Revolver | .357 Magnum | 4"
+- K6s DC (NS) | Revolver | .357 Magnum | 2"
+- K6s Stainless | Revolver | .357 Magnum | 3"
+- K6s Stainless 2 | Revolver | .357 Magnum | 2"
+- K6s Stainless 3 | Revolver | .357 Magnum | 3"
+- K6xs Carry | Revolver | .38 Special | 2"
+- Pro Carry HD II | Pistol | .45 ACP | 4"
+- Pro Carry HD II Super | Pistol | .38 Super | 4"
+- Pro Carry II | Pistol | .45 ACP | 4"
+- Pro CDP II | Pistol | .45 ACP | 4"
+- Rapide (Dawn) 45ACP* | Pistol | .45 ACP | 5"
+- Rapide (Dawn) 9mm* | Pistol | 9mm | 5"
+- Raptor II | Pistol | .45 ACP | 5"
+- Stainless Gold Match II | Pistol | .45 ACP | 5"
+- Stainless II | Pistol | .45 ACP | 5"
+- Stainless Pro Carry II | Pistol | .45 ACP | 4"
+- Stainless Raptor II | Pistol | .45 ACP | 5"
+- Stainless Target 10mm II | Pistol | 10mm | 5"
+- Stainless Target 9mm II | Pistol | 9mm | 5"
+- Stainless Target II | Pistol | .45 ACP | 5"
+- Stainless TLE II | Pistol | .45 ACP | 5"
+- Stainless TLE/RL II | Pistol | .45 ACP | 5"
+- Stainless Ultra Carry II | Pistol | .45 ACP | 3"
+- Super Match II | Pistol | .45 ACP | 5"
+- Tactical Custom II | Pistol | .45 ACP | 5"
+- Ultra Carry II | Pistol | .45 ACP | 3"
+- Ultra CDP II | Pistol | .45 ACP | 3"
+- Ultra Covert II | Pistol | .45 ACP | 3"
+- Ultra Raptor II | Pistol | .45 ACP | 3"
+- Warrior II | Pistol | .45 ACP | 5"
+
+### Les Baer
+
+- Concept I | Pistol | .45 ACP | 5"
+- Concept I (1.5" Group) | Pistol | .45 ACP | 5"
+- Concept II | Pistol | .45 ACP | 5"
+- Concept II (1.5" Group) | Pistol | .45 ACP | 5"
+- Custom Carry (1.5" Group) | Pistol | .45 ACP | 5"
+- Custom Carry (Blue) | Pistol | .45 ACP | 5"
+- DCM National Match Hardball 5" | Pistol | .45 ACP | 5"
+- PPC Distinguished | Pistol | .45 ACP | 5"
+- PPC Distinguished (1.5" Group) | Pistol | .45 ACP | 5"
+- Premier II | Pistol | .45 ACP | 5"
+- Premier II (1.5" Group) | Pistol | .45 ACP | 5"
+- S.R.P. | Pistol | .45 ACP | 5"
+- S.R.P. (1.5" Group) | Pistol | .45 ACP | 5"
+- Super Tac | Pistol | .45 ACP | 5"
+- Super Tac (1.5" Group) | Pistol | .45 ACP | 5"
+- Thunder Ranch | Pistol | .45 ACP | 5"
+- Thunder Ranch (1.5" Group) | Pistol | .45 ACP | 5"
+- Ultimate Master Combat | Pistol | .45 ACP | 5"
+- Ultimate Master Combat (1.5" Group) | Pistol | .45 ACP | 5"
+
+### Magnum Research
+
+- Desert Eagle DE44CA (Black) | Pistol | .44 Magnum | 6"
+- Desert Eagle DE44CABB (Burnt Bronze) | Pistol | .44 Magnum | 6"
+- Desert Eagle DE44CABC (Brushed Chrome) | Pistol | .44 Magnum | 6"
+- Desert Eagle DE44CAG (Gold) | Pistol | .44 Magnum | 6"
+- Desert Eagle DE44CAPC (Polished Chrome) | Pistol | .44 Magnum | 6"
+- Desert Eagle DE44CATU (Tungsten) | Pistol | .44 Magnum | 6"
+
+### Manurhin
+
+- MR73 Gendarmerie 4" | Revolver | .357 Magnum | 4"
+
+### Nighthawk Custom
+
+- GRP | Pistol | .45 ACP | 5"
+- GRP RECON | Pistol | .45 ACP | 5"
+- Mongoose | Revolver | .357 Magnum | 4"
+- NXS 8-shot 4" | Revolver | .357 Magnum | 4"
+- NXS 8-shot 6" | Revolver | .357 Magnum | 6"
+- T3 | Pistol | .45 ACP | 4.25"
+- Talon (Black) | Pistol | .45 ACP | 5"
+- Talon (Chrome Plating) | Pistol | .45 ACP | 5"
+- Talon (Sniper Gray) | Pistol | .45 ACP | 5"
+- Talon II (Black/Sniper Gray) | Pistol | .45 ACP | 4.25"
+- Talon II (Blued) | Pistol | .45 ACP | 4.25"
+- Talon III (Black/Sniper Gray) | Pistol | .45 ACP | 4.25"
+- Talon III (Blued) | Pistol | .45 ACP | 4.25"
+
+### North American Arms
+
+- NAA-22LR | Revolver | .22 LR | 1.125"
+- NAA-22LR-GOOD | Revolver | .22 LR | 1.125"
+- NAA-22LR-HG | Revolver | .22 LR | 1.125"
+- NAA-22LR-ORCHID | Revolver | .22 LR | 1.125"
+- NAA-22MS | Revolver | .22 WMR | 1.125"
+- NAA-22MS-HG | Revolver | .22 WMR | 1.125"
+- NAA-22MS-ROSE | Revolver | .22 WMR | 1.125"
+- NAA-PUG-D | Revolver | .22 WMR | 1"
+- NAA-PUG-D-HG | Revolver | .22 WMR | 1"
+
+### Rock Island Armory (Armscor)
+
+- AP9 FS | Pistol | 9mm | 4.5"
+- AP9 MS | Pistol | 9mm | 3.8"
+- Citadel M1911-A1 FS | Pistol | .45 ACP | 5"
+- ECS (Stainless 2) | Pistol | .45 ACP | 3.5"
+- ECS (Stainless) | Pistol | .45 ACP | 3.5"
+- EFS (Blue) | Pistol | .45 ACP | 5"
+- EFS (Cerakote Gun Metal Gray) | Pistol | .45 ACP | 5"
+- EFS (Stainless) | Pistol | .45 ACP | 5"
+- EFS M1911 AL-FS | Pistol | .45 ACP | 5"
+- EFS Tact 11 (Cobalt Grey/FDE) | Pistol | .45 ACP | 5"
+- FSR 38 | Revolver | .38 Special | 2"
+- High Standard 1911 A-1 | Pistol | .45 ACP | 5"
+- M1911 A1 FS PSA Standard 57007 | Pistol | .45 ACP | 5"
+- M1911 AL-FS High Standard Matte Nickel | Pistol | .45 ACP | 5"
+- M1911-A1 (Blue) | Pistol | .45 ACP | 5"
+- M206 (Blue) | Revolver | .38 Special | 2.125"
+- M206 Revolver | Revolver | .38 Special | 3"
+- MAPP1 MS | Pistol | 9mm | 3.8"
+- RIA 1911 (Nickel) | Pistol | .38 Super | 5.16"
+- RIA 1911 (Parkerized) | Pistol | .38 Super | 5.16"
+- RIA M1911-A1 FS Match (Blue) | Pistol | .45 ACP | 5"
+- RIA M1911-A1 Target (Blue) | Pistol | .45 ACP | 5"
+- Rock Island 1911 A-1 CS (Blue) | Pistol | .45 ACP | 3.5"
+- Rock Island 1911 A-1 G.I. (Parkerized) 51421 | Pistol | .45 ACP | 5"
+- Rock Island 1911 A-1 GI MS (Blue) | Pistol | .45 ACP | 4"
+- Rock Island 1911 A-2 GI FS (Blue) | Pistol | .45 ACP | 5"
+- Taylor Tactical M1911 A1-FS Arch Check Grip 51464 | Pistol | .45 ACP | 5"
+- Taylor Tactical M1911 A1-FS Std. Grip 51461 | Pistol | .45 ACP | 5"
+- Taylor's Tactical M1911-A1 FS (Black) Std. Grip | Pistol | .45 ACP | 5"
+- Taylor's Tactical M1911-A1 FS Arch Check Grip | Pistol | .45 ACP | 5"
+
+### Rost Martin
+
+- RM1C Black OSP* | Pistol | 9mm | 4"
+- RM1C FDE OSP* | Pistol | 9mm | 4"
+- RM1C Gray OSP* | Pistol | 9mm | 4"
+- RM1C ODG* | Pistol | 9mm | 4"
+- RM1CBLKOSP10CA (Comp)* | Pistol | 9mm | 4"
+- RM1CXBLKOSP10CA (Comp)* | Pistol | 9mm | 4"
+- RM1CXBLKOSP10CA* | Pistol | 9mm | 4"
+- RM1FBLKOSP10CA* | Pistol | 9mm | 4.5"
+- RM1SBLKOSP10CA (Comp)* | Pistol | 9mm | 3.6"
+- RM1SBLKOSP10CA* | Pistol | 9mm | 3.6"
+
+### Second Amendment Zone
+
+- P320 | Pistol | 9mm | 3.9"
+
+### Seecamp
+
+- LWS 32 CA Edition (Blk) | Pistol | .32 ACP | 2.13"
+- LWS 32 CA Edition (Milford, CT) | Pistol | .32 ACP | 2.13"
+- LWS 32 CA Edition (Southwick, MA) (Stnls) | Pistol | .32 ACP | 2.13"
+
+### Shadow Systems
+
+- DR920P SS-2239-CA*+ | Pistol | 9mm | 4.5"
+- DR920P SS-2240-CA*+ | Pistol | 9mm | 4.5"
+- MR920 SS-1039-CA*+ | Pistol | 9mm | 4"
+- MR920 SS-1040-CA*+ | Pistol | 9mm | 4"
+- MR920 SS-1052-CA*+ | Pistol | 9mm | 4"
+- XR920 SS-3039-CA*+ | Pistol | 9mm | 4"
+- XR920 SS-3040-CA*+ | Pistol | 9mm | 4"
+- XR920 SS-3052-CA*+ | Pistol | 9mm | 4"
+
+### Shark Coast Customs / SIG
+
+- SCC Cali 1* | Pistol | 9mm | 3.1"
+- SCC Cali 2* | Pistol | 9mm | 3.1"
+- SCC Cali 3* | Pistol | 9mm | 3.1"
+- SCC Cali 4* | Pistol | 9mm | 3.1"
+- SCC Cali 5* | Pistol | 9mm | 3.1"
+
+### Sig Sauer
+
+- 1911 (Blued) | Pistol | .45 ACP | 5"
+- 1911 (Stainless) | Pistol | .45 ACP | 5"
+- 1911 Railed (Blued) | Pistol | .45 ACP | 5"
+- 1911 Railed (Stainless) | Pistol | .45 ACP | 5"
+- 1911 Target (Blued) | Pistol | .45 ACP | 5"
+- 1911 Target (Stainless) | Pistol | .45 ACP | 5"
+- 1911 Target Railed (Blued) | Pistol | .45 ACP | 5"
+- 1911 TTT (Two-tone/Wood Grip) | Pistol | .45 ACP | 5"
+- 1911 XO (Blued) | Pistol | .45 ACP | 5"
+- 1911 XO (Stainless) | Pistol | .45 ACP | 5"
+- 211CA-9-GT4-CA* | Pistol | 9mm | 4.2"
+- 211F-9-GT5-CA* | Pistol | 9mm | 5"
+- 238-380-TSS1-CA | Pistol | .380 ACP | 2.835"
+- 320CA-9-M18-MS-CA* | Pistol | 9mm | 3.9"
+- 320X5-9-LEGION-MS-CA* | Pistol | 9mm | 5"
+- 320XF-9-BXR3P-MS-CA* | Pistol | 9mm | 4.7"
+- 322C-BAS-CA* | Pistol | .22 LR | 4"
+- 365-9-BXR3P-MS-CA* | Pistol | 9mm | 3.1"
+- 365-9-BXR3P-MS-SL-CA* | Pistol | 9mm | 3.1"
+- 365AXG-380-COMP-LUXE-MS-CA* | Pistol | .380 ACP | 3.1"
+- 365AXGCA-9-LEGION-MS-CA* | Pistol | 9mm | 3.1"
+- 365XCA-9-COMP-MS-CA* | Pistol | 9mm | 3.1"
+- 365XCA-9-COMP-MS-SL-CA* | Pistol | 9mm | 3.1"
+- 365XL-9-ROSE-MS-CA* | Pistol | 9mm | 3.1"
+- P220 (Stainless) 220-45-SSS-CA | Pistol | .45 ACP | 4.4"
+- P220R (Blued) | Pistol | .45 ACP | 4.4"
+- P220R (Equinox) 220R-45-EQ-CA | Pistol | .45 ACP | 4.4"
+- P220R Carry (Blued) 220R3-45-B | Pistol | .45 ACP | 3.9"
+- P220R Carry (Equinox) | Pistol | .45 ACP | 3.9"
+- P220R Combat (Dark Earth) | Pistol | .45 ACP | 4.4"
+- P226 Extreme 226R-9-XTM-BLKGRY-CA | Pistol | 9mm | 4.4"
+- P226 MK-25 Navy Version (Black) MK-25-CA | Pistol | 9mm | 4.4"
+- P226 Scorpion 226R-9-SCPN-CA | Pistol | 9mm | 4.4"
+- P226R (Black) 226R-9-BSS-CA | Pistol | 9mm | 4.4"
+- P226R 226R-40-BSS-CA | Pistol | .40 S&W | 4.41"
+- P226R Equinox 226R-40-EQ | Pistol | .40 S&W | 4.4"
+- P229 (Black) 229R-9-BSS-CA | Pistol | 9mm | 3.9"
+- P229R Enhanced Elite (Black) 229R-40-ESE-CA | Pistol | .40 S&W | 3.9"
+- P229R Enhanced Elite (Black) 229R-9-ESE-CA | Pistol | 9mm | 3.9"
+- P238 (Two-Tone) 238-380-TSS-CA | Pistol | .380 ACP | 2.835"
+- P238 238-380-HD-CA | Pistol | .380 ACP | 2.82"
+- P238 238-380-HD2-CA | Pistol | .380 ACP | 2.82"
+- P238 238-380-TSS2-CA | Pistol | .380 ACP | 2.835"
+- SP2022 (Blued) | Pistol | .40 S&W | 3.8"
+- SP2022 (Blued) | Pistol | 9mm | 3.8"
+
+### Smith & Wesson
+
+- .500 Interchangeable Compensator SKU 163501A | Revolver | .500 S&W Magnum | 8.375"
+- 10-14 (Wood Grip) SKU 150786 | Revolver | .38 Special | 4"
+- 17-9 Masterpiece SKU 150477A | Revolver | .22 LR | 6"
+- 19-9 Classic SKU 12040 | Revolver | .357 Magnum | 4.25"
+- 19-9 PC K Comp SKU 12039 | Revolver | .357 Magnum | 3"
+- 19-9 SKU 13323 | Revolver | .357 Magnum | 2.5"
+- 22A-1 (Bull Barrel) SKU 107431 | Pistol | .22 LR | 5.5"
+- 22A-1 Gray Frame SKU 107412 | Pistol | .22 LR | 5.5"
+- 22A-1 SKU 107410 | Pistol | .22 LR | 5.5"
+- 25-15 (Blue) SKU 150256A | Revolver | .45 Colt | 6.5"
+- 27-9 (Blue) SKU 150341A | Revolver | .357 Magnum | 6.5"
+- 29-10 (Blue) SKU 150145A | Revolver | .44 Magnum | 6.5"
+- 317 SKU 160221B | Revolver | .22 LR | 3"
+- 317-3 (S&W Logo Grip) SKU 160221A | Revolver | .22 LR | 3"
+- 325 Thunder Ranch (Matte Blk) SKU 170316A | Revolver | .45 ACP | 4"
+- 327 MPR8 SKU 170292A | Revolver | .357 Magnum | 5"
+- 327 SKU 170245A | Revolver | .357 Magnum | 2"
+- 327-1 TRR8 SKU 170269A | Revolver | .357 Magnum | 5"
+- 329PD (S&W Logo Grip) SKU 163414A | Revolver | .44 Magnum | 4"
+- 329PD SKU 163414A | Revolver | .44 Magnum | 4"
+- 340PD SKU 163062 | Revolver | .357 Magnum | 2"
+- 351 PD SKU 160228A | Revolver | .22 WMR | 1.875"
+- 351 SKU 160228B | Revolver | .22 WMR | 1.875"
+- 351C (Black) SKU 103351 | Revolver | .22 WMR | 1.875"
+- 36-10 Classic (Blue) SKU 150184 | Revolver | .38 Special | 1.87"
+- 360J SKU 11713 | Revolver | .357 Magnum | 1.875"
+- 360PD (S&W Logo Grip) SKU 163064 | Revolver | .357 Magnum | 1.87"
+- 432 UC Rubber Grip SKU 14288 | Revolver | .32 H&R Magnum | 1.875"
+- 432-UC SKU 14035 | Revolver | .32 H&R Magnum | 1.875"
+- 43C (Matte Black) SKU 103043A | Revolver | .22 LR | 1.875"
+- 43C SKU 103043B | Revolver | .22 LR | 1.875"
+- 442 CT Grip SKU 12643 | Revolver | .38 Special | 1.875"
+- 442 UC Rubber Grip SKU 14286 | Revolver | .38 Special | 1.875"
+- 442-1 (Matte Black) SKU 178041 | Revolver | .38 Special | 1.875"
+- 442-2 (Burnt Bronze Cerakote) SKU 13629 | Revolver | .38 Special | 1.875"
+- 442-2 (Internal Lock) SKU 162810A | Revolver | .38 Special | 1.875"
+- 442-2 SKU 162810B | Revolver | .38 Special | 1.875"
+- 442-UC SKU 13996 | Revolver | .38 Special | 1.875"
+- 460 Hunter SKU 170262A | Revolver | .460 S&W Magnum | 10.5"
+- 460 Hunter SKU 170280A | Revolver | .460 S&W Magnum | 12"
+- 460 XVR Hunter SKU 170339 | Revolver | .460 S&W Magnum | 14"
+- 460 XVR Hunter SKU 170339A | Revolver | .460 S&W Magnum | 14"
+- 460 XVR SKU 163460A | Revolver | .460 S&W Magnum | 8.375"
+- 460 XVR SKU 170350 | Revolver | .460 S&W Magnum | 3.5"
+- 460V SKU 163465A | Revolver | .460 S&W Magnum | 5"
+- 48-7 (Black) SKU 150717A | Revolver | .22 WMR | 4"
+- 48-7 (Black) SKU 150718A | Revolver | .22 WMR | 6"
+- 500 (Satin Stainless) SKU 163565 | Revolver | .500 S&W Magnum | 6.5"
+- 500 Hunter (Matte Silver) SKU 170299A | Revolver | .500 S&W Magnum | 7.5"
+- 500 Hunter SKU 170231A | Revolver | .500 S&W Magnum | 10.5"
+- 500 SKU 163500A | Revolver | .500 S&W Magnum | 8.375"
+- 57-6 (Blue) SKU 150481A | Revolver | .41 Magnum | 6"
+- 586-7 L-Comp SKU 170170 | Revolver | .357 Magnum | 3"
+- 586-8 (Blue) SKU 150908 | Revolver | .357 Magnum | 6"
+- 586-8 (Blue) SKU 150909 | Revolver | .357 Magnum | 4"
+- 60-14 (S&W Logo Grip) SKU 162420 | Revolver | .357 Magnum | 2.12"
+- 60-14 Lady Smith SKU 162414A | Revolver | .357 Magnum | 2.125"
+- 60-14 SKU 162430 | Revolver | .357 Magnum | 3"
+- 60-15 (NRA Engraved) SKU 12489 | Revolver | .357 Magnum | 3"
+- 60-15 (S&W Logo Grip) SKU 162430 | Revolver | .357 Magnum | 3"
+- 60-15 Pro Series SKU 178013A | Revolver | .357 Magnum | 3"
+- 610 Mountain Gun NIL 14042 | Revolver | 10mm | 4"
+- 617 Mountain Gun NIL 14107 | Revolver | .22 LR | 4.125"
+- 617-6 (S&W Logo Grip) SKU 160578 | Revolver | .22 LR | 6"
+- 617-6 (S&W Logo Grip) SKU 160578A | Revolver | .22 LR | 6"
+- 617-6 SKU 160584A | Revolver | .22 LR | 4"
+- 625-8 (Satin Stnls) SKU 170161A | Revolver | .45 ACP | 4"
+- 625-8 JM SKU 160936A | Revolver | .45 ACP | 4"
+- 627-5 (Matte Silver) Performance Center SKU 170133A | Revolver | .357 Magnum | 2.625"
+- 627-5 Pro Series SKU 178014A | Revolver | .357 Magnum | 4"
+- 627-5 SKU 170210A | Revolver | .357 Magnum | 5"
+- 627-5 SKU 170296B | Revolver | .357 Magnum | 5"
+- 627-5 V Comp Two-Tone SKU 170296A | Revolver | .357 Magnum | 5"
+- 629-6 (Matte) SKU 170135A | Revolver | .44 Magnum | 2.625"
+- 629-6 (Matte) SKU 170135B | Revolver | .44 Magnum | 2.625"
+- 629-6 Classic SKU 163636A | Revolver | .44 Magnum | 5"
+- 629-6 Classic SKU 163638A | Revolver | .44 Magnum | 6.5"
+- 629-6 Compensated Hunter SKU 170181A | Revolver | .44 Magnum | 7.5"
+- 629-6 Deluxe 3" SKU 150715 | Revolver | .44 Magnum | 3"
+- 629-6 Deluxe 3" SKU 150715A | Revolver | .44 Magnum | 3"
+- 629-6 Deluxe SKU 150714 | Revolver | .44 Magnum | 6.5"
+- 629-6 Deluxe SKU 150714A | Revolver | .44 Magnum | 6.5"
+- 629-6 SKU 163603A | Revolver | .44 Magnum | 4"
+- 629-6 SKU 163606A | Revolver | .44 Magnum | 6"
+- 629-6 SKU 170137B | Revolver | .44 Magnum | 4"
+- 629-6 Stealth Hunter (Matte Blk) SKU 170323A | Revolver | .44 Magnum | 7.5"
+- 629-6 V Comp SKU 170137A | Revolver | .44 Magnum | 4"
+- 629-7 (Black) SKU 170318 | Revolver | .44 Magnum | 7.5"
+- 629-8 Hunter SKU 170334 | Revolver | .44 Magnum | 8.375"
+- 63-5 Hi-Viz (Satin Stnls) SKU 162634 | Revolver | .22 LR | 3"
+- 632 UC Rubber Grip SKU 14287 | Revolver | .32 H&R Magnum | 1.875"
+- 632 UC TI 14350 | Revolver | .32 H&R Magnum | 1.875"
+- 632-UC SKU 14034 | Revolver | .32 H&R Magnum | 1.875"
+- 637-2 (S&W Logo Grip) SKU 163050 | Revolver | .38 Special | 1.87"
+- 637-2 (S&W Logo Grip) SKU 163050A | Revolver | .38 Special | 1.87"
+- 637-2 Laser Grip SKU 163052A | Revolver | .38 Special | 1.875"
+- 637-2 SKU 150467 | Revolver | .38 Special | 1.875"
+- 638-3 (Matte Silver) SKU 163070A | Revolver | .38 Special | 1.875"
+- 638-3 (S&W Logo Grip) SKU 163070 | Revolver | .38 Special | 1.87"
+- 638-3 Laser Grip (Matte Silver) SKU 163071 | Revolver | .38 Special | 1.87"
+- 638-3 SKU 150468 | Revolver | .38 Special | 1.875"
+- 64-8 SKU 162506A | Revolver | .38 Special | 4"
+- 640 Pro Series SKU 178044 | Revolver | .357 Magnum | 2.125"
+- 640-1 SKU 103690A | Revolver | .357 Magnum | 2.125"
+- 640-1 SKU 150784 | Revolver | .357 Magnum | 2.125"
+- 640-3 SKU 163690 | Revolver | .357 Magnum | 2.12"
+- 642 SKU 10186 | Revolver | .38 Special | 1.875"
+- 642 SKU 10186A | Revolver | .38 Special | 1.875"
+- 642 UC Rubber Grip SKU 14285 | Revolver | .38 Special | 1.875"
+- 642-1 (Matte Silver) SKU 178042 | Revolver | .38 Special | 1.87"
+- 642-1 (Matte Silver) SKU 178042A | Revolver | .38 Special | 1.87"
+- 642-1 SKU 103810A | Revolver | .38 Special | 1.875"
+- 642-2 (Rose Gold Cerakote) SKU 13632 | Revolver | .38 Special | 1.87"
+- 642-2 (S&W Logo Grip) SKU 163810 | Revolver | .38 Special | 1.87"
+- 642-2 (S&W Logo Grip) SKU 163810A | Revolver | .38 Special | 1.87"
+- 642-2 IL REB CT Laser Grip SKU 12555 | Revolver | .38 Special | 1.87"
+- 642-2 Laser Grips SKU 163811A | Revolver | .38 Special | 1.875"
+- 642-2 Range Kit Bundle SKU 13307 | Revolver | .38 Special | 1.87"
+- 642-2 Robins Egg Blue SKU 13631U | Revolver | .38 Special | 1.87"
+- 642-2LS SKU 163808A | Revolver | .38 Special | 1.875"
+- 642-UC SKU 13995 | Revolver | .38 Special | 1.875"
+- 647-1 SKU 170229A | Revolver | .17 HMR | 12"
+- 648-2 SKU 12460 | Revolver | .22 WMR | 6"
+- 649-5 (S&W Logo Grip) SKU 163210 | Revolver | .357 Magnum | 2.12"
+- 66-8 Combat Magnum SKU 10061 | Revolver | .357 Magnum | 2.75"
+- 66-8 Combat Magnum SKU 10061A | Revolver | .357 Magnum | 2.75"
+- 66-8 SKU 162662 | Revolver | .357 Magnum | 4.25"
+- 66-8 SKU 162662A | Revolver | .357 Magnum | 4.25"
+- 67-5 SKU 162802A | Revolver | .38 Special | 4"
+- 686 Mountain Gun NIL 14040 | Revolver | .357 Magnum | 4"
+- 686 Performance Center SKU 170346 | Revolver | .357 Magnum | 2.5"
+- 686-6 7 Shot SKU 164194A | Revolver | .357 Magnum | 4"
+- 686-6 Competitor SKU 170319 | Revolver | .357 Magnum | 6"
+- 686-6 Plus 7 Shot SKU 164192A | Revolver | .357 Magnum | 2.5"
+- 686-6 Plus 7 Shot SKU 164198A | Revolver | .357 Magnum | 6"
+- 686-6 Plus Pro Series SKU 178038 | Revolver | .357 Magnum | 5"
+- 686-6 Plus Pro Series SKU 178038A | Revolver | .357 Magnum | 5"
+- 686-6 Plus SKU 150854 | Revolver | .357 Magnum | 5"
+- 686-6 Plus SKU 150854A | Revolver | .357 Magnum | 5"
+- 686-6 SKU 150712 | Revolver | .357 Magnum | 6"
+- 686-6 SKU 150712A | Revolver | .357 Magnum | 6"
+- 686-6 SKU 150713 | Revolver | .357 Magnum | 3"
+- 686-6 SKU 150713A | Revolver | .357 Magnum | 3"
+- 686-6 SKU 150853 | Revolver | .357 Magnum | 3"
+- 686-6 SKU 150853A | Revolver | .357 Magnum | 3"
+- 686-6 SKU 150855 | Revolver | .357 Magnum | 7"
+- 686-6 SKU 150855A | Revolver | .357 Magnum | 7"
+- 686-6 SKU 164222A | Revolver | .357 Magnum | 4"
+- 686-6 SKU 164224A | Revolver | .357 Magnum | 6"
+- 686-6 SSR SKU 178012A | Revolver | .357 Magnum | 4"
+- 69 Combat Magnum SKU 10064 | Revolver | .44 Magnum | 2.75"
+- 69 Combat Magnum SKU 10064A | Revolver | .44 Magnum | 2.75"
+- 69 SKU 162069 | Revolver | .44 Magnum | 4"
+- 940 Carry 9mm 14295 | Revolver | 9mm | 2.125"
+- 940 Davidson's Exclusive 14328 | Revolver | 9mm | 2.125"
+- 986 SKU 178055 | Revolver | 9mm | 5"
+- Bodyguard 2.0 TLCI MS TS RFX1 14788* | Pistol | .380 ACP | 2.75"
+- Bodyguard 2.0 TS CA 14420* | Pistol | .380 ACP | 2.75"
+- Bodyguard 2.0 TS CA BBF 14866* | Pistol | .380 ACP | 2.75"
+- Bodyguard 2.0 TS CA BPF SAS 14863* | Pistol | .380 ACP | 2.75"
+- Bodyguard 2.0 TS CA BTF 14884* | Pistol | .380 ACP | 2.75"
+- Bodyguard 2.0 TS CA MBF 14888* | Pistol | .380 ACP | 2.75"
+- Bodyguard 2.0 TS CA REBF SAS 14864* | Pistol | .380 ACP | 2.75"
+- Bodyguard 2.0 TS CA SAS PPF 14862* | Pistol | .380 ACP | 2.75"
+- Bodyguard 38 (Crimson Trace) SKU 10062 | Revolver | .38 Special | 2"
+- Bodyguard 38 (Matte Black) SKU 103038A | Revolver | .38 Special | 1.875"
+- Bodyguard 38-1 Crimson Trace Laser SKU 12056 | Revolver | .38 Special | 1.875"
+- Bodyguard 38-1 Crimson Trace Laser SKU 12933 | Revolver | .38 Special | 1.875"
+- Bodyguard 38-1 SKU 103039 | Revolver | .38 Special | 1.875"
+- M&P 10mm M2.0 4.6" OR 10RD 14505* | Pistol | 10mm | 4.6"
+- M&P 10mm M2.0 4.6" OR 10RD BBF 14867* | Pistol | 10mm | 4.6"
+- M&P 10mm M2.0 5.6" OR 10RD 14504* | Pistol | 10mm | 5.625"
+- M&P 10mm M2.0 5.6" OR 10RD BBF 14869* | Pistol | 10mm | 5.625"
+- M&P 340 (Crimson Trace Grips) SKU 163073 | Revolver | .357 Magnum | 1.87"
+- M&P 340 (Matte Black) SKU 103072 | Revolver | .357 Magnum | 1.87"
+- M&P 340 (S&W Logo Grip) SKU 163072 | Revolver | .357 Magnum | 1.87"
+- M&P 40 Shield (FDE) SKU 13005 | Pistol | .40 S&W | 3.12"
+- M&P 9 Shield (Blk) (Carry Kit) SKU 12550 | Pistol | 9mm | 3"
+- M&P 9 Shield (FDE) SKU 13004 | Pistol | 9mm | 3"
+- M&P 9 Shield (FDE) SKU 13286 | Pistol | 9mm | 3"
+- M&P 9 Shield (Gray) SKU 13285 | Pistol | 9mm | 3"
+- M&P 9 Shield (OD Green) SKU 13287 | Pistol | 9mm | 3"
+- M&P 9 Shield (OD Green) SKU 13691 | Pistol | 9mm | 3"
+- M&P Bodyguard 38 SKU 103039A | Revolver | .38 Special | 1.875"
+- M&P Bodyguard 38 w/CT Laser SKU 12056A | Revolver | .38 Special | 1.875"
+- M&P Bodyguard 38 w/Laser SKU 12933A | Revolver | .38 Special | 1.875"
+- M&P40 Shield Hi Viz SKU 11906 | Pistol | .40 S&W | 3.12"
+- M&P40 Shield SKU 187020 | Pistol | .40 S&W | 3.12"
+- M&P9 2.0 OR 14276* | Pistol | 9mm | 4.25"
+- M&P9 2.0 OR 14277* | Pistol | 9mm | 4"
+- M&P9 M2.0 14033* | Pistol | 9mm | 4.25"
+- M&P9 M2.0 Compact 14032* | Pistol | 9mm | 4"
+- M&P9 Metal OR 14278* | Pistol | 9mm | 4.25"
+- M&P9 Metal OR 14279* | Pistol | 9mm | 4"
+- M&P9 Shield (Blk) Hi Viz SKU 11905 | Pistol | 9mm | 3"
+- M&P9 Shield (Blk) SKU 187021 | Pistol | 9mm | 3"
+- M&P9 Shield (Blue Frame) SKU 13676 | Pistol | 9mm | 3"
+- M&P9 Shield (Burnt Bronze) SKU 13694 | Pistol | 9mm | 3"
+- M&P9 Shield (Dark Earth Frame) SKU 13689 | Pistol | 9mm | 3"
+- M&P9 Shield (Dark Earth Frame/Slide) SKU 13690 | Pistol | 9mm | 3"
+- M&P9 Shield (FDE Frame) SKU 13688 | Pistol | 9mm | 3"
+- M&P9 Shield (Northern Lights) SKU 13582 | Pistol | 9mm | 3.125"
+- M&P9 Shield (OD) SKU 14015 | Pistol | 9mm | 3"
+- M&P9 Shield (OD) SKU 14016 | Pistol | 9mm | 3"
+- M&P9 Shield (Pink Slide) SKU 13674 | Pistol | 9mm | 3"
+- M&P9 Shield (Purple Frame) SKU 13675 | Pistol | 9mm | 3"
+- M&P9 Shield (Robin's Egg Blue) SKU 13394 | Pistol | 9mm | 3"
+- M&P9 Shield (Robin's Egg Blue/Satin Aluminum) SKU 13583 | Pistol | 9mm | 3.125"
+- M&P9 Shield (Shark Grey Frame) SKU 13692 | Pistol | 9mm | 3"
+- M&P9 Shield (Teal Frame) SKU 13677 | Pistol | 9mm | 3"
+- M&P9 Shield (White Slide) SKU 13673 | Pistol | 9mm | 3"
+- M&P9 Shield Plus (Pink Slide) 14298* | Pistol | 9mm | 3.1"
+- M&P9 Shield Plus (Purple Frame) 14299* | Pistol | 9mm | 3.1"
+- M&P9 Shield Plus (SLV/REB) 14297* | Pistol | 9mm | 3.1"
+- M&P9 Shield Plus 14031* | Pistol | 9mm | 3.1"
+- M&P9 Shield Plus OR 10RD BBF 14868* | Pistol | 9mm | 3.125"
+- M&P9 Shield Plus OR CA 10RD 14280* | Pistol | 9mm | 3.125"
+- M27-9 SKU 150339A | Revolver | .357 Magnum | 4"
+- M29-10 SKU 150783 | Revolver | .44 Magnum | 4"
+- M360 SKU 11749 | Revolver | .357 Magnum | 1.875"
+- M360 SKU 12601 Survival Kit | Revolver | .357 Magnum | 1.875"
+- M422-2 SKU 150469 | Revolver | .38 Special | 1.875"
+- M437 FDE Grip SKU 11926 | Revolver | .38 Special | 1.875"
+- M442 SKU 150544 | Revolver | .38 Special | 1.875"
+- M442-1 SKU 150785 | Revolver | .38 Special | 1.875"
+- M460 SKU 11626 | Revolver | .460 S&W Magnum | 7.5"
+- M500 SKU 163504A | Revolver | .500 S&W Magnum | 4"
+- M610-3 SKU 12462 | Revolver | 10mm | 6.5"
+- M610-3 SKU 12463 | Revolver | 10mm | 3.875"
+- M629-6 SKU 170320 | Revolver | .44 Magnum | 6"
+- M629-6 SKU 170320B | Revolver | .44 Magnum | 6"
+- M637-2 SKU 170347 | Revolver | .38 Special | 1.875"
+- M642-1 SKU 150972 | Revolver | .38 Special | 1.875"
+- M642-1 SKU 150972A | Revolver | .38 Special | 1.875"
+- M642-2 SKU 150466 | Revolver | .38 Special | 1.875"
+- M642-2 SKU 150466A | Revolver | .38 Special | 1.875"
+- M69 SKU 162069A | Revolver | .44 Magnum | 4.25"
+- M929 170341 | Revolver | 9mm | 6.5"
+- M929 SKU 170341A | Revolver | 9mm | 6.5"
+- M929 SKU 170341B | Revolver | 9mm | 6.5"
+- Model 10 Classic 4" 14074 | Revolver | .38 Special | 4"
+- Model 19-10 No Lock 14046 | Revolver | .357 Magnum | 4.25"
+- Model 36 Classic 14076 | Revolver | .38 Special | 1.88"
+- PC 637-2 SKU 170349 | Revolver | .38 Special | 1.875"
+- PC 637-2 SKU 170349A | Revolver | .38 Special | 1.875"
+- PC 686-6 Plus SKU 11760 | Revolver | .357 Magnum | 5"
+- PC 686-6 Vented SKU 11759 | Revolver | .357 Magnum | 4"
+- PC Bodyguard 2.0 CC TS CA 14419* | Pistol | .380 ACP | 2.875"
+- PC Bodyguard 2.0 CC TS CA BTF 14883* | Pistol | .380 ACP | 2.875"
+- PC Bodyguard 2.0 CC TS CA MBF 14887* | Pistol | .380 ACP | 2.875"
+- PC Bodyguard 2.0 CC TS MS BBF 14870* | Pistol | .380 ACP | 2.875"
+- PC M&P9 M2.0 AF Carry Comp 10RD 14773* | Pistol | 9mm | 4.25"
+- PC M&P9 M2.0 Compact Carry Comp 10RD 14774* | Pistol | 9mm | 4.25"
+- PC M19-10 K-Comp 2.5" 14451 | Revolver | .357 Magnum | 2.5"
+- PC M500 Hi Viz Fiber Optic SKU 11623 | Revolver | .500 S&W Magnum | 3.5"
+- PC M642-2 SKU 170348 | Revolver | .38 Special | 1.875"
+- PC M642-2 SKU 170348A | Revolver | .38 Special | 1.875"
+- PC M986 SKU 10227 | Revolver | 9mm | 2.5"
+- PC Shield X CC TLC1 TS 10RD 14775* | Pistol | 9mm | 3.625"
+- PC Shield X CC TLCI TS 10RD BTF 14886* | Pistol | 9mm | 3.625"
+- SD40 VE Hi Viz SKU 11908 | Pistol | .40 S&W | 4"
+- SD40 VE SKU 123403 | Pistol | .40 S&W | 4"
+- SD40 VE SKU 13049 | Pistol | .40 S&W | 4"
+- SD9 VE 11907* | Pistol | 9mm | 4"
+- SD9VE 4" CA Comp SKU 123903* | Pistol | 9mm | 4"
+- SD9VE CA Comp SKU 13577 (Magpul FDE)* | Pistol | 9mm | 4"
+- SD9VE CA Comp SKU 13578 (OD Green)* | Pistol | 9mm | 4"
+- SD9VE CA Comp SKU 13579 (Bull Shark Grey)* | Pistol | 9mm | 4"
+- SD9VE CA Comp SKU 13580 (REB)* | Pistol | 9mm | 4"
+- SD9VE CA Comp Slide SKU 13576 (Armor Black)* | Pistol | 9mm | 4"
+- Shield X 9mm TS MS TLC1 10RD 14459* | Pistol | 9mm | 3.5"
+- Shield X 9mm TS MS TLCI 10RD CA BTF 14885* | Pistol | 9mm | 3.5"
+- Shield X 9mm TS MS TLCI 10RD MBF 14890* | Pistol | 9mm | 3.5"
+- Shield X 9mm TS MS TLCI BBF 14871* | Pistol | 9mm | 3.5"
+- SKU 13331 (350 Legend revolver) | Revolver | .350 Legend | 7.5"
+- SW22 Victory SKU 108490* | Pistol | .22 LR | 5.5"
+
+### Springfield Armory
+
+- 1911 EMP Compact PI9209L | Pistol | 9mm | 3.1"
+- EC9409BCA-PAC Echelon 9mm 4.0C Comp CA PAC* | Pistol | 9mm | 4"
+- EC9409BCA-PAC* | Pistol | 9mm | 4"
+- EC9409BFCCA-PAC Echelon 9mm 4.0FC Blk CA PAC* | Pistol | 9mm | 4"
+- EC9409BFCCA-U* | Pistol | 9mm | 4"
+- EC9459BCA-COMP-PAC Echelon 9mm 4.5F Comp Blk CA PAC* | Pistol | 9mm | 4.5"
+- EC9459BCA-PAC* | Pistol | 9mm | 4.5"
+- ECA9409BCA* | Pistol | 9mm | 4"
+- ECA9409BCA-PAC Echelon Alpha 9mm 4.0C BK CA PAC* | Pistol | 9mm | 4"
+- Echelon 4.0C U-Notch Blk CA* | Pistol | 9mm | 4"
+- Echelon 4.0C U-Notch Blk Comp CA* | Pistol | 9mm | 4"
+- Echelon 4.5F U-Notch Blk Comp CA* | Pistol | 9mm | 4.5"
+- Echelon* | Pistol | 9mm | 4.5"
+- HC9319BOSPCA-PAC* | Pistol | 9mm | 3"
+- HCP9379BOSPCA-COMP* | Pistol | 9mm | 3.7"
+- HCP9379BOSPCA-PAC* | Pistol | 9mm | 3.7"
+- HCP9379BOSPCACOMPPAC* | Pistol | 9mm | 3.7"
+- Hellcat 9mm 3" UN-WD BLK CA OSP* | Pistol | 9mm | 3"
+- Hellcat Pro 3.7" UN-WD BLK CA OSP* | Pistol | 9mm | 3.7"
+- Hellcat Pro Stainless HCP9379SOSPCA* | Pistol | 9mm | 3.7"
+- Hellcat Pro* HCP9379BOSPCA | Pistol | 9mm | 3.7"
+- Hellcat Stainless HC9319SOSPCA* | Pistol | 9mm | 3"
+- Hellcat* HC9319BOSPCA | Pistol | 9mm | 3"
+- PB9108L | Pistol | .45 ACP | 5"
+- PB9108L (Integrated Locking System) | Pistol | .45 ACP | 5"
+- PB9113L (ambi safety) | Pistol | .38 Super | 5"
+- PB9151L | Pistol | .45 ACP | 5"
+- PC9102 | Pistol | .45 ACP | 5"
+- PC9105LCA | Pistol | .45 ACP | 5"
+- PC9105LCA (ambi safety) | Pistol | .45 ACP | 5"
+- PC9107L (ambi safety) | Pistol | .45 ACP | 5"
+- PC9107LCA-G10 | Pistol | .45 ACP | 5"
+- PC9108L (ambi safety) | Pistol | .45 ACP | 5"
+- PC9108L (wood grips) | Pistol | .45 ACP | 5"
+- PC9108LCA-G10 | Pistol | .45 ACP | 5"
+- PC9108LFDECA | Pistol | .45 ACP | 5"
+- PC9108LYCA | Pistol | .45 ACP | 5"
+- PC9111 | Pistol | .45 ACP | 5"
+- PC9111 (ambi safety) | Pistol | .45 ACP | 5"
+- PC9111FDECA | Pistol | .45 ACP | 5"
+- PC9111LR | Pistol | .45 ACP | 5"
+- PC9111YCA | Pistol | .45 ACP | 5"
+- PC9206 | Pistol | .45 ACP | 5"
+- PI9132L (ambi safety) | Pistol | .45 ACP | 5"
+- PI9134L (ambi safety) | Pistol | 9mm | 5"
+- PI9140L (ambi safety) | Pistol | .45 ACP | 5"
+- PX9105MFDEFOCA | Pistol | .45 ACP | 5"
+- PX9105ML | Pistol | .45 ACP | 5"
+- PX9109L (ambi safety) | Pistol | .45 ACP | 5"
+- PX9130L (ambi safety) | Pistol | 9mm | 5"
+- PX9142L (ambi safety) | Pistol | .45 ACP | 4"
+- PX9149L | Pistol | .45 ACP | 4"
+- PX9151L (ambi safety) | Pistol | .45 ACP | 5"
+- PX9161L (ambi safety) | Pistol | .45 ACP | 3.5"
+- PX9301L (ambi safety) | Pistol | .45 ACP | 3.5"
+- PX9511L (ambi safety) | Pistol | .45 ACP | 4"
+- PX9608L (ambi safety) | Pistol | .45 ACP | 5"
+- PX9628L (ambi safety) | Pistol | .45 ACP | 6"
+- PX9801L (ambi safety) | Pistol | .45 ACP | 3"
+- XD-M Elite 3.8 OSP-CA* | Pistol | 9mm | 3.8"
+- XD-M Elite 4.5 OSP-CA* | Pistol | 9mm | 4.5"
+- XD-M Elite Compact 3.8 OSP-CA* | Pistol | 9mm | 3.8"
+- XD9101 | Pistol | 9mm | 4.08"
+- XD9102 | Pistol | .40 S&W | 4.08"
+- XD9161 | Pistol | .45 ACP | 4"
+- XD9162 | Pistol | .45 ACP | 5"
+- XD9201 | Pistol | 9mm | 4.08"
+- XD9301 | Pistol | 9mm | 4.08"
+- XD9302 | Pistol | .40 S&W | 4.08"
+- XD9401 | Pistol | 9mm | 5.01"
+- XD9402 Tactical | Pistol | .40 S&W | 5"
+- XD9611 | Pistol | .45 ACP | 4"
+- XD9621 | Pistol | .45 ACP | 5"
+- XD9645 | Pistol | .45 ACP | 4"
+- XD9801 | Pistol | 9mm | 3"
+- XD9802 | Pistol | .40 S&W | 3.01"
+- XD9802FDEFOCA | Pistol | .40 S&W | 3.01"
+- XD9802YFOCA | Pistol | .40 S&W | 3.01"
+- XD9811 | Pistol | 9mm | 3"
+- XD9812 | Pistol | .40 S&W | 3.01"
+- XD9821 | Pistol | 9mm | 3.1"
+- XD9822 | Pistol | .40 S&W | 3.1"
+- XDM Elite* XDME9459BCA | Pistol | 9mm | 4.5"
+
+### Staccato
+
+- HD C3.6* | Pistol | 9mm | 3.6"
+- HD C4X* | Pistol | 9mm | 4"
+- HD P4* | Pistol | 9mm | 4"
+- P4* | Pistol | 9mm | 4"
+
+### Standard Manufacturing
+
+- S333 | Revolver | .22 WMR | 1.25"
+- S333 Thunderstruck Gen III | Revolver | .22 WMR | 2.25"
+
+### Strayer Voigt (Infinity)
+
+- Infinity Comp. Target | Pistol | .45 ACP | 5.19"
+- Infinity Trad. Target Pistol | Pistol | .45 ACP | 5"
+
+### Sturm, Ruger & Co.
+
+- GP-141 (Blue) | Revolver | .357 Magnum | 4.19"
+- GP-161 | Revolver | .357 Magnum | 6"
+- GP100 (NRA Wood Grip) 01758 | Revolver | .357 Magnum | 4.2"
+- GP100 01757 | Revolver | .22 LR | 5.5"
+- GP100 01761 | Revolver | .44 Special | 3"
+- GP100 01775 | Revolver | 10mm | 4.2"
+- GP100 Match Champion 01755 | Revolver | .357 Magnum | 4.2"
+- KGP-141 | Revolver | .357 Magnum | 4.2"
+- KGP-141-MCF 01754 | Revolver | .357 Magnum | 4.2"
+- KGP-161 | Revolver | .357 Magnum | 6"
+- KGP-4327-7 (Satin Stainless) 01748 | Revolver | .327 Federal Magnum | 4.2"
+- KGPF-331 | Revolver | .357 Magnum | 3"
+- KLCR-357 (Black) 05450 | Revolver | .357 Magnum | 1.88"
+- KLCR-357 (Black) Internal Lock 05450 | Revolver | .357 Magnum | 1.88"
+- KRH-44 Redhawk | Revolver | .44 Magnum | 7.5"
+- KRH-444 Redhawk (Satin Stainless) | Revolver | .44 Magnum | 4.177"
+- KRH-445 Redhawk | Revolver | .44 Magnum | 5.5"
+- KRH-44R Redhawk | Revolver | .44 Magnum | 7.5"
+- KRH-45-4 Redhawk (Satin Stainless) | Revolver | .45 Colt | 4.166"
+- KRH-455 Redhawk | Revolver | .45 Colt | 5.5"
+- KSP-242-8 SP101 (Satin Grey) 05765 | Revolver | .22 LR | 4.2"
+- KSP-321X SP101 | Revolver | .357 Magnum | 2.25"
+- KSP-321XL SP101 | Revolver | .357 Magnum | 2.25"
+- KSP-321XL-LG SP101 | Revolver | .357 Magnum | 2.25"
+- KSP-32731X SP101 | Revolver | .327 Federal Magnum | 3.06"
+- KSP-331X SP101 | Revolver | .357 Magnum | 3.06"
+- KSP-341X SP101 05771 | Revolver | .357 Magnum | 4.2"
+- KSP-821X SP101 | Revolver | .38 Special | 2.25"
+- KSRH-2 Super Redhawk Alaskan 05303 | Revolver | .44 Magnum | 2.5"
+- KSRH-2454 Super Redhawk Alaskan | Revolver | .454 Casull | 2.5"
+- KSRH-2480 Super Redhawk Alaskan | Revolver | .480 Ruger | 2.5"
+- KSRH-7 Super Redhawk | Revolver | .44 Magnum | 7.5"
+- KSRH-7454 Super Redhawk | Revolver | .454 Casull | 7.5"
+- KSRH-9 Super Redhawk | Revolver | .44 Magnum | 9.5"
+- LCP II 13747* | Pistol | .22 LR | 2.8"
+- LCP MAX 13748* | Pistol | .380 ACP | 2.8"
+- LCP MAX 13754* | Pistol | .380 ACP | 2.8"
+- LCP MAX 13763* | Pistol | .380 ACP | 2.8"
+- LCR (Black) | Revolver | .38 Special | 1.87"
+- LCR (Matte Black) 05401 (no lock) | Revolver | .38 Special | 1.87"
+- LCR 05437A | Revolver | .22 WMR | 3"
+- LCR 05439A | Revolver | .22 WMR | 1.875"
+- LCR 05452 | Revolver | .327 Federal Magnum | 1.875"
+- LCR 05456 | Revolver | 9mm | 1.87"
+- LCR 5418 | Revolver | .38 Special | 1.87"
+- LCR-22 (Black) 05410 | Revolver | .22 LR | 1.87"
+- LCR-22 (Matte Black) 05410 (no lock) | Revolver | .22 LR | 1.87"
+- LCR-F | Revolver | .38 Special | 1.88"
+- LCR-FR | Revolver | .38 Special | 1.88"
+- LCRx 05430 | Revolver | .38 Special | 1.875"
+- LCRx 05435 | Revolver | .22 LR | 3"
+- LCRx 05437B | Revolver | .22 WMR | 3"
+- LCRx 05439B | Revolver | .22 WMR | 1.87"
+- LCRx 05444 | Revolver | .357 Magnum | 3"
+- LCRx 05460 | Revolver | .357 Magnum | 1.87"
+- LCRx 05462 | Revolver | .327 Federal Magnum | 1.87"
+- LCRx 05464 | Revolver | 9mm | 1.87"
+- LCRx-3 (Black) 05431 | Revolver | .38 Special | 3"
+- Mark IV 40183* | Pistol | .22 LR | 5.5"
+- Mark IV 40187* | Pistol | .22 LR | 5.5"
+- Max-9 03518* | Pistol | 9mm | 3.2"
+- Max-9 03522* | Pistol | 9mm | 3.2"
+- Redhawk 05032 | Revolver | .45 Colt | 4.2"
+- Redhawk 05033 | Revolver | .357 Magnum | 2.75"
+- Redhawk 05041 | Revolver | .44 Magnum | 7.44"
+- Redhawk 05043 | Revolver | .44 Magnum | 5.51"
+- Redhawk 05044 | Revolver | .44 Magnum | 4.18"
+- Redhawk 05050 | Revolver | .45 Colt | 4.18"
+- Redhawk 05051 | Revolver | .357 Magnum | 2.72"
+- Redhawk 05059 | Revolver | .357 Magnum | 4.2"
+- Redhawk 05060 | Revolver | .357 Magnum | 5.5"
+- Redhawk 5028 | Revolver | .44 Magnum | 2.75"
+- SP101 05718A | Revolver | .357 Magnum | 2.25"
+- SP101 05719A | Revolver | .357 Magnum | 3.06"
+- SP101 05720A | Revolver | .357 Magnum | 2.25"
+- SP101 05737A | Revolver | .38 Special | 2.25"
+- SP101 05765A | Revolver | .22 LR | 4.2"
+- SP101 05771A | Revolver | .357 Magnum | 4.2"
+- SP101 05773 | Revolver | .327 Federal Magnum | 4.2"
+- SP101 05773A | Revolver | .327 Federal Magnum | 4.2"
+- SP101 05782A | Revolver | .357 Magnum | 4.2"
+- SP101 05783 | Revolver | 9mm | 2.25"
+- SP101 05783A | Revolver | 9mm | 2.25"
+- SP101 05784A | Revolver | .327 Federal Magnum | 3"
+- SP101 15702A | Revolver | .357 Magnum | 2.25"
+- SP101 Match Champion 05782 | Revolver | .357 Magnum | 4.2"
+- Super GP100 05065 | Revolver | .357 Magnum | 5.5"
+- Super Redhawk 05507 | Revolver | .480 Ruger | 7.5"
+- Super Redhawk 05524 | Revolver | 10mm | 6.5"
+- Super Redhawk 05526 | Revolver | .22 Hornet | 9.5"
+
+### Taurus
+
+- 2-605P39 | Revolver | .357 Magnum | 3"
+- 2-856021CH | Revolver | .38 Special | 2"
+- 2-856021ULCH | Revolver | .38 Special | 2"
+- 2-856029CH | Revolver | .38 Special | 2"
+- 2-856029ULCH | Revolver | .38 Special | 2"
+- 2-85621 | Revolver | .38 Special | 2"
+- 2-85621UL | Revolver | .38 Special | 2"
+- 2-85621ULC31NS | Revolver | .38 Special | 2"
+- 2-85629 | Revolver | .38 Special | 2"
+- 2-85629UL | Revolver | .38 Special | 2"
+- 2-85629UL (Cerakote) | Revolver | .38 Special | 2"
+- 2-85635NSVZ | Revolver | .38 Special | 3"
+- 2-8563CNS | Revolver | .38 Special | 3"
+- 2-856EX39CH | Revolver | .38 Special | 3"
+- 2-856P39 | Revolver | .38 Special | 3"
+- 2-942021 | Revolver | .22 LR | 2"
+- 2-942021UL | Revolver | .22 LR | 2"
+- 2-942029 | Revolver | .22 LR | 2"
+- 2-942029UL | Revolver | .22 LR | 2"
+- 65 (Black) 2-650041 | Revolver | .357 Magnum | 4.07"
+- 65 (Stainless) 2-650049 | Revolver | .357 Magnum | 4.07"
+- GX2 CA* | Pistol | 9mm | 3.38"
+- M605 Blk 2-605021 | Revolver | .357 Magnum | 2"
+- M605 SS 2-605029 | Revolver | .357 Magnum | 2"
+
+### Tisas
+
+- PX-9 Duty CA* | Pistol | 9mm | 4.1"
+
+### Valtro
+
+- 1998 A-1 | Pistol | .45 ACP | 5"
+
+### Walther
+
+- P22 CA (Black Slide) Crushed Orchid Grip | Pistol | .22 LR | 3.42"
+- P22 CA (Black Slide) Pink Champagne Grip | Pistol | .22 LR | 3.42"
+- P22 CA (Black Slide) Tungsten Grey Grip | Pistol | .22 LR | 3.42"
+- P22 CA (Black) | Pistol | .22 LR | 3.42"
+- P22 CA (FDE) | Pistol | .22 LR | 3.42"
+- P22 CA (Full FDE) | Pistol | .22 LR | 3.42"
+- P22 CA (Grey Slide) Grey Grip | Pistol | .22 LR | 3.42"
+- P22 CA (Military) | Pistol | .22 LR | 3.42"
+- P22 CA (Nickel Slide) Angel Blue Grip | Pistol | .22 LR | 3.42"
+- P22 CA Target (Black) | Pistol | .22 LR | 5.04"
+- P22 CA Target (Nickel) | Pistol | .22 LR | 5.04"
+- P22CA (Nickel) | Pistol | .22 LR | 3.42"
+- PDP 4.0" Compact* | Pistol | 9mm | 4"
+- PDP 4.0" Compact* Alloy Gray | Pistol | 9mm | 4"
+- PDP 4.5" Full Size* | Pistol | 9mm | 4.5"
+- PDP 4.5" Full Size* Alloy FDE | Pistol | 9mm | 4.5"
+- PDP 4.5" Full Size* Alloy Gray | Pistol | 9mm | 4.5"
+- PDP 4.5" Full Size* Alloy OD Green | Pistol | 9mm | 4.5"
+
+### Wilson Combat
+
+- 2EDCX-CPR-9-CA* | Pistol | 9mm | 4"
+- Classic Ambi (Black/Silver) WC-A-TTSCA | Pistol | .45 ACP | 5"
+- Combat Protector (Silver) WPS-A-SS CA | Pistol | .45 ACP | 5"
+- CQB (Black/Green) WCQB-T-A-CA | Pistol | .45 ACP | 5"
+- CQB Ambi AT Tac Lt Rl (Blk) CQBLR-FSR-45 | Pistol | .45 ACP | 5"
+- CQB Compact (Black/Green) WCQBC-T-A-CA | Pistol | .45 ACP | 4"
+- Professional (Black) WPM-A-ASCA | Pistol | .45 ACP | 4"
+- Professional Elite (Black) WPE-A-ASCA | Pistol | .45 ACP | 4"
+- Sentinel Tactical (Black) WS-T-ACA | Pistol | .45 ACP | 3.75"
+- Stealth (Black) WSDS-A-ACA | Pistol | .45 ACP | 4.1"
+- Super Grade (Blue/Stainless) WSG-A-TT CA | Pistol | .45 ACP | 5"
+- Tactical Elite Ambi (Black) WTE-A-A-CA | Pistol | .45 ACP | 5"
+- Tactical Super Grade (Black/Gray) WTSG-A-ACA | Pistol | .45 ACP | 5"

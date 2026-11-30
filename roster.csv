@@ -1,0 +1,1005 @@
+number,maker,model,type,caliber,barrel_in,certification_expires,maker_page
+1,Nighthawk Custom,GRP,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/nighthawk-custom/
+2,Nighthawk Custom,GRP RECON,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/nighthawk-custom/
+3,Nighthawk Custom,Mongoose,Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/nighthawk-custom/
+4,Nighthawk Custom,"NXS 8-shot 4""",Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/nighthawk-custom/
+5,Nighthawk Custom,"NXS 8-shot 6""",Revolver,.357 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/nighthawk-custom/
+6,Nighthawk Custom,T3,Pistol,.45 ACP,4.25,2027-01-01,https://cahandgunvault.com/makers/nighthawk-custom/
+7,Nighthawk Custom,Talon (Black),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/nighthawk-custom/
+8,Nighthawk Custom,Talon (Chrome Plating),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/nighthawk-custom/
+9,Nighthawk Custom,Talon (Sniper Gray),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/nighthawk-custom/
+10,Nighthawk Custom,Talon II (Black/Sniper Gray),Pistol,.45 ACP,4.25,2027-01-01,https://cahandgunvault.com/makers/nighthawk-custom/
+11,Nighthawk Custom,Talon II (Blued),Pistol,.45 ACP,4.25,2027-01-01,https://cahandgunvault.com/makers/nighthawk-custom/
+12,Nighthawk Custom,Talon III (Black/Sniper Gray),Pistol,.45 ACP,4.25,2027-01-01,https://cahandgunvault.com/makers/nighthawk-custom/
+13,Nighthawk Custom,Talon III (Blued),Pistol,.45 ACP,4.25,2027-01-01,https://cahandgunvault.com/makers/nighthawk-custom/
+14,Sig Sauer,1911 (Blued),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+15,Sig Sauer,1911 (Stainless),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+16,Sig Sauer,1911 Railed (Blued),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+17,Sig Sauer,1911 Railed (Stainless),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+18,Sig Sauer,1911 Target (Blued),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+19,Sig Sauer,1911 Target (Stainless),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+20,Sig Sauer,1911 Target Railed (Blued),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+21,Sig Sauer,1911 TTT (Two-tone/Wood Grip),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+22,Sig Sauer,1911 XO (Blued),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+23,Sig Sauer,1911 XO (Stainless),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+24,Sig Sauer,211CA-9-GT4-CA*,Pistol,9mm,4.2,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+25,Sig Sauer,211F-9-GT5-CA*,Pistol,9mm,5,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+26,Sig Sauer,238-380-TSS1-CA,Pistol,.380 ACP,2.835,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+27,Sig Sauer,320CA-9-M18-MS-CA*,Pistol,9mm,3.9,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+28,Sig Sauer,320X5-9-LEGION-MS-CA*,Pistol,9mm,5,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+29,Sig Sauer,320XF-9-BXR3P-MS-CA*,Pistol,9mm,4.7,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+30,Sig Sauer,322C-BAS-CA*,Pistol,.22 LR,4,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+31,Sig Sauer,365-9-BXR3P-MS-CA*,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+32,Sig Sauer,365-9-BXR3P-MS-SL-CA*,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+33,Sig Sauer,365AXG-380-COMP-LUXE-MS-CA*,Pistol,.380 ACP,3.1,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+34,Sig Sauer,365AXGCA-9-LEGION-MS-CA*,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+35,Sig Sauer,365XCA-9-COMP-MS-CA*,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+36,Sig Sauer,365XCA-9-COMP-MS-SL-CA*,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+37,Sig Sauer,365XL-9-ROSE-MS-CA*,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+38,Sig Sauer,P220 (Stainless) 220-45-SSS-CA,Pistol,.45 ACP,4.4,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+39,Sig Sauer,P220R (Blued),Pistol,.45 ACP,4.4,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+40,Sig Sauer,P220R (Equinox) 220R-45-EQ-CA,Pistol,.45 ACP,4.4,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+41,Sig Sauer,P220R Carry (Blued) 220R3-45-B,Pistol,.45 ACP,3.9,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+42,Sig Sauer,P220R Carry (Equinox),Pistol,.45 ACP,3.9,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+43,Sig Sauer,P220R Combat (Dark Earth),Pistol,.45 ACP,4.4,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+44,Sig Sauer,P226 Scorpion 226R-9-SCPN-CA,Pistol,9mm,4.4,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+45,Sig Sauer,P226 Extreme 226R-9-XTM-BLKGRY-CA,Pistol,9mm,4.4,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+46,Sig Sauer,P226 MK-25 Navy Version (Black) MK-25-CA,Pistol,9mm,4.4,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+47,Sig Sauer,P226R 226R-40-BSS-CA,Pistol,.40 S&W,4.41,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+48,Sig Sauer,P226R (Black) 226R-9-BSS-CA,Pistol,9mm,4.4,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+49,Sig Sauer,P226R Equinox 226R-40-EQ,Pistol,.40 S&W,4.4,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+50,Sig Sauer,P229 (Black) 229R-9-BSS-CA,Pistol,9mm,3.9,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+51,Sig Sauer,P229R Enhanced Elite (Black) 229R-40-ESE-CA,Pistol,.40 S&W,3.9,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+52,Sig Sauer,P229R Enhanced Elite (Black) 229R-9-ESE-CA,Pistol,9mm,3.9,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+53,Sig Sauer,P238 238-380-HD-CA,Pistol,.380 ACP,2.82,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+54,Sig Sauer,P238 238-380-HD2-CA,Pistol,.380 ACP,2.82,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+55,Sig Sauer,P238 238-380-TSS2-CA,Pistol,.380 ACP,2.835,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+56,Sig Sauer,P238 (Two-Tone) 238-380-TSS-CA,Pistol,.380 ACP,2.835,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+57,Sig Sauer,SP2022 (Blued),Pistol,.40 S&W,3.8,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+58,Sig Sauer,SP2022 (Blued),Pistol,9mm,3.8,2027-01-01,https://cahandgunvault.com/makers/sig-sauer/
+59,Glock,17 (Black)+,Pistol,9mm,4.49,2027-01-01,https://cahandgunvault.com/makers/glock/
+60,Glock,17 OD+,Pistol,9mm,4.49,2027-01-01,https://cahandgunvault.com/makers/glock/
+61,Glock,19 OD+,Pistol,9mm,4.02,2027-01-01,https://cahandgunvault.com/makers/glock/
+62,Glock,19+,Pistol,9mm,4.02,2027-01-01,https://cahandgunvault.com/makers/glock/
+63,Glock,20SF (Black)+,Pistol,10mm,4.6,2027-01-01,https://cahandgunvault.com/makers/glock/
+64,Glock,21SF-STD+,Pistol,.45 ACP,4.61,2027-01-01,https://cahandgunvault.com/makers/glock/
+65,Glock,22+,Pistol,.40 S&W,4.49,2027-01-01,https://cahandgunvault.com/makers/glock/
+66,Glock,23+,Pistol,.40 S&W,4.02,2027-01-01,https://cahandgunvault.com/makers/glock/
+67,Glock,26 OD+,Pistol,9mm,3.46,2027-01-01,https://cahandgunvault.com/makers/glock/
+68,Glock,26+,Pistol,9mm,3.46,2027-01-01,https://cahandgunvault.com/makers/glock/
+69,Glock,27+,Pistol,.40 S&W,3.46,2027-01-01,https://cahandgunvault.com/makers/glock/
+70,Glock,29SF (Black)+,Pistol,10mm,3.78,2027-01-01,https://cahandgunvault.com/makers/glock/
+71,Glock,30SF+,Pistol,.45 ACP,3.78,2027-01-01,https://cahandgunvault.com/makers/glock/
+72,Glock,34 OD+,Pistol,9mm,5.32,2027-01-01,https://cahandgunvault.com/makers/glock/
+73,Glock,34+,Pistol,9mm,5.32,2027-01-01,https://cahandgunvault.com/makers/glock/
+74,Glock,35+,Pistol,.40 S&W,5.32,2027-01-01,https://cahandgunvault.com/makers/glock/
+75,Glock,43X CA*,Pistol,9mm,3.41,2027-01-01,https://cahandgunvault.com/makers/glock/
+76,Guncrafter Industries,No. 1,Pistol,.50 GI,5,2027-01-01,https://cahandgunvault.com/makers/guncrafter-industries/
+77,Guncrafter Industries,No. 2,Pistol,.50 GI,5,2027-01-01,https://cahandgunvault.com/makers/guncrafter-industries/
+78,Springfield Armory,1911 EMP Compact PI9209L,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+79,Springfield Armory,EC9409BCA-PAC Echelon 9mm 4.0C Comp CA PAC*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+80,Springfield Armory,EC9409BCA-PAC*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+81,Springfield Armory,EC9409BFCCA-PAC Echelon 9mm 4.0FC Blk CA PAC*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+82,Springfield Armory,EC9409BFCCA-U*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+83,Springfield Armory,EC9459BCA-COMP-PAC Echelon 9mm 4.5F Comp Blk CA PAC*,Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+84,Springfield Armory,EC9459BCA-PAC*,Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+85,Springfield Armory,ECA9409BCA*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+86,Springfield Armory,ECA9409BCA-PAC Echelon Alpha 9mm 4.0C BK CA PAC*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+87,Springfield Armory,Echelon 4.0C U-Notch Blk CA*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+88,Springfield Armory,Echelon 4.0C U-Notch Blk Comp CA*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+89,Springfield Armory,Echelon 4.5F U-Notch Blk Comp CA*,Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+90,Springfield Armory,Echelon*,Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+91,Springfield Armory,HC9319BOSPCA-PAC*,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+92,Springfield Armory,HCP9379BOSPCA-COMP*,Pistol,9mm,3.7,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+93,Springfield Armory,HCP9379BOSPCA-PAC*,Pistol,9mm,3.7,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+94,Springfield Armory,HCP9379BOSPCACOMPPAC*,Pistol,9mm,3.7,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+95,Springfield Armory,"Hellcat 9mm 3"" UN-WD BLK CA OSP*",Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+96,Springfield Armory,"Hellcat Pro 3.7"" UN-WD BLK CA OSP*",Pistol,9mm,3.7,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+97,Springfield Armory,Hellcat Pro* HCP9379BOSPCA,Pistol,9mm,3.7,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+98,Springfield Armory,Hellcat Pro Stainless HCP9379SOSPCA*,Pistol,9mm,3.7,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+99,Springfield Armory,Hellcat* HC9319BOSPCA,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+100,Springfield Armory,Hellcat Stainless HC9319SOSPCA*,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+101,Springfield Armory,PB9108L,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+102,Springfield Armory,PB9108L (Integrated Locking System),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+103,Springfield Armory,PB9113L (ambi safety),Pistol,.38 Super,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+104,Springfield Armory,PB9151L,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+105,Springfield Armory,PC9102,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+106,Springfield Armory,PC9105LCA,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+107,Springfield Armory,PC9105LCA (ambi safety),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+108,Springfield Armory,PC9107L (ambi safety),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+109,Springfield Armory,PC9107LCA-G10,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+110,Springfield Armory,PC9108L (ambi safety),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+111,Springfield Armory,PC9108L (wood grips),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+112,Springfield Armory,PC9108LCA-G10,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+113,Springfield Armory,PC9108LFDECA,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+114,Springfield Armory,PC9108LYCA,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+115,Springfield Armory,PC9111,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+116,Springfield Armory,PC9111 (ambi safety),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+117,Springfield Armory,PC9111FDECA,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+118,Springfield Armory,PC9111LR,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+119,Springfield Armory,PC9111YCA,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+120,Springfield Armory,PC9206,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+121,Springfield Armory,PI9132L (ambi safety),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+122,Springfield Armory,PI9134L (ambi safety),Pistol,9mm,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+123,Springfield Armory,PI9140L (ambi safety),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+124,Springfield Armory,PX9105MFDEFOCA,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+125,Springfield Armory,PX9105ML,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+126,Springfield Armory,PX9109L (ambi safety),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+127,Springfield Armory,PX9130L (ambi safety),Pistol,9mm,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+128,Springfield Armory,PX9142L (ambi safety),Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+129,Springfield Armory,PX9149L,Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+130,Springfield Armory,PX9151L (ambi safety),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+131,Springfield Armory,PX9161L (ambi safety),Pistol,.45 ACP,3.5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+132,Springfield Armory,PX9301L (ambi safety),Pistol,.45 ACP,3.5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+133,Springfield Armory,PX9511L (ambi safety),Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+134,Springfield Armory,PX9608L (ambi safety),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+135,Springfield Armory,PX9628L (ambi safety),Pistol,.45 ACP,6,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+136,Springfield Armory,PX9801L (ambi safety),Pistol,.45 ACP,3,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+137,Springfield Armory,XD-M Elite 3.8 OSP-CA*,Pistol,9mm,3.8,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+138,Springfield Armory,XD-M Elite 4.5 OSP-CA*,Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+139,Springfield Armory,XD-M Elite Compact 3.8 OSP-CA*,Pistol,9mm,3.8,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+140,Springfield Armory,XD9101,Pistol,9mm,4.08,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+141,Springfield Armory,XD9102,Pistol,.40 S&W,4.08,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+142,Springfield Armory,XD9161,Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+143,Springfield Armory,XD9162,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+144,Springfield Armory,XD9201,Pistol,9mm,4.08,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+145,Springfield Armory,XD9301,Pistol,9mm,4.08,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+146,Springfield Armory,XD9302,Pistol,.40 S&W,4.08,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+147,Springfield Armory,XD9401,Pistol,9mm,5.01,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+148,Springfield Armory,XD9402 Tactical,Pistol,.40 S&W,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+149,Springfield Armory,XD9611,Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+150,Springfield Armory,XD9621,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+151,Springfield Armory,XD9645,Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+152,Springfield Armory,XD9801,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+153,Springfield Armory,XD9802,Pistol,.40 S&W,3.01,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+154,Springfield Armory,XD9802FDEFOCA,Pistol,.40 S&W,3.01,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+155,Springfield Armory,XD9802YFOCA,Pistol,.40 S&W,3.01,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+156,Springfield Armory,XD9811,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+157,Springfield Armory,XD9812,Pistol,.40 S&W,3.01,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+158,Springfield Armory,XD9821,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+159,Springfield Armory,XD9822,Pistol,.40 S&W,3.1,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+160,Springfield Armory,XDM Elite* XDME9459BCA,Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/springfield-armory/
+161,Dan Wesson,Commander Classic Bobtail 01912,Pistol,.45 ACP,4.3,2027-01-01,https://cahandgunvault.com/makers/dan-wesson/
+162,Dan Wesson,PM7 (Stainless) 01900,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/dan-wesson/
+163,FMK Firearms,9C1 G3 (Black)*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/fmk-firearms/
+164,FMK Firearms,9C1 G3 (Burnt Bronze Frame)*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/fmk-firearms/
+165,FMK Firearms,9C1 G3 (FDE Frame/Burnt Bronze Slide)*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/fmk-firearms/
+166,FMK Firearms,9C1 G3 (Titanium Frame)*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/fmk-firearms/
+167,FMK Firearms,9C1 Gen II (Black),Pistol,9mm,3.87,2027-01-01,https://cahandgunvault.com/makers/fmk-firearms/
+168,FMK Firearms,9C1 Gen II (Blue Jay),Pistol,9mm,3.87,2027-01-01,https://cahandgunvault.com/makers/fmk-firearms/
+169,FMK Firearms,9C1 Gen II (Burnt Bronze),Pistol,9mm,3.87,2027-01-01,https://cahandgunvault.com/makers/fmk-firearms/
+170,FMK Firearms,9C1 Gen II (Dark Grey),Pistol,9mm,3.87,2027-01-01,https://cahandgunvault.com/makers/fmk-firearms/
+171,FMK Firearms,9C1 Gen II (FDE),Pistol,9mm,3.87,2027-01-01,https://cahandgunvault.com/makers/fmk-firearms/
+172,FMK Firearms,9C1 Gen II (OD Green),Pistol,9mm,3.87,2027-01-01,https://cahandgunvault.com/makers/fmk-firearms/
+173,FMK Firearms,9C1 Gen II (Pink/Raspberry),Pistol,9mm,3.87,2027-01-01,https://cahandgunvault.com/makers/fmk-firearms/
+174,FMK Firearms,9C1 Gen II (Titanium Grey),Pistol,9mm,3.87,2027-01-01,https://cahandgunvault.com/makers/fmk-firearms/
+175,German Sport Guns,GSG-922CA,Pistol,.22 LR,3.5,2027-01-01,https://cahandgunvault.com/makers/german-sport-guns/
+176,German Sport Guns,GSG1911 CA (Black),Pistol,.22 LR,5,2027-01-01,https://cahandgunvault.com/makers/german-sport-guns/
+177,German Sport Guns,Mauser 1911,Pistol,.22 LR,5,2027-01-01,https://cahandgunvault.com/makers/german-sport-guns/
+178,Franklin Armory,Pistol (CA7 SKU 00-30018-BLK),Pistol,5.56 NATO,7.5,2027-01-01,https://cahandgunvault.com/makers/franklin-armory/
+179,Franklin Armory,Salus (CA11 SKU 00-30021-BLK),Pistol,.300 Blackout,11.5,2027-01-01,https://cahandgunvault.com/makers/franklin-armory/
+180,FN America,502 CA MRD (FDE),Pistol,.22 LR,4,2027-01-01,https://cahandgunvault.com/makers/fn-america/
+181,FN America,502 MRD (Black),Pistol,.22 LR,4,2027-01-01,https://cahandgunvault.com/makers/fn-america/
+182,FN America,"FN Five-seveN (Black) (FN Columbia, SC)",Pistol,5.7x28mm,4.75,2027-01-01,https://cahandgunvault.com/makers/fn-america/
+183,FN America,"FN Five-seveN (FDE) (FN Columbia, SC)",Pistol,5.7x28mm,4.75,2027-01-01,https://cahandgunvault.com/makers/fn-america/
+184,Browning,1911-22 A1 Compact (Wood Grip) 051803490,Pistol,.22 LR,3.625,2027-01-01,https://cahandgunvault.com/makers/browning/
+185,Browning,1911-22 A1 Full Size (Wood Grip) 051802490,Pistol,.22 LR,4.25,2027-01-01,https://cahandgunvault.com/makers/browning/
+186,Browning,1911-22 A1 Full Size (Blk) Plastic Grips,Pistol,.22 LR,4.25,2027-01-01,https://cahandgunvault.com/makers/browning/
+187,Browning,1911-22 A1 Gray Compact 051880490,Pistol,.22 LR,3.625,2027-01-01,https://cahandgunvault.com/makers/browning/
+188,Browning,1911-22 A1 Gray Full Size 051879490,Pistol,.22 LR,4.25,2027-01-01,https://cahandgunvault.com/makers/browning/
+189,Browning,1911-22 Compact Plastic Grips,Pistol,.22 LR,3.625,2027-01-01,https://cahandgunvault.com/makers/browning/
+190,Browning,Buck Mark Contour Gray 5.5 URX 051564490,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/browning/
+191,Browning,Buck Mark Black Label Camper FO 051578490,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/browning/
+192,Browning,Buck Mark Camper SS URX F/O MS 051442490,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/browning/
+193,Browning,Buck Mark Camper Stnls UFX Adj. Sights 051483490,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/browning/
+194,Browning,Buck Mark Camper UFX Adj. Sights 051482490,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/browning/
+195,Browning,Buck Mark Contour 5.5 URX SE MS 051421490,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/browning/
+196,Browning,Buck Mark Lite Grey 5.5 FLT URX F/O 051461490,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/browning/
+197,Browning,Buck Mark Lite Grey 7.25 FLT URX F/O 051462490,Pistol,.22 LR,7.25,2027-01-01,https://cahandgunvault.com/makers/browning/
+198,Browning,Buck Mark Lite Green 5.5 FLT URX F/O 051459490,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/browning/
+199,Browning,Buck Mark Medallion Rosewood*,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/browning/
+200,Browning,Buck Mark Micro Bull*,Pistol,.22 LR,4,2027-01-01,https://cahandgunvault.com/makers/browning/
+201,Browning,Buck Mark Micro Standard URX SE MS 051408490,Pistol,.22 LR,4,2027-01-01,https://cahandgunvault.com/makers/browning/
+202,Browning,Buck Mark MS NS Practical URX F/O 051448490,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/browning/
+203,Browning,Buck Mark Plus Brown LAM UDX 051428490,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/browning/
+204,Browning,Buck Mark Plus Rosewood UDX Adj. Sights 051429490,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/browning/
+205,Browning,Buck Mark Plus SS Black LAM UDX 051427490,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/browning/
+206,Browning,Buck Mark Standard SS URX 051409490,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/browning/
+207,Browning,Buck Mark Standard URX SE 051407490,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/browning/
+208,Charter Arms,13520 Mag Pug,Revolver,.357 Magnum,2.2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+209,Charter Arms,13820 Black (Undercover),Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+210,Charter Arms,14420 Bulldog (Blue),Revolver,.44 Special,2.5,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+211,Charter Arms,14423 Bulldog (Rosewood Grip),Revolver,.44 Special,2.5,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+212,Charter Arms,53711,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+213,Charter Arms,53811 Off Duty,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+214,Charter Arms,53820 Undercover Lite (Aluminum),Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+215,Charter Arms,53824 Undercover Lite (Red/Blk),Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+216,Charter Arms,53830 The Pink Lady,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+217,Charter Arms,53839 Chic Lady (Pink/Hi Polish SS),Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+218,Charter Arms,53840 Lavender Lady,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+219,Charter Arms,53844 Shamrock (Green/Blk),Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+220,Charter Arms,53849 Chic Lady (Lavender),Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+221,Charter Arms,53851 Pink Lady,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+222,Charter Arms,53852 Chic Lady,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+223,Charter Arms,53860 Santa Fe Sky (Turquoise/SS),Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+224,Charter Arms,53864 Santa Fe Sky (Turquoise/Blk),Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+225,Charter Arms,53879 Blue Diamond,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+226,Charter Arms,53911 Off Duty,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+227,Charter Arms,53921,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+228,Charter Arms,73220,Revolver,.32 H&R Magnum,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+229,Charter Arms,73520 Mag Pug,Revolver,.357 Magnum,2.2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+230,Charter Arms,73820,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+231,Charter Arms,74420 Bulldog (Stainless),Revolver,.44 Special,2.5,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+232,Charter Arms,79920,Revolver,9mm,2.2,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+233,Charter Arms,Target Pathfinder 72242,Revolver,.22 LR,4.17,2027-01-01,https://cahandgunvault.com/makers/charter-arms/
+234,Bersa,Firestorm 380,Pistol,.380 ACP,3.5,2027-01-01,https://cahandgunvault.com/makers/bersa/
+235,Taurus,2-605P39,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/taurus/
+236,Taurus,2-856021CH,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+237,Taurus,2-856021ULCH,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+238,Taurus,2-856029CH,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+239,Taurus,2-856029ULCH,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+240,Taurus,2-85621,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+241,Taurus,2-85621UL,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+242,Taurus,2-85621ULC31NS,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+243,Taurus,2-85629,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+244,Taurus,2-85629UL,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+245,Taurus,2-85629UL (Cerakote),Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+246,Taurus,2-85635NSVZ,Revolver,.38 Special,3,2027-01-01,https://cahandgunvault.com/makers/taurus/
+247,Taurus,2-8563CNS,Revolver,.38 Special,3,2027-01-01,https://cahandgunvault.com/makers/taurus/
+248,Taurus,2-856EX39CH,Revolver,.38 Special,3,2027-01-01,https://cahandgunvault.com/makers/taurus/
+249,Taurus,2-856P39,Revolver,.38 Special,3,2027-01-01,https://cahandgunvault.com/makers/taurus/
+250,Taurus,2-942021,Revolver,.22 LR,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+251,Taurus,2-942021UL,Revolver,.22 LR,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+252,Taurus,2-942029,Revolver,.22 LR,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+253,Taurus,2-942029UL,Revolver,.22 LR,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+254,Taurus,65 (Black) 2-650041,Revolver,.357 Magnum,4.07,2027-01-01,https://cahandgunvault.com/makers/taurus/
+255,Taurus,65 (Stainless) 2-650049,Revolver,.357 Magnum,4.07,2027-01-01,https://cahandgunvault.com/makers/taurus/
+256,Taurus,GX2 CA*,Pistol,9mm,3.38,2027-01-01,https://cahandgunvault.com/makers/taurus/
+257,Taurus,M605 Blk 2-605021,Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+258,Taurus,M605 SS 2-605029,Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/taurus/
+259,Les Baer,Concept I,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+260,Les Baer,"Concept I (1.5"" Group)",Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+261,Les Baer,Concept II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+262,Les Baer,"Concept II (1.5"" Group)",Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+263,Les Baer,"Custom Carry (1.5"" Group)",Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+264,Les Baer,Custom Carry (Blue),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+265,Les Baer,"DCM National Match Hardball 5""",Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+266,Les Baer,PPC Distinguished,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+267,Les Baer,"PPC Distinguished (1.5"" Group)",Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+268,Les Baer,Premier II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+269,Les Baer,"Premier II (1.5"" Group)",Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+270,Les Baer,S.R.P.,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+271,Les Baer,"S.R.P. (1.5"" Group)",Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+272,Les Baer,Super Tac,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+273,Les Baer,"Super Tac (1.5"" Group)",Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+274,Les Baer,Thunder Ranch,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+275,Les Baer,"Thunder Ranch (1.5"" Group)",Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+276,Les Baer,Ultimate Master Combat,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+277,Les Baer,"Ultimate Master Combat (1.5"" Group)",Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/les-baer/
+278,Wilson Combat,2EDCX-CPR-9-CA*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/wilson-combat/
+279,Wilson Combat,Classic Ambi (Black/Silver) WC-A-TTSCA,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/wilson-combat/
+280,Wilson Combat,Combat Protector (Silver) WPS-A-SS CA,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/wilson-combat/
+281,Wilson Combat,CQB (Black/Green) WCQB-T-A-CA,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/wilson-combat/
+282,Wilson Combat,CQB Compact (Black/Green) WCQBC-T-A-CA,Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/wilson-combat/
+283,Wilson Combat,CQB Ambi AT Tac Lt Rl (Blk) CQBLR-FSR-45,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/wilson-combat/
+284,Wilson Combat,Professional (Black) WPM-A-ASCA,Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/wilson-combat/
+285,Wilson Combat,Professional Elite (Black) WPE-A-ASCA,Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/wilson-combat/
+286,Wilson Combat,Sentinel Tactical (Black) WS-T-ACA,Pistol,.45 ACP,3.75,2027-01-01,https://cahandgunvault.com/makers/wilson-combat/
+287,Wilson Combat,Stealth (Black) WSDS-A-ACA,Pistol,.45 ACP,4.1,2027-01-01,https://cahandgunvault.com/makers/wilson-combat/
+288,Wilson Combat,Super Grade (Blue/Stainless) WSG-A-TT CA,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/wilson-combat/
+289,Wilson Combat,Tactical Elite Ambi (Black) WTE-A-A-CA,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/wilson-combat/
+290,Wilson Combat,Tactical Super Grade (Black/Gray) WTSG-A-ACA,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/wilson-combat/
+291,Kahr Arms,CW9093 (SN tag under barrel),Pistol,9mm,3.5,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+292,Kahr Arms,CW9093 (SN tag on grip),Pistol,9mm,3.5,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+293,Kahr Arms,CW9093BB (SN tag under barrel),Pistol,9mm,3.5,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+294,Kahr Arms,CW9093BB (SN tag on grip),Pistol,9mm,3.5,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+295,Kahr Arms,CW9093N,Pistol,9mm,3.5,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+296,Kahr Arms,CW90G93/CW90G93N,Pistol,9mm,3.5,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+297,Kahr Arms,KP4543,Pistol,.45 ACP,3.5,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+298,Kahr Arms,KP4543N,Pistol,.45 ACP,3.5,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+299,Kahr Arms,KP4544,Pistol,.45 ACP,3.5,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+300,Kahr Arms,KP9093A,Pistol,9mm,3.5,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+301,Kahr Arms,KP9093NA,Pistol,9mm,3.5,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+302,Kahr Arms,KP9094A,Pistol,9mm,3.5,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+303,Kahr Arms,KP9094A (SN tag on grip),Pistol,9mm,3.5,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+304,Kahr Arms,KP9094NA,Pistol,9mm,3.5,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+305,Kahr Arms,P380 (KP38233/KP38233N),Pistol,.380 ACP,2.5,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+306,Kahr Arms,PM9093A,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+307,Kahr Arms,PM9093A (SN tag on grip),Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+308,Kahr Arms,PM9093NA,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+309,Kahr Arms,PM9094A,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+310,Kahr Arms,PM9094NA,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+311,Kahr Arms,PM9094NA (SN tag on grip),Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/kahr-arms/
+312,Colt,Anaconda ANACONDA-SP4RTS,Revolver,.44 Magnum,4.25,2027-01-01,https://cahandgunvault.com/makers/colt/
+313,Colt,Anaconda ANACONDA-SP6RTS,Revolver,.44 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/colt/
+314,Colt,Anaconda ANACONDA-SP8RTS,Revolver,.44 Magnum,8,2027-01-01,https://cahandgunvault.com/makers/colt/
+315,Colt,Cobra COBRA-MB2BB-HB,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/colt/
+316,Colt,Cobra COBRA-MB2NS,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/colt/
+317,Colt,Cobra SM2FO,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/colt/
+318,Colt,Grizzly GRIZZLY-SP4RTS,Revolver,.357 Magnum,4.25,2027-01-01,https://cahandgunvault.com/makers/colt/
+319,Colt,King Cobra KCOBRA-SB2BB,Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/colt/
+320,Colt,King Cobra KCOBRA-SB2BB-S,Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/colt/
+321,Colt,King Cobra KCOBRA-SB3BB,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/colt/
+322,Colt,King Cobra KCOBRA-SB4TS,Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/colt/
+323,Colt,Kodiak KODIAK-SP4RTS,Revolver,.44 Magnum,4.25,2027-01-01,https://cahandgunvault.com/makers/colt/
+324,Colt,Python PYTHON-BP4WTS,Revolver,.357 Magnum,4.25,2027-01-01,https://cahandgunvault.com/makers/colt/
+325,Colt,Python PYTHON-BP6WTS,Revolver,.357 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/colt/
+326,Colt,Python PYTHON-SP2WCTS,Revolver,.357 Magnum,2.5,2027-01-01,https://cahandgunvault.com/makers/colt/
+327,Colt,Python PYTHON-SP3WTS,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/colt/
+328,Colt,Python PYTHON-SP4WTS,Revolver,.357 Magnum,4.25,2027-01-01,https://cahandgunvault.com/makers/colt/
+329,Colt,Python PYTHON-SP5WTS,Revolver,.357 Magnum,5,2027-01-01,https://cahandgunvault.com/makers/colt/
+330,Colt,Python PYTHON-SP6WTS,Revolver,.357 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/colt/
+331,"Sturm, Ruger & Co.",GP-141 (Blue),Revolver,.357 Magnum,4.19,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+332,"Sturm, Ruger & Co.",GP-161,Revolver,.357 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+333,"Sturm, Ruger & Co.",GP100 01757,Revolver,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+334,"Sturm, Ruger & Co.",GP100 01761,Revolver,.44 Special,3,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+335,"Sturm, Ruger & Co.",GP100 01775,Revolver,10mm,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+336,"Sturm, Ruger & Co.",GP100 (NRA Wood Grip) 01758,Revolver,.357 Magnum,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+337,"Sturm, Ruger & Co.",GP100 Match Champion 01755,Revolver,.357 Magnum,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+338,"Sturm, Ruger & Co.",KGP-141,Revolver,.357 Magnum,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+339,"Sturm, Ruger & Co.",KGP-141-MCF 01754,Revolver,.357 Magnum,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+340,"Sturm, Ruger & Co.",KGP-161,Revolver,.357 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+341,"Sturm, Ruger & Co.",KGP-4327-7 (Satin Stainless) 01748,Revolver,.327 Federal Magnum,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+342,"Sturm, Ruger & Co.",KGPF-331,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+343,"Sturm, Ruger & Co.",KLCR-357 (Black) 05450,Revolver,.357 Magnum,1.88,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+344,"Sturm, Ruger & Co.",KLCR-357 (Black) Internal Lock 05450,Revolver,.357 Magnum,1.88,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+345,"Sturm, Ruger & Co.",KRH-44 Redhawk,Revolver,.44 Magnum,7.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+346,"Sturm, Ruger & Co.",KRH-444 Redhawk (Satin Stainless),Revolver,.44 Magnum,4.177,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+347,"Sturm, Ruger & Co.",KRH-445 Redhawk,Revolver,.44 Magnum,5.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+348,"Sturm, Ruger & Co.",KRH-44R Redhawk,Revolver,.44 Magnum,7.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+349,"Sturm, Ruger & Co.",KRH-45-4 Redhawk (Satin Stainless),Revolver,.45 Colt,4.166,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+350,"Sturm, Ruger & Co.",KRH-455 Redhawk,Revolver,.45 Colt,5.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+351,"Sturm, Ruger & Co.",KSP-242-8 SP101 (Satin Grey) 05765,Revolver,.22 LR,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+352,"Sturm, Ruger & Co.",KSP-321X SP101,Revolver,.357 Magnum,2.25,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+353,"Sturm, Ruger & Co.",KSP-321XL SP101,Revolver,.357 Magnum,2.25,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+354,"Sturm, Ruger & Co.",KSP-321XL-LG SP101,Revolver,.357 Magnum,2.25,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+355,"Sturm, Ruger & Co.",KSP-32731X SP101,Revolver,.327 Federal Magnum,3.06,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+356,"Sturm, Ruger & Co.",KSP-331X SP101,Revolver,.357 Magnum,3.06,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+357,"Sturm, Ruger & Co.",KSP-341X SP101 05771,Revolver,.357 Magnum,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+358,"Sturm, Ruger & Co.",KSP-821X SP101,Revolver,.38 Special,2.25,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+359,"Sturm, Ruger & Co.",KSRH-2 Super Redhawk Alaskan 05303,Revolver,.44 Magnum,2.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+360,"Sturm, Ruger & Co.",KSRH-2454 Super Redhawk Alaskan,Revolver,.454 Casull,2.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+361,"Sturm, Ruger & Co.",KSRH-2480 Super Redhawk Alaskan,Revolver,.480 Ruger,2.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+362,"Sturm, Ruger & Co.",KSRH-7 Super Redhawk,Revolver,.44 Magnum,7.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+363,"Sturm, Ruger & Co.",KSRH-7454 Super Redhawk,Revolver,.454 Casull,7.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+364,"Sturm, Ruger & Co.",KSRH-9 Super Redhawk,Revolver,.44 Magnum,9.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+365,"Sturm, Ruger & Co.",LCP II 13747*,Pistol,.22 LR,2.8,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+366,"Sturm, Ruger & Co.",LCP MAX 13748*,Pistol,.380 ACP,2.8,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+367,"Sturm, Ruger & Co.",LCP MAX 13754*,Pistol,.380 ACP,2.8,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+368,"Sturm, Ruger & Co.",LCP MAX 13763*,Pistol,.380 ACP,2.8,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+369,"Sturm, Ruger & Co.",LCR 05456,Revolver,9mm,1.87,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+370,"Sturm, Ruger & Co.",LCR 05452,Revolver,.327 Federal Magnum,1.875,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+371,"Sturm, Ruger & Co.",LCR (Black),Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+372,"Sturm, Ruger & Co.",LCR (Matte Black) 05401 (no lock),Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+373,"Sturm, Ruger & Co.",LCR 05437A,Revolver,.22 WMR,3,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+374,"Sturm, Ruger & Co.",LCR 05439A,Revolver,.22 WMR,1.875,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+375,"Sturm, Ruger & Co.",LCR 5418,Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+376,"Sturm, Ruger & Co.",LCR-22 (Black) 05410,Revolver,.22 LR,1.87,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+377,"Sturm, Ruger & Co.",LCR-22 (Matte Black) 05410 (no lock),Revolver,.22 LR,1.87,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+378,"Sturm, Ruger & Co.",LCR-F,Revolver,.38 Special,1.88,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+379,"Sturm, Ruger & Co.",LCR-FR,Revolver,.38 Special,1.88,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+380,"Sturm, Ruger & Co.",LCRx 05430,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+381,"Sturm, Ruger & Co.",LCRx 05435,Revolver,.22 LR,3,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+382,"Sturm, Ruger & Co.",LCRx 05460,Revolver,.357 Magnum,1.87,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+383,"Sturm, Ruger & Co.",LCRx 05462,Revolver,.327 Federal Magnum,1.87,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+384,"Sturm, Ruger & Co.",LCRx 05464,Revolver,9mm,1.87,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+385,"Sturm, Ruger & Co.",LCRx 05444,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+386,"Sturm, Ruger & Co.",LCRx 05437B,Revolver,.22 WMR,3,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+387,"Sturm, Ruger & Co.",LCRx 05439B,Revolver,.22 WMR,1.87,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+388,"Sturm, Ruger & Co.",LCRx-3 (Black) 05431,Revolver,.38 Special,3,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+389,"Sturm, Ruger & Co.",Mark IV 40187*,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+390,"Sturm, Ruger & Co.",Mark IV 40183*,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+391,"Sturm, Ruger & Co.",Max-9 03518*,Pistol,9mm,3.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+392,"Sturm, Ruger & Co.",Max-9 03522*,Pistol,9mm,3.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+393,"Sturm, Ruger & Co.",Redhawk 05032,Revolver,.45 Colt,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+394,"Sturm, Ruger & Co.",Redhawk 05033,Revolver,.357 Magnum,2.75,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+395,"Sturm, Ruger & Co.",Redhawk 05041,Revolver,.44 Magnum,7.44,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+396,"Sturm, Ruger & Co.",Redhawk 05043,Revolver,.44 Magnum,5.51,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+397,"Sturm, Ruger & Co.",Redhawk 05044,Revolver,.44 Magnum,4.18,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+398,"Sturm, Ruger & Co.",Redhawk 05050,Revolver,.45 Colt,4.18,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+399,"Sturm, Ruger & Co.",Redhawk 05051,Revolver,.357 Magnum,2.72,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+400,"Sturm, Ruger & Co.",Redhawk 05059,Revolver,.357 Magnum,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+401,"Sturm, Ruger & Co.",Redhawk 05060,Revolver,.357 Magnum,5.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+402,"Sturm, Ruger & Co.",Redhawk 5028,Revolver,.44 Magnum,2.75,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+403,"Sturm, Ruger & Co.",SP101 05773,Revolver,.327 Federal Magnum,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+404,"Sturm, Ruger & Co.",SP101 05783,Revolver,9mm,2.25,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+405,"Sturm, Ruger & Co.",SP101 Match Champion 05782,Revolver,.357 Magnum,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+406,"Sturm, Ruger & Co.",SP101 05718A,Revolver,.357 Magnum,2.25,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+407,"Sturm, Ruger & Co.",SP101 05719A,Revolver,.357 Magnum,3.06,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+408,"Sturm, Ruger & Co.",SP101 05720A,Revolver,.357 Magnum,2.25,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+409,"Sturm, Ruger & Co.",SP101 05737A,Revolver,.38 Special,2.25,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+410,"Sturm, Ruger & Co.",SP101 05771A,Revolver,.357 Magnum,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+411,"Sturm, Ruger & Co.",SP101 05782A,Revolver,.357 Magnum,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+412,"Sturm, Ruger & Co.",SP101 05783A,Revolver,9mm,2.25,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+413,"Sturm, Ruger & Co.",SP101 05784A,Revolver,.327 Federal Magnum,3,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+414,"Sturm, Ruger & Co.",SP101 15702A,Revolver,.357 Magnum,2.25,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+415,"Sturm, Ruger & Co.",SP101 05765A,Revolver,.22 LR,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+416,"Sturm, Ruger & Co.",SP101 05773A,Revolver,.327 Federal Magnum,4.2,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+417,"Sturm, Ruger & Co.",Super GP100 05065,Revolver,.357 Magnum,5.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+418,"Sturm, Ruger & Co.",Super Redhawk 05507,Revolver,.480 Ruger,7.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+419,"Sturm, Ruger & Co.",Super Redhawk 05524,Revolver,10mm,6.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+420,"Sturm, Ruger & Co.",Super Redhawk 05526,Revolver,.22 Hornet,9.5,2027-01-01,https://cahandgunvault.com/makers/sturm-ruger-and-co/
+421,Smith & Wesson,442 UC Rubber Grip SKU 14286,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+422,Smith & Wesson,632 UC Rubber Grip SKU 14287,Revolver,.32 H&R Magnum,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+423,Smith & Wesson,.500 Interchangeable Compensator SKU 163501A,Revolver,.500 S&W Magnum,8.375,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+424,Smith & Wesson,10-14 (Wood Grip) SKU 150786,Revolver,.38 Special,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+425,Smith & Wesson,17-9 Masterpiece SKU 150477A,Revolver,.22 LR,6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+426,Smith & Wesson,19-9 Classic SKU 12040,Revolver,.357 Magnum,4.25,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+427,Smith & Wesson,19-9 PC K Comp SKU 12039,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+428,Smith & Wesson,19-9 SKU 13323,Revolver,.357 Magnum,2.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+429,Smith & Wesson,22A-1 (Bull Barrel) SKU 107431,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+430,Smith & Wesson,22A-1 Gray Frame SKU 107412,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+431,Smith & Wesson,22A-1 SKU 107410,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+432,Smith & Wesson,25-15 (Blue) SKU 150256A,Revolver,.45 Colt,6.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+433,Smith & Wesson,27-9 (Blue) SKU 150341A,Revolver,.357 Magnum,6.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+434,Smith & Wesson,29-10 (Blue) SKU 150145A,Revolver,.44 Magnum,6.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+435,Smith & Wesson,317 SKU 160221B,Revolver,.22 LR,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+436,Smith & Wesson,317-3 (S&W Logo Grip) SKU 160221A,Revolver,.22 LR,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+437,Smith & Wesson,325 Thunder Ranch (Matte Blk) SKU 170316A,Revolver,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+438,Smith & Wesson,327 SKU 170245A,Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+439,Smith & Wesson,327 MPR8 SKU 170292A,Revolver,.357 Magnum,5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+440,Smith & Wesson,327-1 TRR8 SKU 170269A,Revolver,.357 Magnum,5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+441,Smith & Wesson,329PD SKU 163414A,Revolver,.44 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+442,Smith & Wesson,329PD (S&W Logo Grip) SKU 163414A,Revolver,.44 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+443,Smith & Wesson,340PD SKU 163062,Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+444,Smith & Wesson,351 SKU 160228B,Revolver,.22 WMR,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+445,Smith & Wesson,351 PD SKU 160228A,Revolver,.22 WMR,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+446,Smith & Wesson,351C (Black) SKU 103351,Revolver,.22 WMR,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+447,Smith & Wesson,36-10 Classic (Blue) SKU 150184,Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+448,Smith & Wesson,360J SKU 11713,Revolver,.357 Magnum,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+449,Smith & Wesson,360PD (S&W Logo Grip) SKU 163064,Revolver,.357 Magnum,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+450,Smith & Wesson,432 UC Rubber Grip SKU 14288,Revolver,.32 H&R Magnum,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+451,Smith & Wesson,432-UC SKU 14035,Revolver,.32 H&R Magnum,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+452,Smith & Wesson,43C SKU 103043B,Revolver,.22 LR,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+453,Smith & Wesson,43C (Matte Black) SKU 103043A,Revolver,.22 LR,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+454,Smith & Wesson,442 CT Grip SKU 12643,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+455,Smith & Wesson,442-1 (Matte Black) SKU 178041,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+456,Smith & Wesson,442-2 SKU 162810B,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+457,Smith & Wesson,442-2 (Burnt Bronze Cerakote) SKU 13629,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+458,Smith & Wesson,442-2 (Internal Lock) SKU 162810A,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+459,Smith & Wesson,442-UC SKU 13996,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+460,Smith & Wesson,460 Hunter SKU 170262A,Revolver,.460 S&W Magnum,10.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+461,Smith & Wesson,460 Hunter SKU 170280A,Revolver,.460 S&W Magnum,12,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+462,Smith & Wesson,460 XVR SKU 163460A,Revolver,.460 S&W Magnum,8.375,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+463,Smith & Wesson,460 XVR SKU 170350,Revolver,.460 S&W Magnum,3.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+464,Smith & Wesson,460 XVR Hunter SKU 170339,Revolver,.460 S&W Magnum,14,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+465,Smith & Wesson,460 XVR Hunter SKU 170339A,Revolver,.460 S&W Magnum,14,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+466,Smith & Wesson,460V SKU 163465A,Revolver,.460 S&W Magnum,5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+467,Smith & Wesson,48-7 (Black) SKU 150717A,Revolver,.22 WMR,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+468,Smith & Wesson,48-7 (Black) SKU 150718A,Revolver,.22 WMR,6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+469,Smith & Wesson,500 (Satin Stainless) SKU 163565,Revolver,.500 S&W Magnum,6.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+470,Smith & Wesson,500 Hunter SKU 170231A,Revolver,.500 S&W Magnum,10.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+471,Smith & Wesson,500 Hunter (Matte Silver) SKU 170299A,Revolver,.500 S&W Magnum,7.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+472,Smith & Wesson,500 SKU 163500A,Revolver,.500 S&W Magnum,8.375,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+473,Smith & Wesson,57-6 (Blue) SKU 150481A,Revolver,.41 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+474,Smith & Wesson,586-7 L-Comp SKU 170170,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+475,Smith & Wesson,586-8 (Blue) SKU 150908,Revolver,.357 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+476,Smith & Wesson,586-8 (Blue) SKU 150909,Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+477,Smith & Wesson,60-14 SKU 162430,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+478,Smith & Wesson,60-14 (S&W Logo Grip) SKU 162420,Revolver,.357 Magnum,2.12,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+479,Smith & Wesson,60-14 Lady Smith SKU 162414A,Revolver,.357 Magnum,2.125,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+480,Smith & Wesson,60-15 (S&W Logo Grip) SKU 162430,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+481,Smith & Wesson,60-15 (NRA Engraved) SKU 12489,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+482,Smith & Wesson,60-15 Pro Series SKU 178013A,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+483,Smith & Wesson,610 Mountain Gun NIL 14042,Revolver,10mm,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+484,Smith & Wesson,617 Mountain Gun NIL 14107,Revolver,.22 LR,4.125,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+485,Smith & Wesson,617-6 (S&W Logo Grip) SKU 160578,Revolver,.22 LR,6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+486,Smith & Wesson,617-6 (S&W Logo Grip) SKU 160578A,Revolver,.22 LR,6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+487,Smith & Wesson,617-6 SKU 160584A,Revolver,.22 LR,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+488,Smith & Wesson,625-8 (Satin Stnls) SKU 170161A,Revolver,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+489,Smith & Wesson,625-8 JM SKU 160936A,Revolver,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+490,Smith & Wesson,627-5 SKU 170210A,Revolver,.357 Magnum,5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+491,Smith & Wesson,627-5 SKU 170296B,Revolver,.357 Magnum,5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+492,Smith & Wesson,627-5 (Matte Silver) Performance Center SKU 170133A,Revolver,.357 Magnum,2.625,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+493,Smith & Wesson,627-5 Pro Series SKU 178014A,Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+494,Smith & Wesson,627-5 V Comp Two-Tone SKU 170296A,Revolver,.357 Magnum,5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+495,Smith & Wesson,629-6 SKU 170137B,Revolver,.44 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+496,Smith & Wesson,629-6 (Matte) SKU 170135A,Revolver,.44 Magnum,2.625,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+497,Smith & Wesson,629-6 (Matte) SKU 170135B,Revolver,.44 Magnum,2.625,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+498,Smith & Wesson,629-6 Classic SKU 163638A,Revolver,.44 Magnum,6.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+499,Smith & Wesson,629-6 Classic SKU 163636A,Revolver,.44 Magnum,5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+500,Smith & Wesson,629-6 Compensated Hunter SKU 170181A,Revolver,.44 Magnum,7.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+501,Smith & Wesson,629-6 Deluxe SKU 150714,Revolver,.44 Magnum,6.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+502,Smith & Wesson,"629-6 Deluxe 3"" SKU 150715",Revolver,.44 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+503,Smith & Wesson,"629-6 Deluxe 3"" SKU 150715A",Revolver,.44 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+504,Smith & Wesson,629-6 Deluxe SKU 150714A,Revolver,.44 Magnum,6.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+505,Smith & Wesson,629-6 SKU 163603A,Revolver,.44 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+506,Smith & Wesson,629-6 SKU 163606A,Revolver,.44 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+507,Smith & Wesson,629-6 Stealth Hunter (Matte Blk) SKU 170323A,Revolver,.44 Magnum,7.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+508,Smith & Wesson,629-6 V Comp SKU 170137A,Revolver,.44 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+509,Smith & Wesson,629-7 (Black) SKU 170318,Revolver,.44 Magnum,7.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+510,Smith & Wesson,629-8 Hunter SKU 170334,Revolver,.44 Magnum,8.375,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+511,Smith & Wesson,63-5 Hi-Viz (Satin Stnls) SKU 162634,Revolver,.22 LR,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+512,Smith & Wesson,632 UC TI 14350,Revolver,.32 H&R Magnum,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+513,Smith & Wesson,632-UC SKU 14034,Revolver,.32 H&R Magnum,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+514,Smith & Wesson,637-2 SKU 150467,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+515,Smith & Wesson,637-2 (S&W Logo Grip) SKU 163050,Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+516,Smith & Wesson,637-2 (S&W Logo Grip) SKU 163050A,Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+517,Smith & Wesson,637-2 Laser Grip SKU 163052A,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+518,Smith & Wesson,638-3 SKU 150468,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+519,Smith & Wesson,638-3 (Matte Silver) SKU 163070A,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+520,Smith & Wesson,638-3 (S&W Logo Grip) SKU 163070,Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+521,Smith & Wesson,638-3 Laser Grip (Matte Silver) SKU 163071,Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+522,Smith & Wesson,64-8 SKU 162506A,Revolver,.38 Special,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+523,Smith & Wesson,640 Pro Series SKU 178044,Revolver,.357 Magnum,2.125,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+524,Smith & Wesson,640-1 SKU 103690A,Revolver,.357 Magnum,2.125,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+525,Smith & Wesson,640-1 SKU 150784,Revolver,.357 Magnum,2.125,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+526,Smith & Wesson,640-3 SKU 163690,Revolver,.357 Magnum,2.12,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+527,Smith & Wesson,642 SKU 10186,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+528,Smith & Wesson,642 SKU 10186A,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+529,Smith & Wesson,642 UC Rubber Grip SKU 14285,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+530,Smith & Wesson,642-1 (Matte Silver) SKU 178042,Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+531,Smith & Wesson,642-1 (Matte Silver) SKU 178042A,Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+532,Smith & Wesson,642-1 SKU 103810A,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+533,Smith & Wesson,642-2 (Rose Gold Cerakote) SKU 13632,Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+534,Smith & Wesson,642-2 (S&W Logo Grip) SKU 163810,Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+535,Smith & Wesson,642-2 Robins Egg Blue SKU 13631U,Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+536,Smith & Wesson,642-2 (S&W Logo Grip) SKU 163810A,Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+537,Smith & Wesson,642-2 IL REB CT Laser Grip SKU 12555,Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+538,Smith & Wesson,642-2 Laser Grips SKU 163811A,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+539,Smith & Wesson,642-2 Range Kit Bundle SKU 13307,Revolver,.38 Special,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+540,Smith & Wesson,642-2LS SKU 163808A,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+541,Smith & Wesson,642-UC SKU 13995,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+542,Smith & Wesson,647-1 SKU 170229A,Revolver,.17 HMR,12,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+543,Smith & Wesson,648-2 SKU 12460,Revolver,.22 WMR,6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+544,Smith & Wesson,649-5 (S&W Logo Grip) SKU 163210,Revolver,.357 Magnum,2.12,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+545,Smith & Wesson,66-8 Combat Magnum SKU 10061,Revolver,.357 Magnum,2.75,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+546,Smith & Wesson,66-8 SKU 162662,Revolver,.357 Magnum,4.25,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+547,Smith & Wesson,66-8 Combat Magnum SKU 10061A,Revolver,.357 Magnum,2.75,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+548,Smith & Wesson,66-8 SKU 162662A,Revolver,.357 Magnum,4.25,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+549,Smith & Wesson,67-5 SKU 162802A,Revolver,.38 Special,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+550,Smith & Wesson,686 Mountain Gun NIL 14040,Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+551,Smith & Wesson,686 Performance Center SKU 170346,Revolver,.357 Magnum,2.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+552,Smith & Wesson,686-6 Competitor SKU 170319,Revolver,.357 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+553,Smith & Wesson,686-6 SKU 150713,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+554,Smith & Wesson,686-6 SKU 150853,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+555,Smith & Wesson,686-6 SKU 150855,Revolver,.357 Magnum,7,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+556,Smith & Wesson,686-6 7 Shot SKU 164194A,Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+557,Smith & Wesson,686-6 SKU 150712,Revolver,.357 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+558,Smith & Wesson,686-6 SKU 150712A,Revolver,.357 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+559,Smith & Wesson,686-6 SKU 150713A,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+560,Smith & Wesson,686-6 SKU 150853A,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+561,Smith & Wesson,686-6 SKU 150855A,Revolver,.357 Magnum,7,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+562,Smith & Wesson,686-6 Plus SKU 150854,Revolver,.357 Magnum,5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+563,Smith & Wesson,686-6 Plus 7 Shot SKU 164198A,Revolver,.357 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+564,Smith & Wesson,686-6 Plus Pro Series SKU 178038,Revolver,.357 Magnum,5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+565,Smith & Wesson,686-6 Plus Pro Series SKU 178038A,Revolver,.357 Magnum,5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+566,Smith & Wesson,686-6 Plus SKU 150854A,Revolver,.357 Magnum,5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+567,Smith & Wesson,686-6 Plus 7 Shot SKU 164192A,Revolver,.357 Magnum,2.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+568,Smith & Wesson,686-6 SKU 164222A,Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+569,Smith & Wesson,686-6 SKU 164224A,Revolver,.357 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+570,Smith & Wesson,686-6 SSR SKU 178012A,Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+571,Smith & Wesson,69 SKU 162069,Revolver,.44 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+572,Smith & Wesson,69 Combat Magnum SKU 10064,Revolver,.44 Magnum,2.75,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+573,Smith & Wesson,69 Combat Magnum SKU 10064A,Revolver,.44 Magnum,2.75,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+574,Smith & Wesson,940 Carry 9mm 14295,Revolver,9mm,2.125,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+575,Smith & Wesson,940 Davidson's Exclusive 14328,Revolver,9mm,2.125,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+576,Smith & Wesson,986 SKU 178055,Revolver,9mm,5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+577,Smith & Wesson,Bodyguard 2.0 TS CA 14420*,Pistol,.380 ACP,2.75,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+578,Smith & Wesson,Bodyguard 2.0 TS CA BBF 14866*,Pistol,.380 ACP,2.75,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+579,Smith & Wesson,Bodyguard 2.0 TS CA BPF SAS 14863*,Pistol,.380 ACP,2.75,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+580,Smith & Wesson,Bodyguard 2.0 TS CA BTF 14884*,Pistol,.380 ACP,2.75,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+581,Smith & Wesson,Bodyguard 2.0 TS CA MBF 14888*,Pistol,.380 ACP,2.75,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+582,Smith & Wesson,Bodyguard 2.0 TS CA REBF SAS 14864*,Pistol,.380 ACP,2.75,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+583,Smith & Wesson,Bodyguard 2.0 TS CA SAS PPF 14862*,Pistol,.380 ACP,2.75,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+584,Smith & Wesson,Bodyguard 38 (Crimson Trace) SKU 10062,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+585,Smith & Wesson,Bodyguard 38 (Matte Black) SKU 103038A,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+586,Smith & Wesson,Bodyguard 38-1 SKU 103039,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+587,Smith & Wesson,Bodyguard 38-1 Crimson Trace Laser SKU 12056,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+588,Smith & Wesson,Bodyguard 38-1 Crimson Trace Laser SKU 12933,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+589,Smith & Wesson,"M&P 10mm M2.0 5.6"" OR 10RD 14504*",Pistol,10mm,5.625,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+590,Smith & Wesson,"M&P 10mm M2.0 4.6"" OR 10RD 14505*",Pistol,10mm,4.6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+591,Smith & Wesson,"M&P 10mm M2.0 4.6"" OR 10RD BBF 14867*",Pistol,10mm,4.6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+592,Smith & Wesson,"M&P 10mm M2.0 5.6"" OR 10RD BBF 14869*",Pistol,10mm,5.625,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+593,Smith & Wesson,M&P 340 (Crimson Trace Grips) SKU 163073,Revolver,.357 Magnum,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+594,Smith & Wesson,M&P 340 (Matte Black) SKU 103072,Revolver,.357 Magnum,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+595,Smith & Wesson,M&P 340 (S&W Logo Grip) SKU 163072,Revolver,.357 Magnum,1.87,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+596,Smith & Wesson,M&P 40 Shield (FDE) SKU 13005,Pistol,.40 S&W,3.12,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+597,Smith & Wesson,M&P 9 Shield (Blk) (Carry Kit) SKU 12550,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+598,Smith & Wesson,M&P 9 Shield (FDE) SKU 13004,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+599,Smith & Wesson,M&P 9 Shield (FDE) SKU 13286,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+600,Smith & Wesson,M&P 9 Shield (Gray) SKU 13285,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+601,Smith & Wesson,M&P 9 Shield (OD Green) SKU 13287,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+602,Smith & Wesson,M&P 9 Shield (OD Green) SKU 13691,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+603,Smith & Wesson,M&P Bodyguard 38 SKU 103039A,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+604,Smith & Wesson,M&P Bodyguard 38 w/CT Laser SKU 12056A,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+605,Smith & Wesson,M&P Bodyguard 38 w/Laser SKU 12933A,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+606,Smith & Wesson,M&P40 Shield SKU 187020,Pistol,.40 S&W,3.12,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+607,Smith & Wesson,M&P40 Shield Hi Viz SKU 11906,Pistol,.40 S&W,3.12,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+608,Smith & Wesson,M&P9 2.0 OR 14276*,Pistol,9mm,4.25,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+609,Smith & Wesson,M&P9 2.0 OR 14277*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+610,Smith & Wesson,M&P9 M2.0 14033*,Pistol,9mm,4.25,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+611,Smith & Wesson,M&P9 M2.0 Compact 14032*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+612,Smith & Wesson,M&P9 Metal OR 14278*,Pistol,9mm,4.25,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+613,Smith & Wesson,M&P9 Metal OR 14279*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+614,Smith & Wesson,M&P9 Shield (Blk) Hi Viz SKU 11905,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+615,Smith & Wesson,M&P9 Shield (Blk) SKU 187021,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+616,Smith & Wesson,M&P9 Shield (Blue Frame) SKU 13676,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+617,Smith & Wesson,M&P9 Shield (Burnt Bronze) SKU 13694,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+618,Smith & Wesson,M&P9 Shield (Dark Earth Frame) SKU 13689,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+619,Smith & Wesson,M&P9 Shield (Dark Earth Frame/Slide) SKU 13690,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+620,Smith & Wesson,M&P9 Shield (FDE Frame) SKU 13688,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+621,Smith & Wesson,M&P9 Shield (Northern Lights) SKU 13582,Pistol,9mm,3.125,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+622,Smith & Wesson,M&P9 Shield (OD) SKU 14015,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+623,Smith & Wesson,M&P9 Shield (OD) SKU 14016,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+624,Smith & Wesson,M&P9 Shield (Pink Slide) SKU 13674,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+625,Smith & Wesson,M&P9 Shield (Purple Frame) SKU 13675,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+626,Smith & Wesson,M&P9 Shield (Robin's Egg Blue) SKU 13394,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+627,Smith & Wesson,M&P9 Shield (Robin's Egg Blue/Satin Aluminum) SKU 13583,Pistol,9mm,3.125,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+628,Smith & Wesson,M&P9 Shield (Shark Grey Frame) SKU 13692,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+629,Smith & Wesson,M&P9 Shield (Teal Frame) SKU 13677,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+630,Smith & Wesson,M&P9 Shield (White Slide) SKU 13673,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+631,Smith & Wesson,M&P9 Shield Plus (Pink Slide) 14298*,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+632,Smith & Wesson,M&P9 Shield Plus (Purple Frame) 14299*,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+633,Smith & Wesson,M&P9 Shield Plus (SLV/REB) 14297*,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+634,Smith & Wesson,M&P9 Shield Plus 14031*,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+635,Smith & Wesson,M&P9 Shield Plus OR 10RD BBF 14868*,Pistol,9mm,3.125,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+636,Smith & Wesson,M&P9 Shield Plus OR CA 10RD 14280*,Pistol,9mm,3.125,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+637,Smith & Wesson,M27-9 SKU 150339A,Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+638,Smith & Wesson,M29-10 SKU 150783,Revolver,.44 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+639,Smith & Wesson,M360 SKU 11749,Revolver,.357 Magnum,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+640,Smith & Wesson,M360 SKU 12601 Survival Kit,Revolver,.357 Magnum,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+641,Smith & Wesson,M422-2 SKU 150469,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+642,Smith & Wesson,M437 FDE Grip SKU 11926,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+643,Smith & Wesson,M442 SKU 150544,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+644,Smith & Wesson,M442-1 SKU 150785,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+645,Smith & Wesson,M460 SKU 11626,Revolver,.460 S&W Magnum,7.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+646,Smith & Wesson,M500 SKU 163504A,Revolver,.500 S&W Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+647,Smith & Wesson,M610-3 SKU 12462,Revolver,10mm,6.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+648,Smith & Wesson,M610-3 SKU 12463,Revolver,10mm,3.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+649,Smith & Wesson,M629-6 SKU 170320,Revolver,.44 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+650,Smith & Wesson,M629-6 SKU 170320B,Revolver,.44 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+651,Smith & Wesson,M637-2 SKU 170347,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+652,Smith & Wesson,M642-1 SKU 150972,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+653,Smith & Wesson,M642-1 SKU 150972A,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+654,Smith & Wesson,M642-2 SKU 150466,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+655,Smith & Wesson,M642-2 SKU 150466A,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+656,Smith & Wesson,M69 SKU 162069A,Revolver,.44 Magnum,4.25,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+657,Smith & Wesson,M929 170341,Revolver,9mm,6.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+658,Smith & Wesson,M929 SKU 170341A,Revolver,9mm,6.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+659,Smith & Wesson,M929 SKU 170341B,Revolver,9mm,6.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+660,Smith & Wesson,"Model 10 Classic 4"" 14074",Revolver,.38 Special,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+661,Smith & Wesson,Model 19-10 No Lock 14046,Revolver,.357 Magnum,4.25,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+662,Smith & Wesson,Model 36 Classic 14076,Revolver,.38 Special,1.88,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+663,Smith & Wesson,PC 637-2 SKU 170349,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+664,Smith & Wesson,PC 637-2 SKU 170349A,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+665,Smith & Wesson,PC 686-6 Plus SKU 11760,Revolver,.357 Magnum,5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+666,Smith & Wesson,PC 686-6 Vented SKU 11759,Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+667,Smith & Wesson,PC Bodyguard 2.0 CC TS CA 14419*,Pistol,.380 ACP,2.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+668,Smith & Wesson,PC Bodyguard 2.0 CC TS CA BTF 14883*,Pistol,.380 ACP,2.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+669,Smith & Wesson,PC Bodyguard 2.0 CC TS CA MBF 14887*,Pistol,.380 ACP,2.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+670,Smith & Wesson,PC Bodyguard 2.0 CC TS MS BBF 14870*,Pistol,.380 ACP,2.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+671,Smith & Wesson,PC M&P9 M2.0 AF Carry Comp 10RD 14773*,Pistol,9mm,4.25,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+672,Smith & Wesson,PC M&P9 M2.0 Compact Carry Comp 10RD 14774*,Pistol,9mm,4.25,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+673,Smith & Wesson,"PC M19-10 K-Comp 2.5"" 14451",Revolver,.357 Magnum,2.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+674,Smith & Wesson,PC M500 Hi Viz Fiber Optic SKU 11623,Revolver,.500 S&W Magnum,3.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+675,Smith & Wesson,PC M642-2 SKU 170348,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+676,Smith & Wesson,PC M642-2 SKU 170348A,Revolver,.38 Special,1.875,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+677,Smith & Wesson,PC M986 SKU 10227,Revolver,9mm,2.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+678,Smith & Wesson,PC Shield X CC TLC1 TS 10RD 14775*,Pistol,9mm,3.625,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+679,Smith & Wesson,PC Shield X CC TLCI TS 10RD BTF 14886*,Pistol,9mm,3.625,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+680,Smith & Wesson,Bodyguard 2.0 TLCI MS TS RFX1 14788*,Pistol,.380 ACP,2.75,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+681,Smith & Wesson,SD40 VE Hi Viz SKU 11908,Pistol,.40 S&W,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+682,Smith & Wesson,SD40 VE SKU 123403,Pistol,.40 S&W,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+683,Smith & Wesson,SD40 VE SKU 13049,Pistol,.40 S&W,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+684,Smith & Wesson,SD9 VE 11907*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+685,Smith & Wesson,"SD9VE 4"" CA Comp SKU 123903*",Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+686,Smith & Wesson,SD9VE CA Comp SKU 13577 (Magpul FDE)*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+687,Smith & Wesson,SD9VE CA Comp SKU 13578 (OD Green)*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+688,Smith & Wesson,SD9VE CA Comp SKU 13579 (Bull Shark Grey)*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+689,Smith & Wesson,SD9VE CA Comp SKU 13580 (REB)*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+690,Smith & Wesson,SD9VE CA Comp Slide SKU 13576 (Armor Black)*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+691,Smith & Wesson,Shield X 9mm TS MS TLC1 10RD 14459*,Pistol,9mm,3.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+692,Smith & Wesson,Shield X 9mm TS MS TLCI 10RD CA BTF 14885*,Pistol,9mm,3.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+693,Smith & Wesson,Shield X 9mm TS MS TLCI 10RD MBF 14890*,Pistol,9mm,3.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+694,Smith & Wesson,Shield X 9mm TS MS TLCI BBF 14871*,Pistol,9mm,3.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+695,Smith & Wesson,SKU 13331 (350 Legend revolver),Revolver,.350 Legend,7.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+696,Smith & Wesson,SW22 Victory SKU 108490*,Pistol,.22 LR,5.5,2027-01-01,https://cahandgunvault.com/makers/smith-and-wesson/
+697,Walther,P22 CA (Black Slide) Crushed Orchid Grip,Pistol,.22 LR,3.42,2027-01-01,https://cahandgunvault.com/makers/walther/
+698,Walther,P22 CA (Black Slide) Pink Champagne Grip,Pistol,.22 LR,3.42,2027-01-01,https://cahandgunvault.com/makers/walther/
+699,Walther,P22 CA (Black Slide) Tungsten Grey Grip,Pistol,.22 LR,3.42,2027-01-01,https://cahandgunvault.com/makers/walther/
+700,Walther,P22 CA (Black),Pistol,.22 LR,3.42,2027-01-01,https://cahandgunvault.com/makers/walther/
+701,Walther,P22 CA (FDE),Pistol,.22 LR,3.42,2027-01-01,https://cahandgunvault.com/makers/walther/
+702,Walther,P22 CA (Full FDE),Pistol,.22 LR,3.42,2027-01-01,https://cahandgunvault.com/makers/walther/
+703,Walther,P22 CA (Grey Slide) Grey Grip,Pistol,.22 LR,3.42,2027-01-01,https://cahandgunvault.com/makers/walther/
+704,Walther,P22 CA (Military),Pistol,.22 LR,3.42,2027-01-01,https://cahandgunvault.com/makers/walther/
+705,Walther,P22 CA (Nickel Slide) Angel Blue Grip,Pistol,.22 LR,3.42,2027-01-01,https://cahandgunvault.com/makers/walther/
+706,Walther,P22 CA Target (Black),Pistol,.22 LR,5.04,2027-01-01,https://cahandgunvault.com/makers/walther/
+707,Walther,P22 CA Target (Nickel),Pistol,.22 LR,5.04,2027-01-01,https://cahandgunvault.com/makers/walther/
+708,Walther,P22CA (Nickel),Pistol,.22 LR,3.42,2027-01-01,https://cahandgunvault.com/makers/walther/
+709,Walther,"PDP 4.0"" Compact*",Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/walther/
+710,Walther,"PDP 4.0"" Compact* Alloy Gray",Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/walther/
+711,Walther,"PDP 4.5"" Full Size*",Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/walther/
+712,Walther,"PDP 4.5"" Full Size* Alloy FDE",Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/walther/
+713,Walther,"PDP 4.5"" Full Size* Alloy Gray",Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/walther/
+714,Walther,"PDP 4.5"" Full Size* Alloy OD Green",Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/walther/
+715,Beretta,3032 Alleycat,Pistol,.32 ACP,2.4,2027-01-01,https://cahandgunvault.com/makers/beretta/
+716,Beretta,3032 Tomcat,Pistol,.32 ACP,2.4,2027-01-01,https://cahandgunvault.com/makers/beretta/
+717,Beretta,3032 Tomcat Inox,Pistol,.32 ACP,2.4,2027-01-01,https://cahandgunvault.com/makers/beretta/
+718,Beretta,92FS,Pistol,9mm,4.9,2027-01-01,https://cahandgunvault.com/makers/beretta/
+719,Beretta,92FS Black Inox,Pistol,9mm,4.92,2027-01-01,https://cahandgunvault.com/makers/beretta/
+720,Beretta,92FS Brigadier,Pistol,9mm,4.92,2027-01-01,https://cahandgunvault.com/makers/beretta/
+721,Beretta,92FS Brigadier Inox,Pistol,9mm,4.92,2027-01-01,https://cahandgunvault.com/makers/beretta/
+722,Beretta,92FS Compact Type M,Pistol,9mm,4.3,2027-01-01,https://cahandgunvault.com/makers/beretta/
+723,Beretta,92FS Inox,Pistol,9mm,4.92,2027-01-01,https://cahandgunvault.com/makers/beretta/
+724,Beretta,92FS Inox Lasergrips,Pistol,9mm,4.92,2027-01-01,https://cahandgunvault.com/makers/beretta/
+725,Beretta,92FS OD Green,Pistol,9mm,4.9,2027-01-01,https://cahandgunvault.com/makers/beretta/
+726,Beretta,92FS Type M9A1,Pistol,9mm,5,2027-01-01,https://cahandgunvault.com/makers/beretta/
+727,Beretta,92FS Vertec Inox,Pistol,9mm,4.7,2027-01-01,https://cahandgunvault.com/makers/beretta/
+728,Beretta,92FS Vertec Inox Lasergrips,Pistol,9mm,4.52,2027-01-01,https://cahandgunvault.com/makers/beretta/
+729,Beretta,92G Elite A1,Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/beretta/
+730,Beretta,92G Elite II J92GE20,Pistol,9mm,4.7,2027-01-01,https://cahandgunvault.com/makers/beretta/
+731,Beretta,92G-SD (Matte Black) J92GSD1,Pistol,9mm,5,2027-01-01,https://cahandgunvault.com/makers/beretta/
+732,Beretta,96,Pistol,.40 S&W,4.9,2027-01-01,https://cahandgunvault.com/makers/beretta/
+733,Beretta,96 Black Inox,Pistol,.40 S&W,4.92,2027-01-01,https://cahandgunvault.com/makers/beretta/
+734,Beretta,96 Brigadier,Pistol,.40 S&W,4.92,2027-01-01,https://cahandgunvault.com/makers/beretta/
+735,Beretta,96 Brigadier Inox,Pistol,.40 S&W,4.92,2027-01-01,https://cahandgunvault.com/makers/beretta/
+736,Beretta,96 Inox,Pistol,.40 S&W,4.92,2027-01-01,https://cahandgunvault.com/makers/beretta/
+737,Beretta,96 Vertec Inox,Pistol,.40 S&W,4.7,2027-01-01,https://cahandgunvault.com/makers/beretta/
+738,Beretta,96G Elite A1,Pistol,.40 S&W,4.5,2027-01-01,https://cahandgunvault.com/makers/beretta/
+739,Beretta,96G Elite II,Pistol,.40 S&W,4.7,2027-01-01,https://cahandgunvault.com/makers/beretta/
+740,Beretta,96G-SD,Pistol,.40 S&W,5,2027-01-01,https://cahandgunvault.com/makers/beretta/
+741,Beretta,J92F300CA 92FS (Cerakote),Pistol,9mm,4.9,2027-01-01,https://cahandgunvault.com/makers/beretta/
+742,Beretta,J92F700CA 92FS Brigadier (Cerakote),Pistol,9mm,4.92,2027-01-01,https://cahandgunvault.com/makers/beretta/
+743,Beretta,J92M9A0CA M9 Commercial (Cerakote),Pistol,9mm,4.9,2027-01-01,https://cahandgunvault.com/makers/beretta/
+744,Beretta,JS92M9A1CA 92FS Type M9A1 (Cerakote),Pistol,9mm,5,2027-01-01,https://cahandgunvault.com/makers/beretta/
+745,Beretta,M9 Commercial,Pistol,9mm,4.9,2027-01-01,https://cahandgunvault.com/makers/beretta/
+746,Beretta,PX4 Storm Type F,Pistol,.40 S&W,4,2027-01-01,https://cahandgunvault.com/makers/beretta/
+747,Beretta,PX4 Storm Type F JXF9F20,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/beretta/
+748,Beretta,PX4 Storm Type G,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/beretta/
+749,Beretta,PX4 Storm Type G,Pistol,.40 S&W,4,2027-01-01,https://cahandgunvault.com/makers/beretta/
+750,Valtro,1998 A-1,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/valtro/
+751,Kimber,2K11 Pro Black (Comp)(OR Adj)*,Pistol,9mm,4.25,2027-01-01,https://cahandgunvault.com/makers/kimber/
+752,Kimber,2K11 Pro Royal (OR Fixed)*,Pistol,9mm,4.25,2027-01-01,https://cahandgunvault.com/makers/kimber/
+753,Kimber,2K11 Stainless (Comp)(OR Adj)*,Pistol,9mm,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+754,Kimber,2K11 Target*,Pistol,9mm,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+755,Kimber,Compact CDP II,Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/kimber/
+756,Kimber,Custom CDP II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+757,Kimber,Custom II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+758,Kimber,Custom LW (Shadow Ghost) 45ACP*,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+759,Kimber,Custom LW (Shadow Ghost) 9mm*,Pistol,9mm,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+760,Kimber,Custom Target II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+761,Kimber,Custom TLE II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+762,Kimber,Custom TLE/RL II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+763,Kimber,Eclipse Custom II,Pistol,10mm,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+764,Kimber,Eclipse Custom II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+765,Kimber,Eclipse Pro II,Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/kimber/
+766,Kimber,Eclipse Target II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+767,Kimber,Eclipse Ultra II,Pistol,.45 ACP,3,2027-01-01,https://cahandgunvault.com/makers/kimber/
+768,Kimber,Gold Match II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+769,Kimber,K6s (Brushed Steel),Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/kimber/
+770,Kimber,K6s (Deluxe Carry),Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/kimber/
+771,Kimber,K6s (Laser Grip) (Brushed Steel),Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/kimber/
+772,Kimber,K6s (Satin),Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/kimber/
+773,Kimber,K6s DASA 2,Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/kimber/
+774,Kimber,K6s DASA 3,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/kimber/
+775,Kimber,K6s DASA 4 Target,Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/kimber/
+776,Kimber,"K6s DASA 4"" Combat",Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/kimber/
+777,Kimber,"K6s DASA 4"" Target GFO",Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/kimber/
+778,Kimber,K6s DC (NS),Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/kimber/
+779,Kimber,K6s Stainless,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/kimber/
+780,Kimber,K6s Stainless 2,Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/kimber/
+781,Kimber,K6s Stainless 3,Revolver,.357 Magnum,3,2027-01-01,https://cahandgunvault.com/makers/kimber/
+782,Kimber,K6xs Carry,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/kimber/
+783,Kimber,Pro Carry HD II,Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/kimber/
+784,Kimber,Pro Carry HD II Super,Pistol,.38 Super,4,2027-01-01,https://cahandgunvault.com/makers/kimber/
+785,Kimber,Pro Carry II,Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/kimber/
+786,Kimber,Pro CDP II,Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/kimber/
+787,Kimber,Rapide (Dawn) 45ACP*,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+788,Kimber,Rapide (Dawn) 9mm*,Pistol,9mm,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+789,Kimber,Raptor II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+790,Kimber,Stainless Gold Match II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+791,Kimber,Stainless II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+792,Kimber,Stainless Raptor II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+793,Kimber,Stainless Target 10mm II,Pistol,10mm,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+794,Kimber,Stainless Target 9mm II,Pistol,9mm,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+795,Kimber,Stainless TLE II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+796,Kimber,Stainless TLE/RL II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+797,Kimber,Stainless Pro Carry II,Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/kimber/
+798,Kimber,Stainless Target II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+799,Kimber,Stainless Ultra Carry II,Pistol,.45 ACP,3,2027-01-01,https://cahandgunvault.com/makers/kimber/
+800,Kimber,Super Match II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+801,Kimber,Tactical Custom II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+802,Kimber,Ultra Carry II,Pistol,.45 ACP,3,2027-01-01,https://cahandgunvault.com/makers/kimber/
+803,Kimber,Ultra CDP II,Pistol,.45 ACP,3,2027-01-01,https://cahandgunvault.com/makers/kimber/
+804,Kimber,Ultra Covert II,Pistol,.45 ACP,3,2027-01-01,https://cahandgunvault.com/makers/kimber/
+805,Kimber,Ultra Raptor II,Pistol,.45 ACP,3,2027-01-01,https://cahandgunvault.com/makers/kimber/
+806,Kimber,Warrior II,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/kimber/
+807,CZ (Ceska Zbrojovka),40 B (Black) 01700,Pistol,.40 S&W,4.37,2027-01-01,https://cahandgunvault.com/makers/cz-ceska-zbrojovka/
+808,CZ (Ceska Zbrojovka),75 Compact 01197,Pistol,.40 S&W,3.9,2027-01-01,https://cahandgunvault.com/makers/cz-ceska-zbrojovka/
+809,CZ (Ceska Zbrojovka),75 SA (Black) 01151,Pistol,.40 S&W,4.692,2027-01-01,https://cahandgunvault.com/makers/cz-ceska-zbrojovka/
+810,CZ (Ceska Zbrojovka),83 (Glossy Blue) 01301,Pistol,.380 ACP,3.81,2027-01-01,https://cahandgunvault.com/makers/cz-ceska-zbrojovka/
+811,CZ (Ceska Zbrojovka),CZ 2075 RAMI 01750,Pistol,9mm,3,2027-01-01,https://cahandgunvault.com/makers/cz-ceska-zbrojovka/
+812,CZ (Ceska Zbrojovka),CZ 2075 RAMI 01751,Pistol,.40 S&W,3,2027-01-01,https://cahandgunvault.com/makers/cz-ceska-zbrojovka/
+813,CZ (Ceska Zbrojovka),CZ 75 B (Black) 01120,Pistol,.40 S&W,4.58,2027-01-01,https://cahandgunvault.com/makers/cz-ceska-zbrojovka/
+814,CZ (Ceska Zbrojovka),CZ 75 B SA (Black) 01150,Pistol,9mm,4.593,2027-01-01,https://cahandgunvault.com/makers/cz-ceska-zbrojovka/
+815,CZ (Ceska Zbrojovka),CZ 75 Tactical 01100,Pistol,9mm,4.72,2027-01-01,https://cahandgunvault.com/makers/cz-ceska-zbrojovka/
+816,CZ (Ceska Zbrojovka),CZ 75 TS 01171,Pistol,.40 S&W,5.4,2027-01-01,https://cahandgunvault.com/makers/cz-ceska-zbrojovka/
+817,CZ (Ceska Zbrojovka),CZ 75 TS 01172,Pistol,9mm,5.4,2027-01-01,https://cahandgunvault.com/makers/cz-ceska-zbrojovka/
+818,CZ (Ceska Zbrojovka),CZ 97 B (Black) 01401,Pistol,.45 ACP,4.658,2027-01-01,https://cahandgunvault.com/makers/cz-ceska-zbrojovka/
+819,CZ (Ceska Zbrojovka),CZ P-10C OR CA 01584*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/cz-ceska-zbrojovka/
+820,Magnum Research,Desert Eagle DE44CA (Black),Pistol,.44 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/magnum-research/
+821,Magnum Research,Desert Eagle DE44CABB (Burnt Bronze),Pistol,.44 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/magnum-research/
+822,Magnum Research,Desert Eagle DE44CABC (Brushed Chrome),Pistol,.44 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/magnum-research/
+823,Magnum Research,Desert Eagle DE44CAG (Gold),Pistol,.44 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/magnum-research/
+824,Magnum Research,Desert Eagle DE44CAPC (Polished Chrome),Pistol,.44 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/magnum-research/
+825,Magnum Research,Desert Eagle DE44CATU (Tungsten),Pistol,.44 Magnum,6,2027-01-01,https://cahandgunvault.com/makers/magnum-research/
+826,Heckler & Koch,P2000 SK-V3,Pistol,.40 S&W,3.3,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+827,Heckler & Koch,P2000 SK-V3,Pistol,9mm,3.3,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+828,Heckler & Koch,P2000 SK-V3 .40 (Columbus GA import),Pistol,.40 S&W,3.3,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+829,Heckler & Koch,P2000 SK-V3 9mm (Columbus GA import),Pistol,9mm,3.3,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+830,Heckler & Koch,P2000 SK-V3 US,Pistol,9mm,3.3,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+831,Heckler & Koch,P2000-V2,Pistol,9mm,3.66,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+832,Heckler & Koch,P2000-V2,Pistol,.40 S&W,3.66,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+833,Heckler & Koch,P2000-V2 .40 (Columbus GA import),Pistol,.40 S&W,3.66,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+834,Heckler & Koch,P2000-V2 9mm (Columbus GA import),Pistol,9mm,3.66,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+835,Heckler & Koch,P2000-V3,Pistol,9mm,3.66,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+836,Heckler & Koch,P2000-V3,Pistol,.40 S&W,3.66,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+837,Heckler & Koch,P2000-V3 (FDE Frame),Pistol,9mm,3.66,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+838,Heckler & Koch,P2000-V3 (OD Green),Pistol,9mm,3.66,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+839,Heckler & Koch,P2000-V3 .40 (Columbus GA import),Pistol,.40 S&W,3.66,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+840,Heckler & Koch,P2000-V3 9mm (Columbus GA import),Pistol,9mm,3.66,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+841,Heckler & Koch,P2000-V3 9mm Cobalt,Pistol,9mm,3.3,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+842,Heckler & Koch,P2000-V3 9mm FDE/Tungsten,Pistol,9mm,3.3,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+843,Heckler & Koch,P2000-V3 9mm GRN/Tungsten,Pistol,9mm,3.3,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+844,Heckler & Koch,P2000-V3 9mm RAL8000,Pistol,9mm,3.3,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+845,Heckler & Koch,P2000-V3 9mm Tungsten,Pistol,9mm,3.3,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+846,Heckler & Koch,P2000-V3 Midnight Bronze Slide,Pistol,9mm,3.66,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+847,Heckler & Koch,P2000-V3 US,Pistol,9mm,3.66,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+848,Heckler & Koch,P2000SK-V2,Pistol,9mm,3.27,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+849,Heckler & Koch,P2000SK-V2,Pistol,.40 S&W,3.27,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+850,Heckler & Koch,P2000SK-V2 .40 (Columbus GA import),Pistol,.40 S&W,3.27,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+851,Heckler & Koch,P2000SK-V2 9mm (Columbus GA import),Pistol,9mm,3.27,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+852,Heckler & Koch,VP9 Match*,Pistol,9mm,5.51,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+853,Heckler & Koch,VP9 OR*,Pistol,9mm,4.09,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+854,Heckler & Koch,VP9*,Pistol,9mm,4.09,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+855,Heckler & Koch,VP9F Bear*,Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+856,Heckler & Koch,VP9F SCS*,Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+857,Heckler & Koch,VP9F*,Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+858,Heckler & Koch,VP9K SCS*,Pistol,9mm,4.09,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+859,Heckler & Koch,VP9K*,Pistol,9mm,4.09,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+860,Heckler & Koch,VP9L Bear*,Pistol,9mm,5,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+861,Heckler & Koch,VP9L OR*,Pistol,9mm,5,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+862,Heckler & Koch,VP9SK OR*,Pistol,9mm,3.39,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+863,Heckler & Koch,VP9X Bear*,Pistol,9mm,4.09,2027-01-01,https://cahandgunvault.com/makers/heckler-and-koch/
+864,Rock Island Armory (Armscor),AP9 FS,Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+865,Rock Island Armory (Armscor),AP9 MS,Pistol,9mm,3.8,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+866,Rock Island Armory (Armscor),Citadel M1911-A1 FS,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+867,Rock Island Armory (Armscor),ECS (Stainless 2),Pistol,.45 ACP,3.5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+868,Rock Island Armory (Armscor),ECS (Stainless),Pistol,.45 ACP,3.5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+869,Rock Island Armory (Armscor),EFS (Blue),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+870,Rock Island Armory (Armscor),EFS (Cerakote Gun Metal Gray),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+871,Rock Island Armory (Armscor),EFS (Stainless),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+872,Rock Island Armory (Armscor),EFS M1911 AL-FS,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+873,Rock Island Armory (Armscor),EFS Tact 11 (Cobalt Grey/FDE),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+874,Rock Island Armory (Armscor),FSR 38,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+875,Rock Island Armory (Armscor),High Standard 1911 A-1,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+876,Rock Island Armory (Armscor),M1911 A1 FS PSA Standard 57007,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+877,Rock Island Armory (Armscor),M1911 AL-FS High Standard Matte Nickel,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+878,Rock Island Armory (Armscor),M1911-A1 (Blue),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+879,Rock Island Armory (Armscor),M206 (Blue),Revolver,.38 Special,2.125,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+880,Rock Island Armory (Armscor),M206 Revolver,Revolver,.38 Special,3,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+881,Rock Island Armory (Armscor),MAPP1 MS,Pistol,9mm,3.8,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+882,Rock Island Armory (Armscor),RIA 1911 (Nickel),Pistol,.38 Super,5.16,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+883,Rock Island Armory (Armscor),RIA 1911 (Parkerized),Pistol,.38 Super,5.16,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+884,Rock Island Armory (Armscor),RIA M1911-A1 FS Match (Blue),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+885,Rock Island Armory (Armscor),RIA M1911-A1 Target (Blue),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+886,Rock Island Armory (Armscor),Rock Island 1911 A-1 CS (Blue),Pistol,.45 ACP,3.5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+887,Rock Island Armory (Armscor),Rock Island 1911 A-1 G.I. (Parkerized) 51421,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+888,Rock Island Armory (Armscor),Rock Island 1911 A-1 GI MS (Blue),Pistol,.45 ACP,4,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+889,Rock Island Armory (Armscor),Rock Island 1911 A-2 GI FS (Blue),Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+890,Rock Island Armory (Armscor),Taylor Tactical M1911 A1-FS Arch Check Grip 51464,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+891,Rock Island Armory (Armscor),Taylor Tactical M1911 A1-FS Std. Grip 51461,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+892,Rock Island Armory (Armscor),Taylor's Tactical M1911-A1 FS Arch Check Grip,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+893,Rock Island Armory (Armscor),Taylor's Tactical M1911-A1 FS (Black) Std. Grip,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/rock-island-armory-armscor/
+894,European American Armory,Windicator EARB38,Revolver,.38 Special,2,2027-01-01,https://cahandgunvault.com/makers/european-american-armory/
+895,Seecamp,LWS 32 CA Edition (Blk),Pistol,.32 ACP,2.13,2027-01-01,https://cahandgunvault.com/makers/seecamp/
+896,Seecamp,"LWS 32 CA Edition (Milford, CT)",Pistol,.32 ACP,2.13,2027-01-01,https://cahandgunvault.com/makers/seecamp/
+897,Seecamp,"LWS 32 CA Edition (Southwick, MA) (Stnls)",Pistol,.32 ACP,2.13,2027-01-01,https://cahandgunvault.com/makers/seecamp/
+898,North American Arms,NAA-22LR,Revolver,.22 LR,1.125,2027-01-01,https://cahandgunvault.com/makers/north-american-arms/
+899,North American Arms,NAA-22LR-GOOD,Revolver,.22 LR,1.125,2027-01-01,https://cahandgunvault.com/makers/north-american-arms/
+900,North American Arms,NAA-22LR-HG,Revolver,.22 LR,1.125,2027-01-01,https://cahandgunvault.com/makers/north-american-arms/
+901,North American Arms,NAA-22LR-ORCHID,Revolver,.22 LR,1.125,2027-01-01,https://cahandgunvault.com/makers/north-american-arms/
+902,North American Arms,NAA-22MS,Revolver,.22 WMR,1.125,2027-01-01,https://cahandgunvault.com/makers/north-american-arms/
+903,North American Arms,NAA-22MS-HG,Revolver,.22 WMR,1.125,2027-01-01,https://cahandgunvault.com/makers/north-american-arms/
+904,North American Arms,NAA-22MS-ROSE,Revolver,.22 WMR,1.125,2027-01-01,https://cahandgunvault.com/makers/north-american-arms/
+905,North American Arms,NAA-PUG-D,Revolver,.22 WMR,1,2027-01-01,https://cahandgunvault.com/makers/north-american-arms/
+906,North American Arms,NAA-PUG-D-HG,Revolver,.22 WMR,1,2027-01-01,https://cahandgunvault.com/makers/north-american-arms/
+907,Strayer Voigt (Infinity),Infinity Comp. Target,Pistol,.45 ACP,5.19,2027-01-01,https://cahandgunvault.com/makers/strayer-voigt-infinity/
+908,Strayer Voigt (Infinity),Infinity Trad. Target Pistol,Pistol,.45 ACP,5,2027-01-01,https://cahandgunvault.com/makers/strayer-voigt-infinity/
+909,Fabrique Nationale,"FN Five-seveN (Black) (FNH USA Fredericksburg, VA)",Pistol,5.7x28mm,4.75,2027-01-01,https://cahandgunvault.com/makers/fabrique-nationale/
+910,Fabrique Nationale,"FN Five-seveN (FDE) (FNH USA Fredericksburg, VA)",Pistol,5.7x28mm,4.75,2027-01-01,https://cahandgunvault.com/makers/fabrique-nationale/
+911,Standard Manufacturing,S333,Revolver,.22 WMR,1.25,2027-01-01,https://cahandgunvault.com/makers/standard-manufacturing/
+912,Standard Manufacturing,S333 Thunderstruck Gen III,Revolver,.22 WMR,2.25,2027-01-01,https://cahandgunvault.com/makers/standard-manufacturing/
+913,Camdon Defense,CD-15 (BLK),Pistol,5.56 NATO,9.85,2027-01-01,https://cahandgunvault.com/makers/camdon-defense/
+914,Juggernaut Tactical,JT-9 SSP,Pistol,9mm,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+915,Juggernaut Tactical,JT-9 SSP-BB,Pistol,9mm,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+916,Juggernaut Tactical,JT-9 SSP-DAF,Pistol,9mm,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+917,Juggernaut Tactical,JT-9 SSP-DBB,Pistol,9mm,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+918,Juggernaut Tactical,JT-9 SSP-DFDE,Pistol,9mm,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+919,Juggernaut Tactical,JT-9 SSP-DRD,Pistol,9mm,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+920,Juggernaut Tactical,JT-9 SSP-DTAF,Pistol,9mm,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+921,Juggernaut Tactical,JT-9 SSP-FDE,Pistol,9mm,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+922,Juggernaut Tactical,JT-9 SSP-FDEC,Pistol,9mm,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+923,Juggernaut Tactical,JT-9 SSP-GRC,Pistol,9mm,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+924,Juggernaut Tactical,JT-9 SSP-OD,Pistol,9mm,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+925,Juggernaut Tactical,JT-9 SSP-SG,Pistol,9mm,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+926,Juggernaut Tactical,JT15-SSP,Pistol,5.56 NATO,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+927,Juggernaut Tactical,JT15-SSP-AB,Pistol,5.56 NATO,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+928,Juggernaut Tactical,JT15-SSP-DAF,Pistol,5.56 NATO,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+929,Juggernaut Tactical,JT15-SSP-DBB,Pistol,5.56 NATO,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+930,Juggernaut Tactical,JT15-SSP-DFDE,Pistol,5.56 NATO,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+931,Juggernaut Tactical,JT15-SSP-DRD,Pistol,5.56 NATO,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+932,Juggernaut Tactical,JT15-SSP-DTAF,Pistol,5.56 NATO,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+933,Juggernaut Tactical,JT15-SSP-FDE,Pistol,5.56 NATO,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+934,Juggernaut Tactical,JT15-SSP-FDEC,Pistol,5.56 NATO,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+935,Juggernaut Tactical,JT15-SSP-GRC,Pistol,5.56 NATO,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+936,Juggernaut Tactical,JT15-SSP-OD,Pistol,5.56 NATO,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+937,Juggernaut Tactical,JT15-SSP-SG,Pistol,5.56 NATO,8.5,2027-01-01,https://cahandgunvault.com/makers/juggernaut-tactical/
+938,Second Amendment Zone,P320,Pistol,9mm,3.9,2027-01-01,https://cahandgunvault.com/makers/second-amendment-zone/
+939,Henry Repeating Arms,H016BDA,Revolver,.22 LR,4,2027-01-01,https://cahandgunvault.com/makers/henry-repeating-arms/
+940,Henry Repeating Arms,H016GD,Revolver,.22 LR,4,2027-01-01,https://cahandgunvault.com/makers/henry-repeating-arms/
+941,Henry Repeating Arms,H016GDA,Revolver,.22 LR,4,2027-01-01,https://cahandgunvault.com/makers/henry-repeating-arms/
+942,Henry Repeating Arms,H017BDM,Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/henry-repeating-arms/
+943,Henry Repeating Arms,H017BDMA,Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/henry-repeating-arms/
+944,Henry Repeating Arms,H017GDM,Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/henry-repeating-arms/
+945,Henry Repeating Arms,H017GDMA,Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/henry-repeating-arms/
+946,CTF Manufacturing,BEL,Pistol,5.56 NATO,7.5,2027-01-01,https://cahandgunvault.com/makers/ctf-manufacturing/
+947,Girsan (EAA),MC P35 CAL (Blk Chrome/Rose Gold)*,Pistol,9mm,4.87,2027-01-01,https://cahandgunvault.com/makers/girsan-eaa/
+948,Girsan (EAA),MC P35 CAL Liberador (Gold)*,Pistol,9mm,4.87,2027-01-01,https://cahandgunvault.com/makers/girsan-eaa/
+949,Girsan (EAA),MC P35 CAL Liberador*,Pistol,9mm,4.87,2027-01-01,https://cahandgunvault.com/makers/girsan-eaa/
+950,Girsan (EAA),MC P35*,Pistol,9mm,4.87,2027-01-01,https://cahandgunvault.com/makers/girsan-eaa/
+951,Girsan (EAA),MC-14T*,Pistol,.380 ACP,4.25,2027-01-01,https://cahandgunvault.com/makers/girsan-eaa/
+952,Rost Martin,RM1C Black OSP*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/rost-martin/
+953,Rost Martin,RM1C FDE OSP*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/rost-martin/
+954,Rost Martin,RM1C Gray OSP*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/rost-martin/
+955,Rost Martin,RM1C ODG*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/rost-martin/
+956,Rost Martin,RM1CBLKOSP10CA (Comp)*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/rost-martin/
+957,Rost Martin,RM1CXBLKOSP10CA (Comp)*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/rost-martin/
+958,Rost Martin,RM1CXBLKOSP10CA*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/rost-martin/
+959,Rost Martin,RM1FBLKOSP10CA*,Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/rost-martin/
+960,Rost Martin,RM1SBLKOSP10CA (Comp)*,Pistol,9mm,3.6,2027-01-01,https://cahandgunvault.com/makers/rost-martin/
+961,Rost Martin,RM1SBLKOSP10CA*,Pistol,9mm,3.6,2027-01-01,https://cahandgunvault.com/makers/rost-martin/
+962,Century Arms,METE MC9 Black HG7651CA-N*,Pistol,9mm,3.2,2027-01-01,https://cahandgunvault.com/makers/century-arms/
+963,Century Arms,METE MC9 FDE HG7651CAD-N*,Pistol,9mm,3.2,2027-01-01,https://cahandgunvault.com/makers/century-arms/
+964,Century Arms,METE MC9 Black Slide/FDE Frame HG7651CABD-N*,Pistol,9mm,3.2,2027-01-01,https://cahandgunvault.com/makers/century-arms/
+965,Century Arms,METE MC9L Black HG7884CA-N*,Pistol,9mm,3.2,2027-01-01,https://cahandgunvault.com/makers/century-arms/
+966,Century Arms,METE MC9L Black Slide/FDE Frame HG7884CABD-N*,Pistol,9mm,3.2,2027-01-01,https://cahandgunvault.com/makers/century-arms/
+967,Century Arms,METE MC9L FDE HG7884CAD-N*,Pistol,9mm,3.2,2027-01-01,https://cahandgunvault.com/makers/century-arms/
+968,Century Arms,METE MC9LS Black HG7885CA-N*,Pistol,9mm,3.6,2027-01-01,https://cahandgunvault.com/makers/century-arms/
+969,Century Arms,METE MC9LS Black Slide/FDE Frame HG7885CABD-N*,Pistol,9mm,3.6,2027-01-01,https://cahandgunvault.com/makers/century-arms/
+970,Century Arms,METE MC9LS FDE HG7885CAD-N*,Pistol,9mm,3.6,2027-01-01,https://cahandgunvault.com/makers/century-arms/
+971,Shadow Systems,DR920P SS-2239-CA*+,Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/shadow-systems/
+972,Shadow Systems,DR920P SS-2240-CA*+,Pistol,9mm,4.5,2027-01-01,https://cahandgunvault.com/makers/shadow-systems/
+973,Shadow Systems,MR920 SS-1039-CA*+,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/shadow-systems/
+974,Shadow Systems,MR920 SS-1040-CA*+,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/shadow-systems/
+975,Shadow Systems,MR920 SS-1052-CA*+,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/shadow-systems/
+976,Shadow Systems,XR920 SS-3039-CA*+,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/shadow-systems/
+977,Shadow Systems,XR920 SS-3040-CA*+,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/shadow-systems/
+978,Shadow Systems,XR920 SS-3052-CA*+,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/shadow-systems/
+979,Biofire,Smart Gun*,Pistol,9mm,4.69,2027-01-01,https://cahandgunvault.com/makers/biofire/
+980,Biofire,Smart Gun* (Black),Pistol,9mm,4.69,2027-01-01,https://cahandgunvault.com/makers/biofire/
+981,Biofire,Smart Gun* (Dark Terra),Pistol,9mm,4.69,2027-01-01,https://cahandgunvault.com/makers/biofire/
+982,Biofire,Smart Gun* (Orbital White),Pistol,9mm,4.69,2027-01-01,https://cahandgunvault.com/makers/biofire/
+983,KelTec,P15 Green (P15GRN)*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/keltec/
+984,KelTec,P15 Tan (P15TAN)*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/keltec/
+985,KelTec,P15*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/keltec/
+986,Staccato,HD C3.6*,Pistol,9mm,3.6,2027-01-01,https://cahandgunvault.com/makers/staccato/
+987,Staccato,HD C4X*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/staccato/
+988,Staccato,HD P4*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/staccato/
+989,Staccato,P4*,Pistol,9mm,4,2027-01-01,https://cahandgunvault.com/makers/staccato/
+990,Derya,DY9*+,Pistol,9mm,3.86,2027-01-01,https://cahandgunvault.com/makers/derya/
+991,Derya,DY9Z*+,Pistol,9mm,3.54,2027-01-01,https://cahandgunvault.com/makers/derya/
+992,Heritage Manufacturing,Roscoe,Revolver,.38 Special,3,2027-01-01,https://cahandgunvault.com/makers/heritage-manufacturing/
+993,Tisas,PX-9 Duty CA*,Pistol,9mm,4.1,2027-01-01,https://cahandgunvault.com/makers/tisas/
+994,Diamondback Firearms,SDR DB0700S001 (Black),Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/diamondback-firearms/
+995,Diamondback Firearms,SDR DB0700S701 (Polished Stainless),Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/diamondback-firearms/
+996,Diamondback Firearms,SDR DB0700S711 (Glass Bead),Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/diamondback-firearms/
+997,Diamondback Firearms,SDR DB075AS701 (Polished Stainless),Revolver,.357 Magnum,2,2027-01-01,https://cahandgunvault.com/makers/diamondback-firearms/
+998,Shark Coast Customs / SIG,SCC Cali 1*,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/shark-coast-customs-sig/
+999,Shark Coast Customs / SIG,SCC Cali 2*,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/shark-coast-customs-sig/
+1000,Shark Coast Customs / SIG,SCC Cali 3*,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/shark-coast-customs-sig/
+1001,Shark Coast Customs / SIG,SCC Cali 4*,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/shark-coast-customs-sig/
+1002,Shark Coast Customs / SIG,SCC Cali 5*,Pistol,9mm,3.1,2027-01-01,https://cahandgunvault.com/makers/shark-coast-customs-sig/
+1003,Manurhin,"MR73 Gendarmerie 4""",Revolver,.357 Magnum,4,2027-01-01,https://cahandgunvault.com/makers/manurhin/
+1004,Archon Firearms,Type B*,Pistol,9mm,4.3,2027-01-01,https://cahandgunvault.com/makers/archon-firearms/

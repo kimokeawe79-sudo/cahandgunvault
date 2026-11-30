@@ -1,24 +1,22 @@
-HANDGUN ROSTER VAULT — website files
-====================================
+CA HANDGUN VAULT (cahandgunvault.com)
+=====================================
 
-What's in this folder
-- index.html   The whole site: gun-safe design, spinning dial, search, filters, review/shop links.
-- photos.json  All 763 gun photos (covers all 1,004 roster listings). The page loads it automatically.
+Hosted on GitHub Pages from https://github.com/kimokeawe79-sudo/cahandgunvault
+DNS is at Porkbun (root ALIAS + www CNAME -> kimokeawe79-sudo.github.io).
 
-Keep both files together in the same folder. Don't rename photos.json.
+What's here
+- index.html      The catalog: search, filters, detail panel. Roster data lives in the RAW string inside it.
+- site.css        Styles for every page.
+- img/, photos.json  Gun photos (photos.json maps model name -> image file).
+- makers/, calibers/  One crawlable page per maker and per caliber (generated).
+- roster.csv, llms.txt, llms-full.txt, sitemap.xml, robots.txt, 404.html  (generated)
+- tools/build.py  Regenerates everything marked "generated" above, plus the browse/FAQ block
+                  and structured data in index.html.
 
-To put it online
-1. Upload this whole folder (both files) to your web host.
-   - GitHub Pages: drop the folder into your site repo (for example as /roster), commit, push.
-     It will be at yoursite.com/roster/
-   - Netlify: drag this folder onto app.netlify.com/drop
-   - Any other host: upload both files to the same directory.
-2. Open the address in a browser. That's it.
-
-Note on testing locally
-If you double-click index.html on your Mac, the photos won't load (browsers block a
-page opened from disk from reading photos.json). The gun silhouettes show instead.
-Once it's on a real web host, the photos appear.
+Updating
+1. Edit the roster (RAW in index.html) or the dates at the top of tools/build.py.
+2. Run:  python3 tools/build.py
+3. Commit and push. GitHub Pages republishes in about a minute.
 
 Data
 - Source: California DOJ Roster of Certified Handguns
@@ -26,6 +24,5 @@ Data
 - All roster certifications listed expire 01/01/27; refresh the data after that.
 
 Photos
-The thumbnails were found through Bing Image search and belong to the retailers and
-manufacturers that published them. Posting them on a public site is your call; a site
-owner may ask you to remove an image.
+Thumbnails were found through image search and belong to the retailers and manufacturers
+that published them. A site owner may ask you to remove an image.
