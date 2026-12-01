@@ -1,0 +1,138 @@
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="pistol" viewBox="0 0 200 110">
+   <path d="M18 22 h160 a6 6 0 0 1 6 6 v18 a4 4 0 0 1-4 4 H98 l-2 6 c-4 10-12 12-20 12 h-6 l-10 36 a5 5 0 0 1-5 4 H28 a5 5 0 0 1-5-6 l12-40 c1-4 0-8-4-10 l-12-6 a5 5 0 0 1-3-5 V28 a6 6 0 0 1 2-6z" fill="currentColor"/>
+   <path d="M70 56 c-2 8 4 14 12 12 c6-2 10-8 10-14" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="4"/>
+  </symbol>
+  <symbol id="revolver" viewBox="0 0 200 110">
+   <rect x="92" y="24" width="96" height="12" rx="3" fill="currentColor"/>
+   <rect x="92" y="38" width="70" height="8" rx="3" fill="currentColor" opacity=".8"/>
+   <rect x="54" y="20" width="44" height="34" rx="9" fill="currentColor"/>
+   <path d="M30 16 h26 v40 H44 l-6 8 c-4 6-4 10-6 18 l-6 18 a5 5 0 0 1-5 4 H12 a4 4 0 0 1-4-5 l10-30 c2-6 6-10 10-14 l2-6 V16z" fill="currentColor"/>
+   <path d="M62 56 c-2 9 4 15 12 13 c6-2 9-7 9-13" fill="none" stroke="rgba(0,0,0,.35)" stroke-width="4"/>
+  </symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 20l-4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-saved" viewBox="0 0 24 24"><path d="M6 3h12v18l-6-4.5L6 21z" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cmp" viewBox="0 0 24 24"><path d="M4 5h6v14H4zM14 5h6v14h-6z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4 4h7v7H4zM13 4h7v7h-7zM4 13h7v7H4zM13 13h7v7h-7z" fill="currentColor"/></symbol>
+  <symbol id="i-list" viewBox="0 0 24 24"><path d="M4 5h16v3H4zM4 10.5h16v3H4zM4 16h16v3H4z" fill="currentColor"/></symbol>
+  <symbol id="i-dial" viewBox="0 0 32 32"><circle cx="16" cy="16" r="14.5" fill="#1d2126" stroke="#c9a45c" stroke-width="2"/><circle cx="16" cy="16" r="8" fill="none" stroke="#c9a45c" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="#c9a45c"/><path d="M16 2.5v5M16 24.5v5M2.5 16h5M24.5 16h5" stroke="#c9a45c" stroke-width="1.5"/></symbol>
+ </defs>
+</svg>
+
+<header class="topbar"><div class="wrap">
+ <a class="logo" href="/"><svg><use href="#i-dial"/></svg><span>CA Handgun <b>Vault</b></span></a>
+ <nav class="nav" aria-label="Main">
+  <a class="hide-s" href="#catalog">Catalog</a>
+  <a class="hide-s" href="/makers/">Makers</a>
+  <a class="hide-s" href="/calibers/">Calibers</a>
+  <button id="safeBtn" type="button" title="Guns you saved"><svg width="16" height="16"><use href="#i-saved"/></svg>My safe <span class="pill" id="safeN"></span></button>
+ </nav>
+</div></header>
+
+<section class="hero"><div class="wrap">
+ <div>
+  <span class="eyebrow">California DOJ roster &middot; pulled Nov 22, 2026</span>
+  <h1>Every handgun on the California <em>roster</em></h1>
+  <p class="lead">All <span class="n-total"></span> certified models from <span class="n-mfrs"></span> makers in one vault. Search them, compare them side by side, and go straight to reviews, known problems and California dealers.</p>
+  <form class="hsearch" id="hform" role="search">
+   <svg><use href="#i-search"/></svg>
+   <input id="hq" type="search" placeholder="Try &ldquo;Glock 19&rdquo;, &ldquo;P365&rdquo; or &ldquo;.357 Magnum&rdquo;" autocomplete="off" aria-label="Search the roster">
+   <button class="btn btn-brass" type="submit">Search</button>
+  </form>
+  <div class="quick">Popular:
+   <button type="button" data-q="Glock 19">Glock 19</button><button type="button" data-q="P365">Sig P365</button><button type="button" data-q="GP100">Ruger GP100</button><button type="button" data-q="1911">1911</button><button type="button" data-q="M&amp;P">S&amp;W M&amp;P</button>
+  </div>
+  <div class="stats">
+   <div><b class="n-total"></b>handguns</div>
+   <div><b class="n-mfrs"></b>makers</div>
+   <div><b class="n-cals"></b>calibers</div>
+   <div><b>01/01/27</b>listed thru</div>
+  </div>
+ </div>
+ <div class="vault" id="vault" aria-hidden="true">
+  <div class="frame"><i></i><i></i><i></i><i></i></div>
+  <div class="interior"><div class="shelf"></div><div class="shelf"></div><div class="shelf"></div><div class="glow"></div></div>
+  <div class="door"><div class="edge"></div><div class="face"></div>
+   <svg viewBox="0 0 600 600" id="doorsvg">
+    <defs>
+     <radialGradient id="gDial" cx="40%" cy="35%" r="70%"><stop offset="0" stop-color="#5b626b"/><stop offset=".55" stop-color="#2b3036"/><stop offset="1" stop-color="#16191c"/></radialGradient>
+     <radialGradient id="gHub" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#f2dfa8"/><stop offset=".5" stop-color="#c9a45c"/><stop offset="1" stop-color="#6e5424"/></radialGradient>
+     <linearGradient id="gSpoke" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#2a2e33"/><stop offset=".5" stop-color="#9aa1aa"/><stop offset="1" stop-color="#2a2e33"/></linearGradient>
+     <radialGradient id="gKnob" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#e3e6ea"/><stop offset=".55" stop-color="#7d848d"/><stop offset="1" stop-color="#2a2e33"/></radialGradient>
+     <radialGradient id="gBolt" cx="38%" cy="32%" r="70%"><stop offset="0" stop-color="#c8ccd1"/><stop offset=".6" stop-color="#5b626b"/><stop offset="1" stop-color="#1f2327"/></radialGradient>
+    </defs>
+    <g id="bolts"></g>
+    <circle cx="300" cy="300" r="196" fill="none" stroke="#14171a" stroke-width="3"/>
+    <circle cx="300" cy="300" r="192" fill="none" stroke="rgba(255,255,255,.07)" stroke-width="1.5"/>
+    <g class="wheel" id="wheel"></g>
+    <g class="dialg" id="dialg">
+     <circle cx="300" cy="300" r="118" fill="#101214"/>
+     <circle cx="300" cy="300" r="112" fill="url(#gDial)" stroke="#0b0c0e" stroke-width="2"/>
+     <g id="ticks"></g>
+     <circle cx="300" cy="300" r="62" fill="#1b1e22" stroke="#0b0c0e" stroke-width="2"/>
+     <circle cx="300" cy="300" r="54" fill="url(#gDial)"/>
+     <path d="M300 252 L306 266 L294 266Z" fill="#c9a45c"/>
+     <circle cx="300" cy="300" r="20" fill="url(#gHub)" stroke="#5c4519" stroke-width="1.5"/>
+    </g>
+    <path d="M300 168 L309 150 L291 150Z" fill="#d2463b"/>
+    <text x="300" y="466" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,sans-serif" font-weight="700" font-size="15" letter-spacing="5" fill="#c9a45c" opacity=".85">CA HANDGUN VAULT</text>
+   </svg>
+  </div>
+  <div class="vault-cap"><button type="button" id="openVault">Open the vault</button></div>
+ </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+ <div class="sec-head"><h2><small>Browse the racks</small>By caliber</h2><a href="/calibers/">All calibers &rarr;</a></div>
+ <div class="cals" id="cals"></div>
+</div></section>
+
+<section class="section"><div class="wrap">
+ <div class="sec-head"><h2><small>Browse the racks</small>By maker</h2><button type="button" id="allMk">Show all makers</button></div>
+ <div class="makers" id="makers"></div>
+</div></section>
+
+<section id="catalog">
+ <div class="controls"><div class="wrap">
+  <label class="field f-search"><svg><use href="#i-search"/></svg><input type="search" id="q" placeholder="Search model, maker or caliber" autocomplete="off" aria-label="Search"></label>
+  <button type="button" class="ftoggle" id="ftoggle" aria-expanded="false">Filters <span class="pill" id="fN"></span></button>
+  <div class="seg" id="typeSeg" role="group" aria-label="Type"><button type="button" data-v="" class="on">All</button><button type="button" data-v="P">Pistols</button><button type="button" data-v="R">Revolvers</button></div>
+  <select id="cal" aria-label="Caliber"><option value="">All calibers</option></select>
+  <select id="mfr" aria-label="Maker"><option value="">All makers</option></select>
+  <div class="range" title="Barrel length"><span>Barrel</span><div class="dual"><div class="track"></div><div class="fill" id="bfill"></div><input type="range" id="bmin" aria-label="Shortest barrel" step="0.25"><input type="range" id="bmax" aria-label="Longest barrel" step="0.25"></div><output id="bout"></output></div>
+  <select id="sort" aria-label="Sort">
+   <option value="mfr">Maker A&ndash;Z</option>
+   <option value="model">Model A&ndash;Z</option>
+   <option value="cal">Caliber</option>
+   <option value="bl-asc">Shortest barrel</option>
+   <option value="bl-desc">Longest barrel</option>
+  </select>
+  <div class="seg" id="viewSeg" role="group" aria-label="View"><button type="button" data-v="grid" class="on" title="Grid"><svg><use href="#i-grid"/></svg><span class="sr">Grid</span></button><button type="button" data-v="list" title="List"><svg><use href="#i-list"/></svg><span class="sr">List</span></button></div>
+ </div></div>
+ <div class="wrap">
+  <div class="status"><div class="count" id="count"></div><div class="active" id="active"></div></div>
+  <main id="main"><div class="grid" id="grid"></div><div id="sentinel"></div>
+   <div class="empty" id="empty" hidden><b>Nothing in the vault matches</b>Try a shorter search, or <button type="button" class="tag-clear" id="emptyClear">clear all filters</button>.</div>
+  </main>
+ </div>
+</section>
+
+<!--SEO-->
+<!--/SEO-->
+<footer><div class="wrap">
+ <p>CA Handgun Vault is an independent, searchable copy of the California DOJ Roster of Certified Handguns, pulled Nov 22, 2026. It is not affiliated with the California DOJ. Every certification listed expires 01/01/27; check the <a href="https://oag.ca.gov/firearms/certified-handguns/search" target="_blank" rel="noopener">official roster</a> for current status.</p>
+ <p>Photos are small preview images, one per model, so color and SKU variants share a photo and may not show the exact version. Models without a photo show a silhouette. Images belong to their owners. Review and shopping links open live searches, so they stay current. The &ldquo;*&rdquo; and &ldquo;+&rdquo; markers are copied from the DOJ listing.</p>
+ <p>The roster governs dealer sales. Private-party transfers, law-enforcement sales and other exemptions follow separate rules, so confirm with a licensed California dealer before you buy.</p>
+ <div class="fnav"><a href="#catalog">Catalog</a><a href="/makers/">All makers</a><a href="/calibers/">All calibers</a><a href="/roster.csv">Download CSV</a><a href="https://oag.ca.gov/firearms/certified-handguns/search" target="_blank" rel="noopener">DOJ roster</a></div>
+</div></footer>
+
+<div id="dwrap">
+ <div class="scrim" id="scrim"></div>
+ <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Handgun details"></aside>
+</div>
+<div class="dock" id="dock" aria-live="polite"><span class="lbl">Compare<br><span id="dockN">0</span> of 4</span><div class="slots" id="slots"></div><button type="button" class="btn btn-brass" id="cmpGo">Compare</button><button type="button" class="clr" id="cmpClr">Clear</button></div>
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-label="Compare handguns"><div class="mbox"><div class="mhead"><h2>Side by side</h2><button type="button" class="x" id="mclose" aria-label="Close">&times;</button></div><div class="cmp-wrap" id="cmp"></div></div></div>
+<div class="toast" id="toast" role="status"></div>

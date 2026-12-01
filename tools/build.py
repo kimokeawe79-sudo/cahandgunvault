@@ -22,7 +22,7 @@ PULLED_TXT = "Nov 22, 2026"
 EXPIRES = "01/01/27"
 DOJ = "https://oag.ca.gov/firearms/certified-handguns/search"
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>\n'
-         '<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&display=swap" rel="stylesheet">')
+         '<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">')
 
 P = lambda *a: os.path.join(ROOT, *a)
 esc = lambda x: html.escape(str(x), quote=True)
@@ -85,32 +85,41 @@ if m:
     idx = idx.replace(m.group(0), '<link rel="stylesheet" href="/site.css">')
 css_extra = """
 /* static pages + seo blocks */
-.crumbs{font-size:13px;color:var(--muted);padding-top:18px}
-.crumbs a{color:var(--ink2)}
-.page h1{font-size:46px;margin-top:10px}
-.lede{font-size:16px;color:var(--ink2);max-width:760px;margin:12px 0 0}
-.facts{display:inline-flex;flex-wrap:wrap;gap:0;margin:22px 0 0;border:1px solid var(--rule);background:#fff}
-.facts div{padding:12px 18px;border-right:1px solid var(--rule);font:600 12px/1.1 "Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
-.facts b{display:block;font:700 26px/1 "Barlow Condensed","Arial Narrow",sans-serif;color:var(--ink);margin-bottom:4px;letter-spacing:0}
-.btn{display:inline-block;margin-top:18px;background:var(--ink);color:#fff;text-decoration:none;font:600 14px/1 "Barlow Condensed","Arial Narrow",sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:12px 16px}
-.btn:hover{background:var(--red)}
-table.roster{width:100%;border-collapse:collapse;background:#fff;margin:26px 0 10px;font-size:14px}
-.roster th{text-align:left;font:600 12px/1 "Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);padding:10px 12px;border-bottom:2px solid var(--ink);background:var(--paper)}
-.roster td{padding:8px 12px;border-bottom:1px solid var(--rule);vertical-align:middle;font-variant-numeric:tabular-nums}
-.roster td.im{width:96px;padding:4px 8px}
-.roster td.im img{display:block;width:80px;height:44px;object-fit:contain;mix-blend-mode:multiply}
+.crumbs{font-size:13px;color:var(--muted);padding-top:28px}
+.crumbs a{color:var(--text2);text-decoration:none}.crumbs a:hover{color:var(--brass-hi)}
+.page h1{margin:14px 0 0;font:700 clamp(40px,5vw,64px)/.95 var(--cond);text-transform:uppercase}
+.page h1 span{color:transparent;background:linear-gradient(180deg,var(--brass-hi),var(--brass) 55%,var(--brass-lo));-webkit-background-clip:text;background-clip:text}
+.lede{font-size:17px;color:var(--text2);max-width:780px;margin:16px 0 0;line-height:1.6}
+.lede a{color:var(--brass-hi)}
+.facts{display:inline-flex;flex-wrap:wrap;margin:26px 0 0;border:1px solid var(--line2);border-radius:10px;overflow:hidden;background:#0f1114}
+.facts div{padding:14px 20px;border-right:1px solid var(--line);font:600 12px/1.1 var(--cond);text-transform:uppercase;letter-spacing:.12em;color:var(--muted)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font:500 26px/1 var(--mono);color:var(--text);margin-bottom:8px;letter-spacing:-.02em}
+.page .btn{margin-top:22px}
+.page .btn+a{color:var(--text2);margin-left:14px}
+table.roster{width:100%;border-collapse:separate;border-spacing:0;margin:30px 0 14px;font-size:14px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.roster th{text-align:left;font:600 12px/1 var(--cond);text-transform:uppercase;letter-spacing:.12em;color:var(--muted);padding:12px 14px;background:var(--panel2);border-bottom:1px solid var(--line2)}
+.roster td{padding:8px 14px;border-bottom:1px solid var(--line);vertical-align:middle;background:var(--panel)}
+.roster tr:last-child td{border-bottom:0}
+.roster tr:hover td{background:var(--panel2)}
+.roster td.im{width:110px;padding:6px 8px}
+.roster td.im img{display:block;width:96px;height:54px;object-fit:contain;background:#fff;border-radius:6px}
+
 .roster td.nm{font-weight:600}
-.roster .no{white-space:nowrap}
-.seo{padding:10px 0 30px}
-.seo h2{font:700 26px/1 "Barlow Condensed","Arial Narrow",sans-serif;text-transform:uppercase;margin:34px 0 0;padding-bottom:6px;border-bottom:2px solid var(--ink)}
-.idx{columns:4 200px;column-gap:28px;margin:14px 0 0;padding:0;list-style:none;font-size:14px}
-.idx li{break-inside:avoid;padding:4px 0;border-bottom:1px solid var(--rule);display:flex;justify-content:space-between;gap:8px}
-.idx a{text-decoration:none}.idx a:hover{color:var(--red);text-decoration:underline}
-.idx span{color:var(--muted);font-variant-numeric:tabular-nums}
-.faq{max-width:820px}
-.faq h3{font-size:17px;margin:22px 0 6px}
-.faq p{margin:0;color:var(--ink2)}
-@media (max-width:760px){.page h1{font-size:34px}.roster td.im{display:none}.roster .hide-s{display:none}}
+.roster td.no{font:500 12px/1 var(--mono);color:var(--muted);white-space:nowrap}
+.roster a{color:var(--brass-hi);text-decoration:none}.roster a:hover{text-decoration:underline}
+.page{padding-bottom:60px}
+.seo{padding:30px 0 50px;border-top:1px solid var(--line);margin-top:20px}
+.seo h2{font:700 30px/1 var(--cond);text-transform:uppercase;margin:44px 0 0}
+.seo h2:first-child{margin-top:20px}
+.idx{columns:4 210px;column-gap:28px;margin:18px 0 0;padding:0;list-style:none;font-size:14.5px}
+.idx li{break-inside:avoid;padding:7px 0;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:8px}
+.idx a{text-decoration:none;color:var(--text)}.idx a:hover{color:var(--brass-hi)}
+.idx span{font:500 12px/1.6 var(--mono);color:var(--muted)}
+.faq{max-width:860px;margin-top:8px}
+.faq h3{font-size:17px;margin:26px 0 8px;color:var(--text)}
+.faq p{margin:0;color:var(--text2);line-height:1.65}
+@media (max-width:700px){.roster td.im{display:none}.roster .hide-s{display:none}.facts div{padding:12px 14px}}
 """
 css = open(P("site.css"), encoding="utf-8").read()
 css = css.split("/* static pages + seo blocks */")[0].rstrip() + "\n" + css_extra
@@ -165,13 +174,13 @@ def head(title, desc, path, extra=""):
 <meta property="og:type" content="website"><meta property="og:site_name" content="{NAME}">
 <meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:url" content="{url}">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#16171a">
+<meta name="theme-color" content="#0d0f11">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 {FONTS}
 <link rel="stylesheet" href="/site.css">
 {extra}</head>
 <body>
-<div class="strip"><div class="wrap"><span><a href="/" style="border:0">{NAME}</a> &middot; California DOJ Roster of Certified Handguns</span><span>Data pulled {PULLED_TXT} &middot; <a href="{DOJ}" target="_blank" rel="noopener">Official roster</a></span></div></div>
+<header class="topbar"><div class="wrap"><a class="logo" href="/"><svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="14.5" fill="#1d2126" stroke="#c9a45c" stroke-width="2"/><circle cx="16" cy="16" r="8" fill="none" stroke="#c9a45c" stroke-width="1.5"/><circle cx="16" cy="16" r="3" fill="#c9a45c"/><path d="M16 2.5v5M16 24.5v5M2.5 16h5M24.5 16h5" stroke="#c9a45c" stroke-width="1.5"/></svg><span>CA Handgun <b>Vault</b></span></a><nav class="nav"><a href="/#catalog">Catalog</a><a class="hide-s" href="/makers/">Makers</a><a class="hide-s" href="/calibers/">Calibers</a></nav></div></header>
 """
 
 
@@ -255,7 +264,7 @@ for mk in MFRS:
 <h1>{esc(mk)} <span>handguns</span></h1>
 <p class="lede">{esc(lede)}</p>
 <div class="facts"><div><b>{len(gs)}</b>models</div><div><b>{np_}</b>pistols</div><div><b>{len(gs) - np_}</b>revolvers</div><div><b>{len(cc)}</b>calibers</div></div>
-<a class="btn" href="/?mfr={esc(mk)}">Browse {esc(mk)} with photos and reviews</a>{f' &nbsp; <a href="{esc(site)}" target="_blank" rel="noopener">{esc(mk)} official site</a>' if site else ''}
+<a class="btn btn-brass" href="/?mfr={esc(mk)}">Browse {esc(mk)} with photos and reviews</a>{f' &nbsp; <a href="{esc(site)}" target="_blank" rel="noopener">{esc(mk)} official site</a>' if site else ''}
 {table(gs, show_mfr=False)}
 <p style="font-size:13px;color:var(--muted)">Source: <a href="{DOJ}" target="_blank" rel="noopener">California DOJ Roster of Certified Handguns</a>, pulled {PULLED_TXT}.</p>
 </main>
@@ -281,7 +290,7 @@ for c in CALS:
 <h1>{esc(c)} <span>handguns</span></h1>
 <p class="lede">{esc(lede)}</p>
 <div class="facts"><div><b>{len(gs)}</b>models</div><div><b>{len(mc)}</b>makers</div><div><b>{np_}</b>pistols</div><div><b>{len(gs) - np_}</b>revolvers</div></div>
-<a class="btn" href="/?cal={esc(c)}">Browse {esc(c)} with photos and reviews</a>
+<a class="btn btn-brass" href="/?cal={esc(c)}">Browse {esc(c)} with photos and reviews</a>
 {table(gs, show_cal=False)}
 <p style="font-size:13px;color:var(--muted)">Source: <a href="{DOJ}" target="_blank" rel="noopener">California DOJ Roster of Certified Handguns</a>, pulled {PULLED_TXT}.</p>
 </main>
@@ -345,7 +354,7 @@ headbits = f"""<!--HEAD-->
 <meta property="og:type" content="website"><meta property="og:site_name" content="{NAME}">
 <meta property="og:title" content="{esc(home_title)}"><meta property="og:description" content="{esc(home_desc)}"><meta property="og:url" content="{SITE}/">
 <meta name="twitter:card" content="summary">
-<meta name="theme-color" content="#16171a">
+<meta name="theme-color" content="#0d0f11">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="text/csv" href="/roster.csv" title="Full roster (CSV)">
 {"".join(ld(o) for o in home_ld)}<!--/HEAD-->"""
