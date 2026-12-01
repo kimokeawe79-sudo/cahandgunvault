@@ -402,3 +402,15 @@ write("/404.html", head(f"Page not found | {NAME}", "That page doesn't exist.", 
       + f'<main class="wrap page seo"><h1>Not <span>found</span></h1><p class="lede">That page doesn\'t exist. Try the <a href="/">catalog</a>, <a href="/makers/">makers</a> or <a href="/calibers/">calibers</a>.</p></main>\n' + FOOT)
 
 print(f"{len(GUNS)} guns, {len(MFRS)} makers, {len(CALS)} calibers, {len(PHOTO)} photos, {len(URLS)} sitemap URLs")
+
+# ---------- cache-busting: versioned asset URLs in every page ----------
+import glob as _g
+def _h(p):
+    return hashlib.sha1(open(P(p), "rb").read()).hexdigest()[:8]
+VER = {"site.css": _h("site.css"), "app.js": _h("app.js")}
+for f in [P("index.html"), P("404.html")] + _g.glob(P("makers", "**", "index.html"), recursive=True) + _g.glob(P("calibers", "**", "index.html"), recursive=True):
+    t = open(f, encoding="utf-8").read()
+    for name, v in VER.items():
+        t = re.sub(r'(["\'])/' + re.escape(name) + r'(\?v=[0-9a-f]+)?\1', lambda m: f'{m.group(1)}/{name}?v={v}{m.group(1)}', t)
+    open(f, "w", encoding="utf-8").write(t)
+print("asset versions:", VER)
